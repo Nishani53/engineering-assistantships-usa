@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-03",
+ "checker": "rules",
+ "model": null,
+ "listings": 0,
+ "minutes": 0.0,
+ "stats": {
+  "opened": 0,
+  "unchanged": 0,
+  "ai_checks": 0,
+  "rule_checks": 0,
+  "published_pages": 0,
+  "rejected_pages": 0,
+  "fetch_errors": 0,
+  "carried_over": 0
+ },
+ "sources": {},
+ "pending": 0,
+ "sample_drops": []
+}

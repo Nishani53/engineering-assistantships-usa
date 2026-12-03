@@ -1,0 +1,94 @@
+{
+ "icons": {
+  "leaf": "M5 19C5 10 11 5 20 4c0 9-5 15-14 15z M5 19l8-8",
+  "soil": "M3 8c3-2 6 2 9 0s6-2 9 0 M3 13c3-2 6 2 9 0s6-2 9 0 M3 18c3-2 6 2 9 0s6-2 9 0",
+  "drop": "M12 3c4 5 6 8.2 6 11a6 6 0 0 1-12 0c0-2.8 2-6 6-11z M9 14.5a3 3 0 0 0 3 3",
+  "chart": "M4 20h16 M7 16v-3 M11 16V9 M15 16v-5 M19 16V6",
+  "gear": "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M12 3v3 M12 18v3 M5.6 5.6l2.1 2.1 M16.3 16.3l2.1 2.1 M3 12h3 M18 12h3 M5.6 18.4l2.1-2.1 M16.3 7.7l2.1-2.1",
+  "spark": "M12 4l2.2 5.8L20 12l-5.8 2.2L12 20l-2.2-5.8L4 12l5.8-2.2z",
+  "wheat": "M12 21V6 M12 6c-1.6-.8-2.5-2.2-2.5-4 1.6.3 2.5 1.8 2.5 4zm0 0c1.6-.8 2.5-2.2 2.5-4-1.6.3-2.5 1.8-2.5 4z M12 11c-1.8-.4-3.2-1.6-3.6-3.6 1.8.2 3.2 1.4 3.6 3.6zm0 0c1.8-.4 3.2-1.6 3.6-3.6-1.8.2-3.2 1.4-3.6 3.6z M12 16c-1.8-.4-3.2-1.6-3.6-3.6 1.8.2 3.2 1.4 3.6 3.6zm0 0c1.8-.4 3.2-1.6 3.6-3.6-1.8.2-3.2 1.4-3.6 3.6z",
+  "pin": "M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+  "cloud": "M7 18a4 4 0 0 1-.6-8A5.5 5.5 0 0 1 17 9.2 4.4 4.4 0 0 1 17 18z",
+  "bridge": "M2 17h20 M4 17v-6 M20 17v-6 M2 11c4 0 6-5 10-5s6 5 10 5 M8 10.5V17 M12 8v9 M16 10.5V17",
+  "road": "M8 21 10 3 M16 21 14 3 M12 5v2 M12 11v2 M12 17v2",
+  "crane": "M5 21V4 M5 4h15 M5 4l4 4 M17 4v6 M15 10h4v3h-4z M2 21h7",
+  "plane": "M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z",
+  "bolt": "M13 2 4 14h7l-1 8 9-12h-7z",
+  "chip": "M7 7h10v10H7z M10 10h4v4h-4z M9 2v3 M15 2v3 M9 19v3 M15 19v3 M2 9h3 M2 15h3 M19 9h3 M19 15h3",
+  "flask": "M9 3h6 M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3 M7 15h10",
+  "hex": "M12 2l8.5 5v10L12 22l-8.5-5V7z M12 8l4 2.3v4.4L12 17l-4-2.3v-4.4z",
+  "heart": "M20.8 8.6a5 5 0 0 0-8.8-3.2A5 5 0 0 0 3.2 8.6C3.2 14 12 20 12 20s8.8-6 8.8-11.4z M4 12h4l2-3 3 6 2-3h5",
+  "sun": "M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M12 1v3 M12 20v3 M4.2 4.2l2.1 2.1 M17.7 17.7l2.1 2.1 M1 12h3 M20 12h3 M4.2 19.8l2.1-2.1 M17.7 6.3l2.1-2.1",
+  "robot": "M6 9h12v10H6z M12 4v5 M10.5 4h3 M9.5 13h.01 M14.5 13h.01 M9 16h6 M3 13v3 M21 13v3"
+ },
+ "fields": {
+  "Civil & Structural Engineering": {
+   "color": "#1f4e8c",
+   "icon": "bridge"
+  },
+  "Geotechnical Engineering": {
+   "color": "#8a5a3a",
+   "icon": "soil"
+  },
+  "Transportation Engineering": {
+   "color": "#4f5596",
+   "icon": "road"
+  },
+  "Construction Engineering & Management": {
+   "color": "#b06a12",
+   "icon": "crane"
+  },
+  "Environmental Engineering": {
+   "color": "#2f7d4f",
+   "icon": "leaf"
+  },
+  "Water Resources & Coastal Engineering": {
+   "color": "#1f7a8c",
+   "icon": "drop"
+  },
+  "Mechanical Engineering": {
+   "color": "#b4521f",
+   "icon": "gear"
+  },
+  "Aerospace Engineering": {
+   "color": "#2f6db0",
+   "icon": "plane"
+  },
+  "Electrical & Electronics Engineering": {
+   "color": "#9a7400",
+   "icon": "bolt"
+  },
+  "Computer Engineering & Robotics": {
+   "color": "#6b3fa0",
+   "icon": "robot"
+  },
+  "Chemical & Biomolecular Engineering": {
+   "color": "#a6366b",
+   "icon": "flask"
+  },
+  "Materials Science & Engineering": {
+   "color": "#4f6470",
+   "icon": "hex"
+  },
+  "Biomedical Engineering": {
+   "color": "#c0392b",
+   "icon": "heart"
+  },
+  "Industrial & Systems Engineering": {
+   "color": "#3d7a6a",
+   "icon": "chart"
+  },
+  "Energy & Nuclear Engineering": {
+   "color": "#c25e00",
+   "icon": "sun"
+  },
+  "Agricultural & Biological Engineering": {
+   "color": "#5f7f22",
+   "icon": "wheat"
+  },
+  "Other engineering field": {
+   "color": "#647468",
+   "icon": "spark"
+  }
+ }
+}

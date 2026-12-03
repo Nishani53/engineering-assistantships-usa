@@ -1,0 +1,3 @@
+# Paste the web address of any MS/PhD engineering posting here, one per line.
+# The robot checks each one (and re-checks it every week) on its next daily run.
+# Lines starting with # are ignored.
