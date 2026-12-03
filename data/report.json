@@ -1,20 +1,76 @@
 {
  "date": "2026-12-03",
- "checker": "rules",
- "model": null,
- "listings": 0,
- "minutes": 0.0,
+ "checker": "AI",
+ "model": "gemini-3.5-flash-lite",
+ "listings": 110,
+ "minutes": 26.2,
  "stats": {
-  "opened": 0,
+  "opened": 166,
   "unchanged": 0,
-  "ai_checks": 0,
+  "ai_checks": 140,
   "rule_checks": 0,
-  "published_pages": 0,
-  "rejected_pages": 0,
-  "fetch_errors": 0,
+  "published_pages": 59,
+  "rejected_pages": 81,
+  "fetch_errors": 24,
   "carried_over": 0
  },
- "sources": {},
+ "sources": {
+  "iMechanica Jobs (mechanics and materials)": {
+   "ok": true,
+   "candidates": 4
+  },
+  "CFD Online Jobs Database (fluids, aerospace, energy)": {
+   "ok": true,
+   "candidates": 7
+  },
+  "AEESP Job Board (environmental engineering)": {
+   "ok": true,
+   "candidates": 11
+  },
+  "CSDMS Jobs (water, coastal and earth-surface engineering)": {
+   "ok": true,
+   "candidates": 15
+  },
+  "CUAHSI Job Board (water resources)": {
+   "ok": true,
+   "candidates": 2
+  },
+  "ES_JOBS_NET mailing list": {
+   "ok": true,
+   "candidates": 1
+  },
+  "ES_JOBS_NET mailing list (last month)": {
+   "ok": true,
+   "candidates": 25
+  },
+  "Clemson Environmental Engineering & Earth Sciences postings": {
+   "ok": true,
+   "candidates": 1
+  },
+  "University at Buffalo Civil, Structural & Environmental Engineering": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 403"
+  },
+  "Web search (Tavily)": {
+   "ok": true,
+   "candidates": 105,
+   "searches": 30
+  }
+ },
  "pending": 0,
- "sample_drops": []
+ "sample_drops": [
+  "low confidence (0.20): PhD Positions in Mechanical Shock and Biomaterials",
+  "low confidence (0.20): PhD position - in geography – Assessing socio-economic impac",
+  "low confidence (0.00): PhD position: volcano petrology & machine learning",
+  "low confidence (0.50): Postdoc Position: CFD of Fixed-Bed Adsorption",
+  "low confidence (0.50): PhD Student in Physical AI / Biological AI",
+  "off-topic: PhD in Communication (Global Journalism Studies)",
+  "off-topic: PhD Student in Probabilistic Machine Learning and AI for Sci",
+  "off-topic: MSc and PhD Student in AI Security and Robustness",
+  "off-topic: Fully Funded PhD Position in Computer Vision and Multimodal ",
+  "off-topic: Doctoral Research Assistantship in Educational and Instructi",
+  "off-topic: PhD and MS Students in Machine Learning and Natural Language",
+  "off-topic: PhD Students in Human-Centered Artificial Intelligence"
+ ]
 }
