@@ -1,23 +1,23 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 110,
- "minutes": 26.2,
+ "listings": 151,
+ "minutes": 10.7,
  "stats": {
-  "opened": 166,
+  "opened": 86,
   "unchanged": 0,
-  "ai_checks": 140,
+  "ai_checks": 64,
   "rule_checks": 0,
-  "published_pages": 59,
-  "rejected_pages": 81,
-  "fetch_errors": 24,
+  "published_pages": 20,
+  "rejected_pages": 44,
+  "fetch_errors": 22,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 4
+   "candidates": 5
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 11
+   "candidates": 9
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
@@ -54,23 +54,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 105,
+   "candidates": 102,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD Positions in Mechanical Shock and Biomaterials",
-  "low confidence (0.20): PhD position - in geography – Assessing socio-economic impac",
-  "low confidence (0.00): PhD position: volcano petrology & machine learning",
-  "low confidence (0.50): Postdoc Position: CFD of Fixed-Bed Adsorption",
-  "low confidence (0.50): PhD Student in Physical AI / Biological AI",
-  "off-topic: PhD in Communication (Global Journalism Studies)",
-  "off-topic: PhD Student in Probabilistic Machine Learning and AI for Sci",
-  "off-topic: MSc and PhD Student in AI Security and Robustness",
-  "off-topic: Fully Funded PhD Position in Computer Vision and Multimodal ",
-  "off-topic: Doctoral Research Assistantship in Educational and Instructi",
-  "off-topic: PhD and MS Students in Machine Learning and Natural Language",
-  "off-topic: PhD Students in Human-Centered Artificial Intelligence"
+  "low confidence (0.00): Six PhD positions available at GSSI",
+  "low confidence (0.30): Fully Funded PhD Studentship in Aeroacoustics, CFD and AI",
+  "deadline long past: PhD position in Environmental Biotechnology with a focus on ",
+  "low confidence (0.40): PhD Studentship: Design and optimisation of aperiodic archit",
+  "low confidence (0.40): PhD Optimization of circular Controlled Environment Agricult"
  ]
 }
