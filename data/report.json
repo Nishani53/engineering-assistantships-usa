@@ -1,23 +1,23 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 151,
- "minutes": 10.7,
+ "listings": 177,
+ "minutes": 6.8,
  "stats": {
-  "opened": 86,
+  "opened": 84,
   "unchanged": 0,
-  "ai_checks": 64,
+  "ai_checks": 63,
   "rule_checks": 0,
-  "published_pages": 20,
-  "rejected_pages": 44,
-  "fetch_errors": 22,
+  "published_pages": 10,
+  "rejected_pages": 53,
+  "fetch_errors": 21,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 5
+   "candidates": 6
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -29,11 +29,11 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 15
+   "candidates": 16
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
@@ -54,16 +54,24 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 102,
+   "candidates": 111,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): Six PhD positions available at GSSI",
-  "low confidence (0.30): Fully Funded PhD Studentship in Aeroacoustics, CFD and AI",
-  "deadline long past: PhD position in Environmental Biotechnology with a focus on ",
-  "low confidence (0.40): PhD Studentship: Design and optimisation of aperiodic archit",
-  "low confidence (0.40): PhD Optimization of circular Controlled Environment Agricult"
+  "low confidence (0.00): Fully Funded PhD in Sustainable Water Treatment and Nutrient",
+  "low confidence (0.20): PhD Studentship - Process Industries: Net Zero CDT: Endurant",
+  "low confidence (0.20): PhD position: High-voltage power conversion for electric-pro",
+  "low confidence (0.30): PhD Student in Aqueous Dual-Ion Batteries",
+  "off-topic: SP4 Athletics Leadership and Performance Assistantship",
+  "off-topic: University of Richmond Academic Support Services for Athleti",
+  "off-topic: Business Operations and Communications Graduate Assistant",
+  "off-topic: VCU Athletics Graduate Assistantship – Women’s Lacrosse",
+  "off-topic: VCU Athletics Graduate Assistantship – Communications",
+  "off-topic: VCU Creative Content (All Sports) Graduate Assistant",
+  "low confidence (0.50): PhD Studentship: Hybrid Additive/Subtractive Manufacturing f",
+  "off-topic: Ph.D. Student in Neuroscience",
+  "off-topic: PhD in Generative AI"
  ]
 }
