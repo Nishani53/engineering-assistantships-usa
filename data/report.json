@@ -1,17 +1,17 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 221,
- "minutes": 6.9,
+ "listings": 257,
+ "minutes": 4.8,
  "stats": {
-  "opened": 77,
+  "opened": 58,
   "unchanged": 0,
-  "ai_checks": 67,
+  "ai_checks": 45,
   "rule_checks": 0,
-  "published_pages": 23,
-  "rejected_pages": 44,
-  "fetch_errors": 10,
+  "published_pages": 18,
+  "rejected_pages": 27,
+  "fetch_errors": 13,
   "carried_over": 0
  },
  "sources": {
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 16
+   "candidates": 15
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,20 +54,13 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 99,
+   "candidates": 97,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD Position in Formal Methods",
-  "off-topic: PhD Position in Urban Studies",
-  "off-topic: PhD Position in Applied Demography",
-  "low confidence (0.30): PhD Studentship - From Catchment to Tap Tracing Contaminants",
-  "off-topic: PASS Program Assistant - Teaching Assistantship",
-  "low confidence (0.40): PhD - Low-temperature Diamond Thin Films: A New Approach to ",
-  "low confidence (0.20): PhD position on indirect combustion noise; Fluid Mechanics; ",
-  "low confidence (0.50): Doctoral Student in Advanced Manufacturing of Permanent Magn",
-  "low confidence (0.50): PhD Scholarship: Advanced Manufacturing of Permanent Magnets"
+  "low confidence (0.40): PhD: Modelling and experimental validation of thermal and me",
+  "low confidence (0.40): PhD Student in the Development of Models for Droplet Behavio"
  ]
 }
