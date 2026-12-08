@@ -1,17 +1,17 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 257,
- "minutes": 4.8,
+ "listings": 280,
+ "minutes": 7.0,
  "stats": {
-  "opened": 58,
+  "opened": 55,
   "unchanged": 0,
-  "ai_checks": 45,
+  "ai_checks": 48,
   "rule_checks": 0,
-  "published_pages": 18,
-  "rejected_pages": 27,
-  "fetch_errors": 13,
+  "published_pages": 15,
+  "rejected_pages": 33,
+  "fetch_errors": 7,
   "carried_over": 0
  },
  "sources": {
@@ -25,7 +25,7 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 9
+   "candidates": 12
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
-   "candidates": 1
+   "candidates": 2
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
@@ -54,13 +54,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 97,
+   "candidates": 89,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.40): PhD: Modelling and experimental validation of thermal and me",
-  "low confidence (0.40): PhD Student in the Development of Models for Droplet Behavio"
+  "low confidence (0.20): PhD in Healthy and Sustainable Indoor Environments",
+  "off-topic: MSc Position in Generative AI",
+  "off-topic: PhD and MSc research opportunities in Computer Science",
+  "off-topic: MSc and PhD positions in Human-AI Interaction",
+  "off-topic: Master's and PhD positions in usable security and privacy"
  ]
 }

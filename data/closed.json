@@ -262,5 +262,42 @@
    "last_checked": "2026-12-03",
    "category": "main"
   }
+ },
+ "0b926605a1b4": {
+  "closed_on": "2026-12-08",
+  "listing": {
+   "id": "0b926605a1b4",
+   "title": "Master of Engineering Science Student in Experimental Fluid Mechanics",
+   "university": "Western University",
+   "department": "",
+   "advisor": "Amir Sagharichi",
+   "city": "London",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "fluid mechanics",
+    "turbulence",
+    "aerodynamics"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "May 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The student will investigate the fundamental physics of turbulent shear flows, flow separation and reattachment, and bluff-body aerodynamics. The work utilizes experimental and analytical methods including particle image velocimetry.",
+   "url": "https://www.applykite.com/search/positions/master/canada/robotics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "category": "main"
+  }
  }
 }
