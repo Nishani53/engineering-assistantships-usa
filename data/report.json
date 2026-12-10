@@ -1,17 +1,17 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 280,
- "minutes": 7.0,
+ "listings": 341,
+ "minutes": 9.1,
  "stats": {
-  "opened": 55,
-  "unchanged": 0,
-  "ai_checks": 48,
+  "opened": 149,
+  "unchanged": 41,
+  "ai_checks": 96,
   "rule_checks": 0,
-  "published_pages": 15,
-  "rejected_pages": 33,
-  "fetch_errors": 7,
+  "published_pages": 50,
+  "rejected_pages": 46,
+  "fetch_errors": 12,
   "carried_over": 0
  },
  "sources": {
@@ -37,7 +37,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 1
+   "candidates": 4
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -54,16 +54,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 89,
+   "candidates": 125,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD in Healthy and Sustainable Indoor Environments",
-  "off-topic: MSc Position in Generative AI",
-  "off-topic: PhD and MSc research opportunities in Computer Science",
-  "off-topic: MSc and PhD positions in Human-AI Interaction",
-  "off-topic: Master's and PhD positions in usable security and privacy"
+  "low confidence (0.00): PhD in Multifunctional Polymer Composites for Electromagneti",
+  "low confidence (0.40): Graduate Assistant – Mechanical Engineering",
+  "low confidence (0.50): PhD Studentship: Response of Buildings with Pre-Existing Cra",
+  "low confidence (0.00): PhD position in the Department of Medical Devices"
  ]
 }
