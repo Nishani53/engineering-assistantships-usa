@@ -1,17 +1,17 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 341,
- "minutes": 9.1,
+ "listings": 361,
+ "minutes": 10.7,
  "stats": {
-  "opened": 149,
-  "unchanged": 41,
-  "ai_checks": 96,
+  "opened": 101,
+  "unchanged": 7,
+  "ai_checks": 77,
   "rule_checks": 0,
-  "published_pages": 50,
+  "published_pages": 31,
   "rejected_pages": 46,
-  "fetch_errors": 12,
+  "fetch_errors": 17,
   "carried_over": 0
  },
  "sources": {
@@ -25,11 +25,11 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 12
+   "candidates": 13
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 15
+   "candidates": 14
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,15 +54,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 125,
+   "candidates": 118,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): PhD in Multifunctional Polymer Composites for Electromagneti",
-  "low confidence (0.40): Graduate Assistant – Mechanical Engineering",
-  "low confidence (0.50): PhD Studentship: Response of Buildings with Pre-Existing Cra",
-  "low confidence (0.00): PhD position in the Department of Medical Devices"
+  "low confidence (0.40): PhD in Electrical Engineering or Computer Engineering",
+  "low confidence (0.40): PhD Position in BioFACTORy: AI-Powered MSC-Based Tissue Engi",
+  "low confidence (0.20): PhD scholarship in Large-Scale Multi-Material Tomographic Vo",
+  "low confidence (0.40): PhD position within the Marie Skłodowska-Curie Doctoral Netw",
+  "low confidence (0.00): PhD student in the field of sustainable high-resolution 3D p"
  ]
 }
