@@ -1,16 +1,16 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 361,
- "minutes": 10.7,
+ "listings": 383,
+ "minutes": 8.0,
  "stats": {
-  "opened": 101,
-  "unchanged": 7,
-  "ai_checks": 77,
+  "opened": 104,
+  "unchanged": 2,
+  "ai_checks": 85,
   "rule_checks": 0,
-  "published_pages": 31,
-  "rejected_pages": 46,
+  "published_pages": 24,
+  "rejected_pages": 61,
   "fetch_errors": 17,
   "carried_over": 0
  },
@@ -37,7 +37,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 4
+   "candidates": 8
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -54,16 +54,21 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 118,
+   "candidates": 131,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.40): PhD in Electrical Engineering or Computer Engineering",
-  "low confidence (0.40): PhD Position in BioFACTORy: AI-Powered MSC-Based Tissue Engi",
-  "low confidence (0.20): PhD scholarship in Large-Scale Multi-Material Tomographic Vo",
-  "low confidence (0.40): PhD position within the Marie Skłodowska-Curie Doctoral Netw",
-  "low confidence (0.00): PhD student in the field of sustainable high-resolution 3D p"
+  "off-topic: Funded PhD Research Assistantship in Educational and Instruc",
+  "low confidence (0.20): Funded PhD in Civil/Structural Engineering, AI, and Digital ",
+  "outside the US and Canada: PhD scholarship in Trustworthy and Cyber-Resilient Grid Inte",
+  "low confidence (0.20): Power Systems PhD | Large-Signal Stability of Grid-Forming W",
+  "low confidence (0.40): Fully Funded PhD in Health Services Research",
+  "low confidence (0.10): PhD studentship on metal halide perovskite and oxide artific",
+  "low confidence (0.10): PhD studentship on (organic) photocatalysis",
+  "low confidence (0.10): PhD studentship on laboratory automation for photo(electro)c",
+  "low confidence (0.10): PhD Position in Biochemical and Structural Characterization ",
+  "low confidence (0.10): PhD Position in Development of Experimental and Computationa"
  ]
 }
