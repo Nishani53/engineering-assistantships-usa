@@ -1,17 +1,17 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 383,
- "minutes": 8.0,
+ "listings": 392,
+ "minutes": 6.0,
  "stats": {
-  "opened": 104,
+  "opened": 87,
   "unchanged": 2,
-  "ai_checks": 85,
+  "ai_checks": 64,
   "rule_checks": 0,
-  "published_pages": 24,
-  "rejected_pages": 61,
-  "fetch_errors": 17,
+  "published_pages": 26,
+  "rejected_pages": 38,
+  "fetch_errors": 21,
   "carried_over": 0
  },
  "sources": {
@@ -37,7 +37,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 8
+   "candidates": 13
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -54,21 +54,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 131,
+   "candidates": 112,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Funded PhD Research Assistantship in Educational and Instruc",
-  "low confidence (0.20): Funded PhD in Civil/Structural Engineering, AI, and Digital ",
-  "outside the US and Canada: PhD scholarship in Trustworthy and Cyber-Resilient Grid Inte",
-  "low confidence (0.20): Power Systems PhD | Large-Signal Stability of Grid-Forming W",
-  "low confidence (0.40): Fully Funded PhD in Health Services Research",
-  "low confidence (0.10): PhD studentship on metal halide perovskite and oxide artific",
-  "low confidence (0.10): PhD studentship on (organic) photocatalysis",
-  "low confidence (0.10): PhD studentship on laboratory automation for photo(electro)c",
-  "low confidence (0.10): PhD Position in Biochemical and Structural Characterization ",
-  "low confidence (0.10): PhD Position in Development of Experimental and Computationa"
+  "off-topic: Graduate Assistantship in Freshwater Ecology",
+  "deadline long past: PhD Student for the Media Archaeology Lab",
+  "off-topic: Master's and PhD positions in RISE Youth Sport Lab",
+  "off-topic: MSc and PhD positions in Human-AI Interaction Lab",
+  "off-topic: Graduate positions in Social Robotics and AI"
  ]
 }
