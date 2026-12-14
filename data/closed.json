@@ -4420,5 +4420,479 @@
    "last_checked": "2026-12-04",
    "category": "main"
   }
+ },
+ "13fe206cbbc8": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "13fe206cbbc8",
+   "title": "PhD Opportunity in Computer Vision and Marine Snow",
+   "university": "University of Maine",
+   "department": "",
+   "advisor": "",
+   "city": "Darling Marine Center",
+   "state": "Maine",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Funded NSF project",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Ideal start in January 2027",
+   "start_term": "January 2027",
+   "international": "Not stated",
+   "how_to_apply": "Visit the lab's prospective students webpage to apply.",
+   "summary": "The University of Maine is recruiting a PhD student with a background in computer vision and/or chemical oceanography to join an NSF-funded project utilizing AI for analyzing marine snow from underwater images. Candidates should possess solid lab and programming skills.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "29008416f1b5": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "29008416f1b5",
+   "title": "Graduate Research Assistantship: Remote Sensing of Wetlands and Nature-Based Solutions",
+   "university": "Marquette University",
+   "department": "Department of Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "Milwaukee",
+   "state": "Wisconsin",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "Remote Sensing",
+    "Wetlands",
+    "Machine Learning",
+    "Nature-Based Solutions"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully-funded graduate research assistantship positions.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Summer or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a statement of interest and a resume to Dr. Walter McDonald and complete a graduate school application online.",
+   "summary": "The student will develop scalable methods to monitor restored wetlands and floodplains using satellite and drone remote sensing alongside machine learning. Research involves integrating high-resolution imagery and field observations to assess ecosystem health, surface water dynamics, and maintenance needs.",
+   "url": "https://www.cuahsi.org/job-board/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources",
+   "sources": [
+    "CUAHSI Job Board (water resources)",
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-10",
+   "category": "main"
+  }
+ },
+ "4225ecedd9cf": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "4225ecedd9cf",
+   "title": "PhD Student in Southern Ocean Physics and Biogeochemistry",
+   "university": "University of Pennsylvania",
+   "department": "Earth and Environmental Science Dept",
+   "advisor": "I. Marinov",
+   "city": "",
+   "state": "Pennsylvania",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Other engineering field",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-08",
+   "deadline_note": "",
+   "start_term": "2027 cycle",
+   "international": "Not stated",
+   "how_to_apply": "Email your CV directly to the faculty member.",
+   "summary": "A PhD student is sought for interdisciplinary projects related to Southern Ocean physics, biogeochemistry, plankton ecology, and global climate. Interested candidates should email their CV to the advisor.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "possible"
+  }
+ },
+ "58a5e03afbd0": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "58a5e03afbd0",
+   "title": "PhD in Planning Pick, Place and Push Sequences for Robotic Manipulation",
+   "university": "École de technologie supérieure",
+   "department": "",
+   "advisor": "",
+   "city": "Montréal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "Robotic Manipulation",
+    "Control Systems",
+    "Artificial Intelligence",
+    "Non-prehensile manipulation"
+   ],
+   "funding_status": "Unfunded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Follow the application link on the École de technologie supérieure research portal.",
+   "summary": "The project develops robotic planning methods to produce sequences of picks, places, and pushes for handling poorly oriented objects in bins. The proposed strategies will be tested on a Franka Research 3 arm with depth cameras and explored at scale in MuJoCo simulation.",
+   "url": "https://everyphd.com/phds/country/canada",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "84ec882fca57": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "84ec882fca57",
+   "title": "Fully funded PhD positions in GeoAI and Earth System Science",
+   "university": "University of Florida",
+   "department": "UF/IFAS",
+   "advisor": "",
+   "city": "",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Environmental Engineering",
+   "topics": [
+    "GeoAI",
+    "earth system science",
+    "ecosystem services",
+    "geospatial analysis"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded PhD positions",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the UF/IFAS labs supporting the position.",
+   "summary": "Fully funded PhD positions are available focusing on carbon-water ecosystem services through geospatial AI and earth system science. The positions are associated with the Ecosystem Service and Geospatial AI Lab and the Landscape Ecology and Sustainability Science Lab.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "category": "main"
+  }
+ },
+ "8f305267b3fb": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "8f305267b3fb",
+   "title": "Artificial Intelligence and Computer Vision for Stormwater Infrastructure",
+   "university": "Marquette University",
+   "department": "Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "Milwaukee",
+   "state": "Wisconsin",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "Artificial Intelligence",
+    "Computer Vision",
+    "Stormwater Infrastructure",
+    "Remote Sensing"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded graduate research assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Rolling",
+   "start_term": "Summer or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a statement of interest and résumé or CV to Dr. Walter McDonald and complete the Marquette University graduate school application.",
+   "summary": "This graduate research assistantship focuses on developing automated inspection methods for stormwater detention ponds using artificial intelligence and computer vision. The student will analyze drone and satellite imagery to identify infrastructure conditions such as sediment accumulation and vegetation overgrowth.",
+   "url": "https://www.egu.eu/jobs/8881/fully-funded-msphd-research-assistantships-in-ai-and-remote-sensing-for-water-resources",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "91bfe6891799": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "91bfe6891799",
+   "title": "Ph.D. and M.S. study in Civil and Environmental Engineering",
+   "university": "Colorado State University",
+   "department": "Civil and Environmental Engineering",
+   "advisor": "Rachel Brennan",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Environmental Engineering",
+   "topics": [
+    "civil engineering",
+    "environmental engineering",
+    "water resources"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application through the Civil and Environmental Engineering program admissions.",
+   "summary": "The Civil and Environmental Engineering program is accepting applications for Fall 2027 graduate study. The program brings together advanced research and education across civil and environmental engineering fields.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "category": "main"
+  }
+ },
+ "a02dcc96c534": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "a02dcc96c534",
+   "title": "Graduate Research Assistantships in Insect Ecology and Agtech",
+   "university": "Kansas State University",
+   "department": "Department of Entomology",
+   "advisor": "",
+   "city": "",
+   "state": "Kansas",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "agroecology",
+    "GIS",
+    "conservation biology",
+    "pollinator research"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded Graduate Research Assistantships",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Kim Eco Lab in the Department of Entomology.",
+   "summary": "The Kim Eco Lab is offering two fully funded Graduate Research Assistantships at the MSc or PhD level. Projects focus on land management, climate effects on insect pollinators, conservation biology, and GIS.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "category": "main"
+  }
+ },
+ "ad826e10185a": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "ad826e10185a",
+   "title": "Graduate Research Assistantships in AI and Remote Sensing for Water Resources",
+   "university": "Marquette University",
+   "department": "Department of Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "",
+   "state": "Wisconsin",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Dr. Walter McDonald in the Department of Civil, Construction, and Environmental Engineering at Marquette University is seeking PhD and/or Masters students. The research focuses on AI and remote sensing applied to water resources.",
+   "url": "https://findajob.agu.org/jobs/student-graduate/north-america",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-12",
+   "category": "main"
+  }
+ },
+ "bb98ddab6e95": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "bb98ddab6e95",
+   "title": "Fully funded M.S. research assistantships on BOND-AI, ARPO, and ARPO-Sensor Fusion",
+   "university": "University of Massachusetts Lowell",
+   "department": "Advanced Communication Networks Laboratory",
+   "advisor": "Vinod Vokkarane, Akyurtlu, Ranasingha, Stapleton",
+   "city": "Lowell",
+   "state": "Massachusetts",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "physics-informed AI",
+    "robotics",
+    "embedded systems",
+    "materials characterization"
+   ],
+   "funding_status": "Funded",
+   "funding": "Tuition and a stipend for a master's degree",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Open",
+   "start_term": "Spring or Fall 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Write to the director with a CV.",
+   "summary": "Students will pursue a master's degree while working on funded projects involving physics-informed AI, autonomous robotic planning, or multi-sensor intelligence fusion. Candidates should have a background in electrical engineering, computer science, mechanical engineering, or materials science.",
+   "url": "https://smartcyberphysical.org/positions.html",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "d6eb114f3ddb": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "d6eb114f3ddb",
+   "title": "Funded PhD and Master's Positions in Geomechanics for Rock Blasting",
+   "university": "École de technologie supérieure",
+   "department": "",
+   "advisor": "",
+   "city": "Montréal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "Geomechanics",
+    "Rock Blasting",
+    "Computational Mechanics",
+    "Rock Fragmentation"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Follow the application link on the École de technologie supérieure research portal.",
+   "summary": "This project integrates advanced geomechanics into rock blasting to improve safety, productivity, and excavation performance in mining and construction. Specific topics include blast-induced damage to rock slopes, numerical calibration for FEM and FDEM, and predicting rock fragmentation with discrete fracture networks.",
+   "url": "https://everyphd.com/phds/country/canada",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "e7c813e5d302": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "e7c813e5d302",
+   "title": "Ph.D. positions across the center's thrusts",
+   "university": "University of Massachusetts Lowell",
+   "department": "Center for Smart Cyber-Physical Systems",
+   "advisor": "",
+   "city": "Lowell",
+   "state": "Massachusetts",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "smart grid",
+    "optical networking",
+    "edge computing",
+    "cyber-physical control"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded doctoral positions open as awards start",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Rolling",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Write to the faculty member whose work matches yours and copy the director.",
+   "summary": "Funded doctoral positions are open across several research areas including smart grid cybersecurity, optical networking, fault-tolerant edge computing, and connected transportation. Applicants should have a strong background in electrical and computer engineering, computer science, or a related field.",
+   "url": "https://smartcyberphysical.org/positions.html",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
+ },
+ "f039fd090e22": {
+  "closed_on": "2026-12-14",
+  "listing": {
+   "id": "f039fd090e22",
+   "title": "NSF-funded M.S. Student Positions in Chemical Oceanography Lab",
+   "university": "San José State University",
+   "department": "Chemical Oceanography Lab / Moss Landing Marine Laboratories",
+   "advisor": "",
+   "city": "Moss Landing",
+   "state": "California",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Environmental Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Tuition and stipend support are available",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2027-02-15",
+   "deadline_note": "Applications due February 15",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the MLML M.S. Program admissions process.",
+   "summary": "Moss Landing Marine Laboratories at San José State University is offering MS positions focused on developing and applying new analytical approaches to improve ocean nutrient and trace-metal measurements. Students will engage in analytical chemistry, autonomous instrumentation, and ocean observing.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-07",
+   "category": "main"
+  }
  }
 }

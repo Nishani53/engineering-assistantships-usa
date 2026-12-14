@@ -1,17 +1,17 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 392,
- "minutes": 6.0,
+ "listings": 399,
+ "minutes": 6.5,
  "stats": {
-  "opened": 87,
-  "unchanged": 2,
-  "ai_checks": 64,
+  "opened": 80,
+  "unchanged": 5,
+  "ai_checks": 50,
   "rule_checks": 0,
-  "published_pages": 26,
-  "rejected_pages": 38,
-  "fetch_errors": 21,
+  "published_pages": 14,
+  "rejected_pages": 36,
+  "fetch_errors": 25,
   "carried_over": 0
  },
  "sources": {
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 14
+   "candidates": 13
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,16 +54,12 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 112,
+   "candidates": 104,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Graduate Assistantship in Freshwater Ecology",
-  "deadline long past: PhD Student for the Media Archaeology Lab",
-  "off-topic: Master's and PhD positions in RISE Youth Sport Lab",
-  "off-topic: MSc and PhD positions in Human-AI Interaction Lab",
-  "off-topic: Graduate positions in Social Robotics and AI"
+  "low confidence (0.00): MSCA PhD Scholarship in Automatic Control (Secure Control Sy"
  ]
 }
