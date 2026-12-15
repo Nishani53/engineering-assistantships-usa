@@ -1,17 +1,17 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 399,
- "minutes": 6.5,
+ "listings": 393,
+ "minutes": 8.7,
  "stats": {
-  "opened": 80,
-  "unchanged": 5,
-  "ai_checks": 50,
+  "opened": 104,
+  "unchanged": 4,
+  "ai_checks": 67,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 36,
-  "fetch_errors": 25,
+  "published_pages": 19,
+  "rejected_pages": 48,
+  "fetch_errors": 33,
   "carried_over": 0
  },
  "sources": {
@@ -25,7 +25,7 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 13
+   "candidates": 12
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
-   "candidates": 2
+   "candidates": 3
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
@@ -54,12 +54,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 104,
+   "candidates": 116,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): MSCA PhD Scholarship in Automatic Control (Secure Control Sy"
+  "low confidence (0.50): PhD in Aerospace Engineering - Interplanetary Logistics",
+  "low confidence (0.50): PhD-position on Multiscale Simulation of Cold Gas Spraying P",
+  "low confidence (0.20): PhD scholarship in Photonic Integrated Circuits for Next-Gen",
+  "low confidence (0.10): PhD Opportunity in Closed-Loop Control of Visible Hybrid Pho"
  ]
 }
