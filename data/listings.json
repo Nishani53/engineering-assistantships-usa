@@ -1,9 +1,9 @@
 {
  "site": "Engineering Assistantships USA",
- "last_updated": "2026-12-15 02:13 EST",
- "count": 334,
+ "last_updated": "2026-12-15 23:41 EST",
+ "count": 358,
  "possibly_related": 44,
- "new_this_week": 238,
+ "new_this_week": 271,
  "fields": [
   "Civil & Structural Engineering",
   "Geotechnical Engineering",
@@ -24,6 +24,1256 @@
   "Other engineering field"
  ],
  "listings": [
+  {
+   "id": "178872dd0c5b",
+   "title": "PhD Position in Wearable Robotics and Biomechanics",
+   "university": "University of Calgary",
+   "department": "Adaptive Bionics Lab",
+   "advisor": "",
+   "city": "Calgary",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Biomedical Engineering",
+   "topics": [
+    "wearable robotics",
+    "biomechanics",
+    "assistive devices",
+    "musculoskeletal modelling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the lab website to check application details and contact the project leads.",
+   "summary": "The Adaptive Bionics Lab and the NFRF-funded Smartwear Revolution project at the University of Calgary are offering a fully funded PhD opportunity in wearable robotics and biomechanics. The research investigates musculoskeletal modelling and actuator design for wearable upper- and lower-limb assistive devices.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "ef9852f1edfd",
+   "title": "MASc and PhD Positions in Biomedical Engineering",
+   "university": "University of Waterloo",
+   "department": "Biomedical Engineering Graduate Program",
+   "advisor": "",
+   "city": "Waterloo",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Biomedical Engineering",
+   "topics": [
+    "biomedical engineering",
+    "orthopaedic devices",
+    "biomechanics",
+    "3D printing"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Biomechanics of Medical Devices Research Group for application instructions.",
+   "summary": "Fully funded MASc and PhD positions are available in Biomedical Engineering at the University of Waterloo, focused on orthopaedic medical device design. The research theme involves experimental biomechanics, medical device evaluation, mechanical testing, imaging, and 3D printing.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "0a679238761e",
+   "title": "Master's and PhD opportunities in railway track performance",
+   "university": "University of Alberta",
+   "department": "Department of Civil and Environmental Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Visit the Canadian Rail Research Laboratory website to contact the department regarding application steps.",
+   "summary": "This project defines railway track performance as the likelihood of reaching unsafe conditions through infrastructure investigation. Students will combine engineering analysis with statistics and machine learning using track deflection, wheel load, and ground penetrating radar data.",
+   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "dde64fc9061f",
+   "title": "Ph.D. Position in Multiscale Modeling of Materials Under Extreme Conditions",
+   "university": "See posting",
+   "department": "AIDE² Lab",
+   "advisor": "Dr. Kasra Momeni",
+   "city": "",
+   "state": "",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Materials Science & Engineering",
+   "topics": [
+    "multiscale modeling",
+    "materials under extreme conditions",
+    "molecular dynamics",
+    "computational mechanics"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Fall 2027 start",
+   "start_term": "Fall 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Interested candidates should email a CV, a brief statement of research interests, and references to the provided email address.",
+   "summary": "The successful candidate will work on multiscale modeling of materials under extreme conditions, with a focus on simulation of material synthesis and processing. The research involves phase-field modeling, molecular dynamics, finite-element analysis, and machine-learning surrogates.",
+   "url": "https://imechanica.org/phd-position-multiscale-modeling-materials-under-extreme-conditions-fall-2027-aide2-lab-0",
+   "sources": [
+    "iMechanica Jobs (mechanics and materials)"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "f7b3034bf9e8",
+   "title": "PhD in Civil and Structural Engineering - Seismic Performance of Volumetric Steel Modular Building Structures",
+   "university": "University of Alberta",
+   "department": "Steel Centre",
+   "advisor": "Ehsan Bazarchi",
+   "city": "Edmonton",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This PhD project investigates how structural requirements from the transportation and handling of prefabricated volumetric steel modules affect their seismic response and structural behavior. The research connects modular construction practice with earthquake engineering.",
+   "url": "https://www.applykite.com/search/positions/phd/all/structural-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "3d72631c16fb",
+   "title": "PhD position in Socio-Physical Infrastructure Systems Resilience",
+   "university": "University of Colorado Boulder",
+   "department": "Department of Civil, Environmental, and Architectural Engineering",
+   "advisor": "",
+   "city": "Boulder",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "Infrastructure resilience",
+    "Probabilistic methods",
+    "Structural engineering",
+    "Natural hazards",
+    "Computational methods"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded through a research assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the CEAE PhD program admission requirements.",
+   "summary": "The successful PhD student will join the Adaptive Socio-Physical Infrastructure Lab to develop computational and probabilistic methods for infrastructure resilience against hazards and climate stressors. The candidate will be enrolled in the Structural Engineering and Structural Mechanics track within the Department of Civil, Environmental, and Architectural Engineering.",
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/5750bb8c-2882-481b-9ddc-a7b73e486836?category-drop=3db29812-1443-4488-a3ba-62aa2b4c8004",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "b3601bf6355c",
+   "title": "MASc or PhD student in Permeable Pavement Roadway",
+   "university": "Carleton University",
+   "department": "",
+   "advisor": "Jennifer Drake",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "permeable pavement",
+    "civil engineering",
+    "roadway infrastructure"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The research will investigate Canada's first permeable pavement roadway shoulder as a sustainable civil and environmental engineering application. Students will study how permeable pavement can be used in roadway shoulder design and performance.",
+   "url": "https://www.applykite.com/search/positions/master/canada/mining-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "e5a67ac60ce0",
+   "title": "Graduate Research and Postdoctoral Opportunities in Transportation Research",
+   "university": "Massachusetts Institute of Technology",
+   "department": "Transportation",
+   "advisor": "Cathy Wu",
+   "city": "",
+   "state": "Massachusetts",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Transportation Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Cathy Wu's research group at MIT with your CV and research interests.",
+   "summary": "The group conducts problem-driven research in transportation, addressing real-world challenges related to safety, affordability, access, sustainability, and efficiency. Its work uses advanced artificial intelligence and optimization methods to improve transportation systems and their impact on society.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "b4d829c2235d",
+   "title": "Graduate Research Assistantships in Critical Minerals",
+   "university": "Missouri University of Science and Technology",
+   "department": "Materials Science and Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Missouri",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Materials Science & Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "graduate research assistantships",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Missouri University of Science and Technology graduate admissions portal.",
+   "summary": "The opportunities span several strategically important research areas, including mineral processing, extractive metallurgy, materials recovery, and supply chain analysis. Students may contribute to research addressing how critical mineral resources are processed, valuable materials are recovered, and mineral supply chains are analyzed.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "bf3371b505db",
+   "title": "PhD, MS, and Postdoctoral Research Opportunities in Industrial Artificial Intelligence",
+   "university": "University of Maryland, College Park",
+   "department": "Industrial Artificial Intelligence Center",
+   "advisor": "Jay Lee",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Industrial & Systems Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The center focuses on Industrial Artificial Intelligence and the broader intersection of Computer Science, Industrial Engineering, Mechanical Engineering, Electrical Engineering, and related applied AI fields. Research themes highlighted in the post include Industrial Physical AI and Domain Foundation Models.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c2b68fbc0d6f",
+   "title": "Joint Doctoral Program in Electrical and Computer Engineering",
+   "university": "San Diego State University",
+   "department": "Electrical and Computer Engineering",
+   "advisor": "Tong Huang",
+   "city": "",
+   "state": "California",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The research focus is on electric energy systems, especially resilience of electricity infrastructure, domain-tailored AI, cyber-physical security, and modeling/control for inverter-based resource (IBR)-dominated grids. Students will work with Dr. Tong Huang and a UCSD co-advisor.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "9c7a01deb9fe",
+   "title": "Fully funded PhD position in Civil & Architectural Engineering",
+   "university": "University of Miami",
+   "department": "Civil and Architectural Engineering",
+   "advisor": "",
+   "city": "Miami",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "concrete",
+    "coastal engineering",
+    "resilience engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Contact the department or group to express interest and submit application materials.",
+   "summary": "The University of Miami is seeking a doctoral student for a fully funded PhD position in civil and architectural engineering starting in Fall 2027. The research will focus on concrete, coastal, or resilience topics, with the specific project to be determined later.",
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/b9aa44a8-0a83-456f-ac4a-1a30139aa66d?category-drop=625c945a-8584-4fbf-8b45-50539b11a5d3",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "73de2121ad94",
+   "title": "Multiple fully funded positions in the Computational Complex Engineered Systems Design Lab",
+   "university": "Penn State University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Pennsylvania",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Aerospace Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Penn State University is recruiting MS and PhD students for fully funded research positions focusing on aerospace engineering, computational mathematics, and artificial intelligence. Students will contribute to computational approaches for the design and analysis of complex engineered systems.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "5aa42988b4d0",
+   "title": "PhD positions in Computer Architecture and Hardware Security",
+   "university": "University of North Carolina at Charlotte",
+   "department": "Department of Electrical and Computer Engineering",
+   "advisor": "Hafizul Islam Chowdhuryy",
+   "city": "",
+   "state": "North Carolina",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Electrical and Computer Engineering at the University of North Carolina at Charlotte is recruiting multiple PhD students to research computer architecture and hardware security. Projects address microarchitectural side channels, secure processor architectures, and trusted execution.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "20de5c6b219c",
+   "title": "PhD student in AI and IoT for Agricultural Decision Support",
+   "university": "University of Florida",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Watershed Hydrology and AI Modeling Lab is seeking a PhD student to work on artificial intelligence, remote sensing, and IoT technologies for agricultural decision support. The research focuses on understanding agricultural and environmental systems with an emphasis on grazing lands and management.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "ad14e8cdfec2",
+   "title": "PhD student in Robotic Prosthesis Behaviors",
+   "university": "Montana State University",
+   "department": "Electrical and Computer Engineering Department",
+   "advisor": "Shane King",
+   "city": "",
+   "state": "Montana",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Shane King's research group is recruiting PhD students for Fall 2027 to develop robotic prosthesis behaviors supporting balance and stumble recovery. Research involves design and control of robotic prostheses, human movement biomechanics, and neuromuscular stimulation.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "685ae12b2704",
+   "title": "Predoctoral Appointee for High-Performance Computing Analytics",
+   "university": "Argonne National Laboratory",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Illinois",
+   "country": "United States",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Computer Engineering & Robotics",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Argonne National Laboratory is seeking a predoctoral appointee to join its multidisciplinary AI/ML group and high-performance computing engineers. The project focuses on developing analytics capabilities and making facility systems and services more observable and useful.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c9d17c35911c",
+   "title": "Ph.D. Students and Postdoctoral Researchers for Infrastructure Resilience",
+   "university": "The University of Texas at Arlington",
+   "department": "",
+   "advisor": "Mohsen Shahandashti and Abhijit Roy",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The North Texas Initiative for Resilient Infrastructure is recruiting PhD students beginning in Spring or Fall 2027 to make infrastructure systems more resilient and sustainable. The interdisciplinary team brings together engineers and data scientists to address real-world challenges.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "43fc5940f8ab",
+   "title": "PhD Students in Resilient and Intelligent Manufacturing",
+   "university": "Oakland University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Industrial & Systems Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Oakland University is recruiting PhD students for a research group working on resilient and intelligent manufacturing. Project areas include robotic automation, virtual commissioning, AI-enhanced simulations, and digital twins.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/robotics"
+   ]
+  },
+  {
+   "id": "4c9863b0198f",
+   "title": "PhD Graduate Research Assistant in Weed Ecology and Soil Health",
+   "university": "Colorado State University",
+   "department": "Department of Agricultural Biology",
+   "advisor": "",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Partially funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Colorado State University is advertising a PhD position supported by a Western SARE Grant focusing on evaluating annual living mulches as a sustainable weed-management strategy. The student will study how living mulches suppress weeds through physical competition and allelopathic effects.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "44eab513a430",
+   "title": "Fully funded PhD position in Industrial Engineering",
+   "university": "Texas A&M University–Corpus Christi",
+   "department": "Industrial Engineering",
+   "advisor": "",
+   "city": "Corpus Christi",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Industrial & Systems Engineering",
+   "topics": [
+    "operations research",
+    "optimization under uncertainty",
+    "machine learning",
+    "human systems integration",
+    "risk communication"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027 or Fall 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Contact the supervising assistant professor for application instructions.",
+   "summary": "The doctoral student will conduct research on operations research, optimization under uncertainty, network optimization, and machine learning. Additionally, the project focuses on human systems integration and human-centered risk communication.",
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/b3e6120d-216b-4110-ba36-821548ce29dd?category-drop=520ed6da-b3df-40a1-be5d-885ef0c4480e",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "3e1561dcfbe6",
+   "title": "PhD Position in Electrical and Computer Engineering",
+   "university": "Montana State University",
+   "department": "Electrical and Computer Engineering Department",
+   "advisor": "Shane King",
+   "city": "Bozeman",
+   "state": "Montana",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "Robotics",
+    "Biomechanics",
+    "Prostheses",
+    "Control Systems"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact advisor Shane King regarding application instructions for the Fall 2027 term.",
+   "summary": "The research group develops robotic prosthesis behaviors that support balance and stumble recovery. Research topics may include robotic prosthesis design and control, human movement biomechanics, and haptic feedback.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "29c7866ea9b8",
+   "title": "Graduate Research Assistant in Hydrology and Water Quality",
+   "university": "Michigan State University",
+   "department": "Hydrology and Water Quality Research Laboratory",
+   "advisor": "Subhasis Giri",
+   "city": "East Lansing",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "Hydrology",
+    "Water Quality",
+    "PFAS",
+    "Agricultural Practices"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Subhasis Giri for application details.",
+   "summary": "The project investigates how sustainable agricultural practices can mitigate the transport, retention, and crop uptake of PFAS contaminants. The researcher will study the role of management practices like no-till farming and cover crops.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "6affda2670d6",
+   "title": "Ph.D. Opportunities in Infrastructure Resilience",
+   "university": "The University of Texas at Arlington",
+   "department": "North Texas Initiative for Resilient Infrastructure (NTIRI)",
+   "advisor": "Mohsen Shahandashti and Abhijit Roy",
+   "city": "Arlington",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "Infrastructure Resilience",
+    "Sustainability",
+    "Civil Engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact the initiative directors to apply for Spring or Fall 2027.",
+   "summary": "The North Texas Initiative for Resilient Infrastructure focuses on making infrastructure systems more resilient, sustainable, and human-centric. The team brings together engineers and data scientists to address real-world challenges.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "109b781119cb",
+   "title": "M.S. or Ph.D. Position in Meteorology and Severe Thunderstorms",
+   "university": "Central Michigan University",
+   "department": "College of Science and Engineering",
+   "advisor": "Jason Keeler",
+   "city": "Mount Pleasant",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Other engineering field",
+   "topics": [
+    "Meteorology",
+    "Severe Thunderstorms",
+    "Thermodynamics"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Associate Professor Jason Keeler for application details.",
+   "summary": "The project investigates how melting hail influences thunderstorm cold pool structure and thermodynamics. Students will analyze extensive observational datasets collected during the ICECHIP field campaign.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "8b64396842d3",
+   "title": "PhD positions in GeoAI, Disasters, and Environmental Health",
+   "university": "Louisiana State University",
+   "department": "Department of Environmental Sciences",
+   "advisor": "ABEDIN Lab",
+   "city": "Baton Rouge",
+   "state": "Louisiana",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Environmental Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The ABEDIN Lab is offering PhD positions focusing on GeoAI, disasters, and environmental health. The work is well suited for students interested in hazards, resilience, and environmental health using GIS, remote sensing, and data science.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/robotics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "fdc00302a03b",
+   "title": "Fully Funded PhD Position in Offshore Wind Energy",
+   "university": "University of British Columbia",
+   "department": "School of Engineering, UBC Okanagan CFD Lab",
+   "advisor": "Prof. Joshua Brinkerhoff and Prof. Rajeev Jaiman",
+   "city": "Kelowna",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "offshore wind energy",
+    "computational fluid dynamics",
+    "multi-physics modeling",
+    "fluid mechanics"
+   ],
+   "funding_status": "Funded",
+   "funding": "NSERC-funded research assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Open until filled",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send your CV and cover letter using the link in the original advertisement.",
+   "summary": "The successful PhD student will develop multi-physics modelling and virtual operating frameworks for offshore renewable energy in Canadian Arctic conditions. The research involves computational fluid dynamics, aero-hydro-structural interaction, and atmospheric modeling in collaboration with Elomatic.",
+   "url": "https://phdfinder.com/2026/12/11/canada-fully-funded-phd-position-in-offshore-wind-energy-at-ubc",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "129ffa25c737",
+   "title": "Ph.D. Graduate Research Assistantship — Plant Pathogen Metagenomics and Bioinformatics",
+   "university": "Oklahoma State University",
+   "department": "Department of Entomology and Plant Pathology",
+   "advisor": "Dr. Andres S. Espindola",
+   "city": "Stillwater",
+   "state": "Oklahoma",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Bioinformatics",
+    "Metagenomics",
+    "Plant Pathology",
+    "Computational Biology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Review will begin immediately and continue until filled",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a cover letter, CV, and contact information for three professional references via email.",
+   "summary": "The selected student will develop and apply bioinformatics pipelines for pathogen detection and identification using metagenomic and targeted sequencing data. The research will connect computational methods with practical challenges in plant disease diagnosis and agricultural biosecurity.",
+   "url": "https://jobs.apsnet.org/job/ph-d-graduate-research-assistantship-plant-pathogen-metagenomics-and-bioinformatics-stillwater-oklahoma-1643",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c24b4ab97d1f",
+   "title": "PhD Fellowship in Civil and Environmental Engineering",
+   "university": "Colorado State University",
+   "department": "Civil and Environmental Engineering",
+   "advisor": "Ryan Smith",
+   "city": "Fort Collins",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "coastal land subsidence",
+    "flood risk",
+    "infrastructure resilience"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fellowship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Open",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the department or faculty member for application guidelines.",
+   "summary": "Colorado State University is recruiting a PhD student for a fellowship focused on coastal land subsidence, flood risk, and infrastructure resilience. The project will investigate which communities and infrastructure systems face the greatest risks when land subsidence amplifies coastal flooding.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/all/hydrology"
+   ]
+  },
+  {
+   "id": "08acaab565ae",
+   "title": "PhD Student in Nanoplastic-Microbe-Plant Interactions",
+   "university": "Utah State University",
+   "department": "",
+   "advisor": "Liyuan (Joanna) Hou",
+   "city": "Logan",
+   "state": "Utah",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "nanoplastics",
+    "environmental biotechnology",
+    "soil-plant-microbe"
+   ],
+   "funding_status": "Funded",
+   "funding": "four-year funded research position supported by a USDA-NIFA grant",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Open",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact the department or advisor for application instructions.",
+   "summary": "Utah State University is recruiting a PhD student for a four-year funded research position beginning in Fall 2027. The project investigates nanoplastic-microbe-plant interactions and how these pollutants affect microbial communities and plants.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "667e85ac4fde",
+   "title": "Fully Funded PhD Position in Soil Nitrogen Cycling",
+   "university": "University of Tennessee Institute of Agriculture",
+   "department": "Institute of Agriculture",
+   "advisor": "",
+   "city": "Knoxville",
+   "state": "Tennessee",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "soil nitrogen",
+    "forage production",
+    "soil water dynamics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded PhD position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Open",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the University of Tennessee Institute of Agriculture admissions process.",
+   "summary": "This doctoral project investigates how agricultural management practices influence soil processes and forage production in native warm-season grass systems. The research will focus on soil nitrogen cycling, biological nitrogen fixation and soil water dynamics under organic native grasses.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "358f0eb6607f",
+   "title": "Funded PhD Opening in Pavement Mechanics",
+   "university": "Arizona State University",
+   "department": "School of Sustainable Engineering and the Built Environment",
+   "advisor": "Angeli Jayme",
+   "city": "Tempe",
+   "state": "Arizona",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "pavement mechanics",
+    "infrastructure materials",
+    "civil engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded PhD opening",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Open",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Assistant Professor Angeli Jayme and apply through the university admissions portal.",
+   "summary": "Arizona State University is advertising a funded PhD opening in Pavement Mechanics within the Jayme Research Group in the School of Sustainable Engineering and the Built Environment. The position focuses on pavement mechanics, infrastructure materials, and related civil engineering research.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "e05c297f0ae7",
+   "title": "MESc and PhD Positions in Experimental Fluid Mechanics",
+   "university": "Western University of Ontario",
+   "department": "Mechanical and Materials Engineering",
+   "advisor": "",
+   "city": "London",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-15",
+   "deadline_note": "Closure Date Jan 15 2027",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Please check the university admissions page for application instructions.",
+   "summary": "This position offers graduate studies focusing on experimental fluid mechanics research. Students will engage in laboratory work and fluid dynamics analysis.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027"
+   ]
+  },
+  {
+   "id": "6880c09cb04d",
+   "title": "PhD Position in Soft Responsive Materials",
+   "university": "Georgia Tech",
+   "department": "School of Materials Science and Engineering",
+   "advisor": "Shucong Li",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Materials Science & Engineering",
+   "topics": [
+    "soft responsive materials",
+    "polymer chemistry",
+    "soft robotics",
+    "advanced manufacturing"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Email your CV and a short note on your research interests to the supervising professor.",
+   "summary": "The Soft Responsive Materials Laboratory at Georgia Tech is recruiting PhD and M.S. students for Fall 2027 to work on programming soft matter for motion, transport, and adaptation. The research combines polymer chemistry, advanced manufacturing, mechanics, and bioinspired design for applications in soft robotics and intelligent systems.",
+   "url": "https://phdfinder.com/2026/12/07/usa-phd-position-in-soft-responsive-materials-at-georgia-tech",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "a5582b21b8bb",
+   "title": "PhD & MSc Position in AI",
+   "university": "McGill University",
+   "department": "School of Computer Science",
+   "advisor": "",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Other engineering field",
+   "topics": [
+    "Machine Learning",
+    "Climate Modeling",
+    "Computer Vision",
+    "Geospatial Models"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Apply through the Mila platform or the McGill School of Computer Science portal.",
+   "summary": "Graduate students are sought to work on application-driven machine learning projects focusing on climate and biodiversity. The research topics include geospatial models, physics-informed machine learning for climate modeling, and computer vision for biodiversity monitoring.",
+   "url": "https://phdfinder.com/2026/11/25/canada-phd-msc-position-in-ai-at-mcgill-university-fully-funded",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "40cd91eebc36",
+   "title": "Graduate Research Assistant - Renewable and Sustainable Energy",
+   "university": "University of Waterloo",
+   "department": "School of Environment",
+   "advisor": "",
+   "city": "Waterloo",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Energy & Nuclear Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "$58.46/ hour",
+   "tuition": "Not stated",
+   "deadline": "2026-12-11",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Waterloo is seeking a PhD student in the Faculty of Environment to work as a Graduate Research Assistant focusing on renewable and sustainable energy. The appointment involves 180 total hours of research on topics related to renewable energy policy, regulation, and planning.",
+   "url": "https://ca.talent.com/view?id=649001302393749747",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "checked_by": "AI",
+   "confidence": 0.8
+  },
   {
    "id": "48f5b9545102",
    "title": "PhD in Active Tectonics and Earthquake Hazards",
@@ -59,6 +1309,43 @@
    "last_checked": "2026-12-15",
    "checked_by": "AI",
    "confidence": 0.85
+  },
+  {
+   "id": "d0d73a4026ae",
+   "title": "Master's and PhD Positions in Mechatronics and Electrified Vehicles",
+   "university": "McMaster University",
+   "department": "McMaster Automotive Resource Centre",
+   "advisor": "Ryan Ahmed",
+   "city": "Hamilton",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "electrified vehicles",
+    "mechatronics",
+    "artificial intelligence",
+    "energy storage"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Ryan Ahmed with a CV and transcript.",
+   "summary": "Successful candidates will join Professor Ryan Ahmed's group at the McMaster Automotive Resource Centre to work on electrified vehicles and smart mobility. Research spans artificial intelligence, mechatronics engineering, energy storage systems, and electric powertrains.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "4626e46a385b",
@@ -101,41 +1388,118 @@
    ]
   },
   {
-   "id": "d0d73a4026ae",
-   "title": "Master's and PhD Positions in Mechatronics and Electrified Vehicles",
-   "university": "McMaster University",
-   "department": "McMaster Automotive Resource Centre",
-   "advisor": "Ryan Ahmed",
-   "city": "Hamilton",
+   "id": "724b4e0307d2",
+   "title": "PhD Student - RECYCLEAN Canada Project",
+   "university": "University of Toronto",
+   "department": "Engineering",
+   "advisor": "Aimy Bazylak",
+   "city": "Toronto",
    "state": "Ontario",
    "country": "Canada",
    "category": "main",
-   "degree": "MS or PhD",
-   "field": "Electrical & Electronics Engineering",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
    "topics": [
-    "electrified vehicles",
-    "mechatronics",
-    "artificial intelligence",
-    "energy storage"
+    "fuel cells",
+    "electrolyzers",
+    "lithium-ion batteries",
+    "critical minerals"
    ],
-   "funding_status": "Funded",
+   "funding_status": "Not stated",
    "funding": "",
    "stipend": "",
-   "tuition": "Covered",
+   "tuition": "Not stated",
    "deadline": "",
    "deadline_note": "",
-   "start_term": "Fall 2027",
+   "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Contact Professor Ryan Ahmed with a CV and transcript.",
-   "summary": "Successful candidates will join Professor Ryan Ahmed's group at the McMaster Automotive Resource Centre to work on electrified vehicles and smart mobility. Research spans artificial intelligence, mechatronics engineering, energy storage systems, and electric powertrains.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering",
+   "how_to_apply": "Contact the advisor directly to express interest.",
+   "summary": "The student will join the University of Toronto Engineering community to work on the RECYCLEAN Canada project focusing on recycling and recovery of critical minerals and PFAS from electrochemical energy technologies. Research will address fuel cells, electrolyzers, and lithium-ion batteries with connections to clean energy development.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-15",
    "last_checked": "2026-12-15",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/agriculture"
+   ]
+  },
+  {
+   "id": "ab596517597e",
+   "title": "Fully Funded PhD Position in Energy Management Systems and Battery Management Systems",
+   "university": "Concordia University",
+   "department": "",
+   "advisor": "Karim Zaghib",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "energy management",
+    "battery management systems",
+    "lithium-ion batteries",
+    "low-temperature operation"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2026",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Karim Zaghib with application materials.",
+   "summary": "The successful PhD student will work on intelligent energy management algorithms for coordinating battery storage, hydrogen fuel cells, and solar PV. The research focuses on advanced lithium-ion battery technologies under extreme low-temperature conditions.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "5d90b07d1072",
+   "title": "MASc or PhD Student in Sustainable Civil and Environmental Engineering",
+   "university": "Carleton University",
+   "department": "Department of Civil and Environmental Engineering",
+   "advisor": "Jennifer Drake",
+   "city": "Ottawa",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "permeable pavement",
+    "roadway infrastructure",
+    "sustainable engineering",
+    "stormwater management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded graduate position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Associate Professor Jennifer Drake with a CV and transcript.",
+   "summary": "The research will investigate Canada's first permeable pavement roadway shoulder as a sustainable civil and environmental engineering application. Students will study how permeable pavement can be utilized in innovative roadway infrastructure design and performance.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 0.9
   },
   {
    "id": "1fdac1e5ab80",
@@ -395,117 +1759,6 @@
    "last_checked": "2026-12-15",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "724b4e0307d2",
-   "title": "PhD Student - RECYCLEAN Canada Project",
-   "university": "University of Toronto",
-   "department": "Engineering",
-   "advisor": "Aimy Bazylak",
-   "city": "Toronto",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Chemical & Biomolecular Engineering",
-   "topics": [
-    "fuel cells",
-    "electrolyzers",
-    "lithium-ion batteries",
-    "critical minerals"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the advisor directly to express interest.",
-   "summary": "The student will join the University of Toronto Engineering community to work on the RECYCLEAN Canada project focusing on recycling and recovery of critical minerals and PFAS from electrochemical energy technologies. Research will address fuel cells, electrolyzers, and lithium-ion batteries with connections to clean energy development.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "ab596517597e",
-   "title": "Fully Funded PhD Position in Energy Management Systems and Battery Management Systems",
-   "university": "Concordia University",
-   "department": "",
-   "advisor": "Karim Zaghib",
-   "city": "Montreal",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Electrical & Electronics Engineering",
-   "topics": [
-    "energy management",
-    "battery management systems",
-    "lithium-ion batteries",
-    "low-temperature operation"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded position",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2026",
-   "international": "Not stated",
-   "how_to_apply": "Contact Professor Karim Zaghib with application materials.",
-   "summary": "The successful PhD student will work on intelligent energy management algorithms for coordinating battery storage, hydrogen fuel cells, and solar PV. The research focuses on advanced lithium-ion battery technologies under extreme low-temperature conditions.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "5d90b07d1072",
-   "title": "MASc or PhD Student in Sustainable Civil and Environmental Engineering",
-   "university": "Carleton University",
-   "department": "Department of Civil and Environmental Engineering",
-   "advisor": "Jennifer Drake",
-   "city": "Ottawa",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Civil & Structural Engineering",
-   "topics": [
-    "permeable pavement",
-    "roadway infrastructure",
-    "sustainable engineering",
-    "stormwater management"
-   ],
-   "funding_status": "Funded",
-   "funding": "Funded graduate position",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Contact Associate Professor Jennifer Drake with a CV and transcript.",
-   "summary": "The research will investigate Canada's first permeable pavement roadway shoulder as a sustainable civil and environmental engineering application. Students will study how permeable pavement can be utilized in innovative roadway infrastructure design and performance.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 0.9
   },
   {
    "id": "f16d5fcefc7a",
@@ -1211,41 +2464,39 @@
    "confidence": 1.0
   },
   {
-   "id": "2ba5e9377f24",
-   "title": "PhD, Master’s, and postdoctoral opportunities in advanced manufacturing",
+   "id": "752c03623ee1",
+   "title": "PhD, Master's, and Postdoctoral Opportunities in Advanced Manufacturing",
    "university": "Johns Hopkins University",
-   "department": "",
+   "department": "Advanced Manufacturing",
    "advisor": "",
    "city": "",
    "state": "Maryland",
    "country": "United States",
    "category": "main",
    "degree": "MS or PhD",
-   "field": "Mechanical Engineering",
-   "topics": [
-    "advanced manufacturing",
-    "additive manufacturing",
-    "soft robotics",
-    "biomaterials"
-   ],
+   "field": "Materials Science & Engineering",
+   "topics": [],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "fully funded PhD, Master's, and postdoctoral opportunities",
    "stipend": "",
    "tuition": "Covered",
    "deadline": "",
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Johns Hopkins University is advertising fully funded graduate opportunities in advanced manufacturing spanning multiple engineering disciplines. Students and researchers may engage in topics connecting manufacturing processes with materials science, robotics, and computational methods.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/medical-science",
+   "how_to_apply": "Visit the Johns Hopkins University admissions and department website to apply.",
+   "summary": "The research spans additive manufacturing, architected materials, soft robotics, 3D bioprinting, metamaterials, machine learning, and bioinspired structures. Students and researchers may work at the intersection of materials science, mechanical engineering, robotics, biomedical engineering, and computational methods.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-16",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/medical-science"
+   ]
   },
   {
    "id": "116515516f68",
@@ -1550,6 +2801,50 @@
    "confidence": 0.85
   },
   {
+   "id": "6cd6f2e7e358",
+   "title": "PhD in Electrochemical Energy Conversion and Storage Device Recycling",
+   "university": "University of Toronto",
+   "department": "",
+   "advisor": "",
+   "city": "Toronto",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [
+    "Energy storage",
+    "Recycling",
+    "Fuel cells",
+    "Batteries"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the University of Toronto graduate admissions portal for the Recyclean project.",
+   "summary": "This fully funded PhD opportunity within the NFRF Recyclean Project at the University of Toronto focuses on electrochemical energy conversion and storage device recycling. The research investigates clean recycling methods and recycle-friendly designs for fuel cells, electrolyzers, and batteries to recover critical minerals.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mining-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/agriculture",
+    "https://www.applykite.com/search/positions/phd/canada/biomedical-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering"
+   ]
+  },
+  {
    "id": "800968d360a7",
    "title": "Graduate Research Assistant (MS/PhD) in Clinical Biomechanics & Wearable Robotics",
    "university": "University of Utah",
@@ -1619,36 +2914,43 @@
    "confidence": 0.9
   },
   {
-   "id": "022da22bd1c3",
+   "id": "bb7aaec09af7",
    "title": "PhD Opportunity in Seismology, Geophysics, and Computational Earth Science",
    "university": "University of Rochester",
-   "department": "Planetary Imaging & Earth Hazards Lab",
+   "department": "",
    "advisor": "Tolulope Olugboji",
-   "city": "",
+   "city": "Rochester",
    "state": "New York",
    "country": "United States",
    "category": "main",
    "degree": "PhD",
    "field": "Other engineering field",
-   "topics": [],
+   "topics": [
+    "seismology",
+    "geophysics",
+    "computational Earth science"
+   ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "fully funded NSF-funded project",
    "stipend": "",
-   "tuition": "Not stated",
+   "tuition": "Covered",
    "deadline": "",
-   "deadline_note": "",
+   "deadline_note": "Open",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This NSF-funded project will build open seismic models of Africa’s crust and mantle with an emphasis on the East African Rift. The research will use AfricaArray data to investigate regional Earth structure and connect computational imaging with geohazards research.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "how_to_apply": "Apply through the University of Rochester admissions system.",
+   "summary": "The University of Rochester is offering a fully funded PhD opportunity through Dr. Tolulope Olugboji's Planetary Imaging & Earth Hazards Lab. The NSF-funded project will build open seismic models of Africa’s crust and mantle, with a particular emphasis on the East African Rift.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-16",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/energy-engineering"
+   ]
   },
   {
    "id": "c3a8a07eb935",
@@ -1890,49 +3192,6 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering"
-   ]
-  },
-  {
-   "id": "6cd6f2e7e358",
-   "title": "PhD in Electrochemical Energy Conversion and Storage Device Recycling",
-   "university": "University of Toronto",
-   "department": "",
-   "advisor": "",
-   "city": "Toronto",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Chemical & Biomolecular Engineering",
-   "topics": [
-    "Energy storage",
-    "Recycling",
-    "Fuel cells",
-    "Batteries"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Apply through the University of Toronto graduate admissions portal for the Recyclean project.",
-   "summary": "This fully funded PhD opportunity within the NFRF Recyclean Project at the University of Toronto focuses on electrochemical energy conversion and storage device recycling. The research investigates clean recycling methods and recycle-friendly designs for fuel cells, electrolyzers, and batteries to recover critical minerals.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/mining-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering"
    ]
   },
   {
@@ -2300,7 +3559,10 @@
    "first_seen": "2026-12-13",
    "last_checked": "2026-12-13",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states"
+   ]
   },
   {
    "id": "d19c4ee454a2",
@@ -2571,7 +3833,8 @@
    "checked_by": "AI",
    "confidence": 0.95,
    "also_at": [
-    "https://www.applykite.com/search/positions/master/canada/architecture"
+    "https://www.applykite.com/search/positions/master/canada/architecture",
+    "https://www.applykite.com/search/positions/master/canada/mining-engineering"
    ]
   },
   {
@@ -2995,6 +4258,46 @@
    "confidence": 0.9
   },
   {
+   "id": "680eeb2984a2",
+   "title": "MSc and PhD Positions in Freshwater Science",
+   "university": "The University of British Columbia",
+   "department": "Department of Forest & Conservation Sciences",
+   "advisor": "Olden Lab",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "possible",
+   "degree": "MS or PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "freshwater science",
+    "conservation",
+    "resource management",
+    "aquatic systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the Olden Lab website for application instructions.",
+   "summary": "Graduate positions are available in freshwater science, management, and conservation at the Olden Lab. The research is centered on freshwater systems with connections to ecology, conservation, and resource management.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 0.8,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/machine-learning"
+   ]
+  },
+  {
    "id": "2075e0155d15",
    "title": "MSc Student in Solar Radiation Sensing Technology",
    "university": "University of Calgary",
@@ -3056,7 +4359,10 @@
    "first_seen": "2026-12-12",
    "last_checked": "2026-12-12",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/mining-engineering"
+   ]
   },
   {
    "id": "3ff606633b21",
@@ -3937,7 +5243,10 @@
    "first_seen": "2026-12-12",
    "last_checked": "2026-12-12",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/materials-science"
+   ]
   },
   {
    "id": "ec9addc1d1b9",
@@ -4137,46 +5446,6 @@
    "last_checked": "2026-12-12",
    "checked_by": "AI",
    "confidence": 0.95
-  },
-  {
-   "id": "680eeb2984a2",
-   "title": "MSc and PhD Positions in Freshwater Science",
-   "university": "The University of British Columbia",
-   "department": "Department of Forest & Conservation Sciences",
-   "advisor": "Olden Lab",
-   "city": "Vancouver",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "possible",
-   "degree": "MS or PhD",
-   "field": "Water Resources & Coastal Engineering",
-   "topics": [
-    "freshwater science",
-    "conservation",
-    "resource management",
-    "aquatic systems"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Check the Olden Lab website for application instructions.",
-   "summary": "Graduate positions are available in freshwater science, management, and conservation at the Olden Lab. The research is centered on freshwater systems with connections to ecology, conservation, and resource management.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-12",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 0.8,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/canada/machine-learning"
-   ]
   },
   {
    "id": "b0d552e61804",
@@ -5152,7 +6421,10 @@
    "first_seen": "2026-12-11",
    "last_checked": "2026-12-11",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/materials-science"
+   ]
   },
   {
    "id": "c8a3e28cfacd",
@@ -5799,7 +7071,11 @@
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145"
+   ]
   },
   {
    "id": "63a00879c345",
@@ -6041,9 +7317,9 @@
    "also_at": [
     "https://www.applykite.com/en-cn/search/positions/phd/all/polymer-science",
     "https://www.applykite.com/en-pk/search/positions/phd/united-states/robotics",
-    "https://www.applykite.com/search/positions/phd/united-states/chemistry",
-    "https://www.applykite.com/search/positions/phd/united-states/mechanical-engineering",
-    "https://www.applykite.com/search/positions/phd/united-states/robotics"
+    "https://www.applykite.com/search/positions/master/united-states/materials-science",
+    "https://www.applykite.com/search/positions/master/united-states/robotics",
+    "https://www.applykite.com/search/positions/phd/united-states/chemistry"
    ]
   },
   {
@@ -7827,7 +9103,10 @@
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/robotics"
+   ]
   },
   {
    "id": "d6c65aedc1a9",
@@ -8500,12 +9779,16 @@
    "summary": "The Wang Lab at Texas A&M University is seeking a Ph.D. student to research the systems biology and ecology of soil and plant microbiomes for environmental sustainability. The successful candidate will join an interdisciplinary group focusing on biotechnology and environmental applications starting in Summer or Fall 2027.",
    "url": "https://aeesp.org/jobs/4603",
    "sources": [
-    "AEESP Job Board (environmental engineering)"
+    "AEESP Job Board (environmental engineering)",
+    "Web search"
    ],
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/computer-science"
+   ]
   },
   {
    "id": "9cb49c76edb9",
@@ -8650,6 +9933,92 @@
    "also_at": [
     "https://careers.calstatela.edu/la/en-us/job/563476/202627-graduate-assistant-12-month-mechanical-engineering",
     "https://jobs.calpoly.edu/cw/en-us/job/563476/202627-graduate-assistant-12-month-mechanical-engineering"
+   ]
+  },
+  {
+   "id": "b92d02ffb654",
+   "title": "Fully Funded PhD Position in Energy Storage Modelling and Intelligent Energy Management",
+   "university": "Concordia University",
+   "department": "Volt-Age research environment",
+   "advisor": "Karim Zaghib",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "energy storage modelling",
+    "battery degradation",
+    "predictive modelling",
+    "lifecycle performance"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Volt-Age research environment or contact Professor Karim Zaghib.",
+   "summary": "The project aims to develop physics-based and data-driven models for battery charging, discharging, degradation, and lifecycle performance. The research focus includes battery management strategies and predictive modelling for battery degradation.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/machine-learning",
+    "https://www.applykite.com/search/positions/phd/canada/civil-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/machine-learning"
+   ]
+  },
+  {
+   "id": "682fd2dbdf8f",
+   "title": "PhD in Hydraulic Engineering",
+   "university": "Université de Sherbrooke",
+   "department": "Civil and Building Engineering",
+   "advisor": "Pengcheng Li",
+   "city": "Sherbrooke",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "Hydraulic engineering",
+    "Environmental hydraulics",
+    "Artificial intelligence",
+    "River flows"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Pengcheng Li directly via the department website to apply.",
+   "summary": "Pengcheng Li's group at Université de Sherbrooke is recruiting two fully funded PhD students in hydraulic engineering to study water movement and effective management of hydraulic systems and natural waterways. Research areas span environmental hydraulics, air-water flows, artificial intelligence and physics-informed modeling, and ecological restoration.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mining-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-15",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering",
+    "https://www.applykite.com/search/positions/phd/all/fluid-mechanics",
+    "https://www.applykite.com/search/positions/phd/canada/biomedical-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/civil-engineering",
+    "https://www.applykite.com/search/positions/phd/canada/fluid-mechanics"
    ]
   },
   {
@@ -8845,119 +10214,6 @@
    ]
   },
   {
-   "id": "682fd2dbdf8f",
-   "title": "PhD in Hydraulic Engineering",
-   "university": "Université de Sherbrooke",
-   "department": "Civil and Building Engineering",
-   "advisor": "Pengcheng Li",
-   "city": "Sherbrooke",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water Resources & Coastal Engineering",
-   "topics": [
-    "Hydraulic engineering",
-    "Environmental hydraulics",
-    "Artificial intelligence",
-    "River flows"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact Professor Pengcheng Li directly via the department website to apply.",
-   "summary": "Pengcheng Li's group at Université de Sherbrooke is recruiting two fully funded PhD students in hydraulic engineering to study water movement and effective management of hydraulic systems and natural waterways. Research areas span environmental hydraulics, air-water flows, artificial intelligence and physics-informed modeling, and ecological restoration.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/mining-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-08",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/all/fluid-mechanics",
-    "https://www.applykite.com/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/civil-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/fluid-mechanics"
-   ]
-  },
-  {
-   "id": "5bcc8fab812a",
-   "title": "PhD opportunity in wearable robotics and biomechanics",
-   "university": "University of Calgary",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Alberta",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Biomedical Engineering",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The student will investigate musculoskeletal modelling and actuator design for wearable upper- and lower-limb assistive devices within the Adaptive Bionics Lab. The project combines biomechanical analysis, computational modelling, and robotic actuator development to support human movement.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-08",
-   "last_checked": "2026-12-08",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/en-bd/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/biomedical-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering"
-   ]
-  },
-  {
-   "id": "1e93b2a1bb3d",
-   "title": "PhD in human-centered AI for healthcare",
-   "university": "Polytechnique Montréal",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Computer Engineering & Robotics",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The project focuses on building and evaluating new artificial intelligence methods that work in real-world care settings, such as conversational AI co-designed with patients. Research directions include large language models, context-aware AI, and human-centered evaluation.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-08",
-   "last_checked": "2026-12-08",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
    "id": "e2a24e8733f2",
    "title": "M.S. and Ph.D. Student Positions in Agricultural and Biological Engineering",
    "university": "Purdue University",
@@ -9065,48 +10321,6 @@
    "last_checked": "2026-12-08",
    "checked_by": "AI",
    "confidence": 0.9
-  },
-  {
-   "id": "b92d02ffb654",
-   "title": "Fully Funded PhD Position in Energy Storage Modelling and Intelligent Energy Management",
-   "university": "Concordia University",
-   "department": "Volt-Age research environment",
-   "advisor": "Karim Zaghib",
-   "city": "Montreal",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Electrical & Electronics Engineering",
-   "topics": [
-    "energy storage modelling",
-    "battery degradation",
-    "predictive modelling",
-    "lifecycle performance"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded position",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Apply through the Volt-Age research environment or contact Professor Karim Zaghib.",
-   "summary": "The project aims to develop physics-based and data-driven models for battery charging, discharging, degradation, and lifecycle performance. The research focus includes battery management strategies and predictive modelling for battery degradation.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-08",
-   "last_checked": "2026-12-15",
-   "checked_by": "AI",
-   "confidence": 0.9,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/canada/machine-learning",
-    "https://www.applykite.com/search/positions/phd/canada/civil-engineering",
-    "https://www.applykite.com/search/positions/phd/canada/machine-learning"
-   ]
   },
   {
    "id": "7f587aec8291",
@@ -9324,7 +10538,10 @@
    "first_seen": "2026-12-08",
    "last_checked": "2026-12-15",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://propakistani.pk/edunation/guides/how-to-study-in-the-us-with-the-ms-assistantship-in-texas-wildlife-census-2027"
+   ]
   },
   {
    "id": "29ff22dfd91f",
@@ -9478,6 +10695,7 @@
    "confidence": 1.0,
    "also_at": [
     "https://www.applykite.com/search/positions/master/canada/earth-science",
+    "https://www.applykite.com/search/positions/master/canada/mining-engineering",
     "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering"
    ]
   },
@@ -9593,90 +10811,6 @@
    "confidence": 0.9
   },
   {
-   "id": "2b8d96c707d0",
-   "title": "Railway Track Performance Graduate Opportunities",
-   "university": "University of Alberta",
-   "department": "Department of Civil and Environmental Engineering",
-   "advisor": "",
-   "city": "",
-   "state": "Alberta",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Civil & Structural Engineering",
-   "topics": [
-    "railway infrastructure",
-    "track performance",
-    "machine learning",
-    "civil engineering"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The project investigates railway track performance as the likelihood of reaching unsafe conditions. Students will analyze railway infrastructure using track deflection, wheel load, and ground penetrating radar data.",
-   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/canada",
-    "https://www.applykite.com/search/positions/master/canada/computer-science",
-    "https://www.applykite.com/search/positions/master/canada/geology",
-    "https://www.applykite.com/search/positions/master/canada/machine-learning",
-    "https://www.applykite.com/search/positions/phd/canada"
-   ]
-  },
-  {
-   "id": "dbdee5acd4a9",
-   "title": "PhD Opportunity in Earthquake Engineering",
-   "university": "École de technologie supérieure",
-   "department": "École de technologie supérieure",
-   "advisor": "Rola Assi",
-   "city": "Montréal",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Civil & Structural Engineering",
-   "topics": [
-    "earthquake engineering",
-    "seismic rocking",
-    "structural dynamics",
-    "numerical modeling"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The project topic is the seismic rocking response of anchored and unanchored nonstructural components under near-fault ground motions. The research will focus on numerical modeling and seismic performance assessment.",
-   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/canada/geology"
-   ]
-  },
-  {
    "id": "33c13bb41a6e",
    "title": "PhD Opportunity in Civil Engineering – Community Resilience and Infrastructure Performance",
    "university": "University of Houston",
@@ -9712,261 +10846,6 @@
    "last_checked": "2026-12-14",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "596ca4178e52",
-   "title": "Research Opportunity in Microplastics and Coral Growth",
-   "university": "U.S. Environmental Protection Agency",
-   "department": "",
-   "advisor": "",
-   "city": "Gulf Breeze",
-   "state": "Florida",
-   "country": "United States",
-   "category": "main",
-   "degree": "Graduate (unspecified)",
-   "field": "Environmental Engineering",
-   "topics": [
-    "microplastics",
-    "coral growth",
-    "environmental research"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Visit the application portal to submit your materials.",
-   "summary": "This research opportunity investigates how environmentally relevant concentrations of microplastics affect scleractinian coral growth under laboratory conditions. The project is based at the EPA's Coral Research Facility in Gulf Breeze, Florida.",
-   "url": "https://www.applykite.com/search/positions/master/all/industrial-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "5dc98825d5f6",
-   "title": "Graduate-Level Intern in Power-System Modeling",
-   "university": "National Laboratory of the Rockies",
-   "department": "Power Systems Engineering Center",
-   "advisor": "",
-   "city": "Golden",
-   "state": "Colorado",
-   "country": "United States",
-   "category": "main",
-   "degree": "Graduate (unspecified)",
-   "field": "Energy & Nuclear Engineering",
-   "topics": [
-    "power systems",
-    "real-time simulation",
-    "microgrids",
-    "hardware-in-the-loop"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Submit an application through the laboratory portal.",
-   "summary": "The intern will engage in research and development involving power-system modeling, real-time simulation, and hardware-in-the-loop testing of distribution systems and microgrids. The work is located within the Power Systems Engineering Center in Golden, Colorado.",
-   "url": "https://www.applykite.com/search/positions/master/all/industrial-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "138ddd300c13",
-   "title": "Nuclear Engineering PhD",
-   "university": "University of California, Berkeley",
-   "department": "Department of Nuclear Engineering",
-   "advisor": "",
-   "city": "",
-   "state": "California",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Energy & Nuclear Engineering",
-   "topics": [
-    "Nuclear Engineering",
-    "Energy Applications",
-    "Nuclear Science"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This doctoral program is offered by the Department of Nuclear Engineering for advanced study and research in nuclear engineering and related energy applications. Students pursue doctoral-level research under faculty supervision within a dedicated academic environment.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/renewable-energy-systems",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "b0064da83cd1",
-   "title": "Industrial Engineering and Operations Research PhD",
-   "university": "University of California, Berkeley",
-   "department": "Department of Industrial Engineering & Operations Research",
-   "advisor": "",
-   "city": "",
-   "state": "California",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Industrial & Systems Engineering",
-   "topics": [
-    "Industrial Engineering",
-    "Operations Research",
-    "Optimization"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This PhD program focuses on the theory, development, and use of quantitative models for design, analysis, risk management, and decision-making. Doctoral research centers on mathematical foundations and computational methods of optimization and stochastic models.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/renewable-energy-systems",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "3bb1e9fd5828",
-   "title": "PhD in Resilient Energy and Advanced Converter Technologies",
-   "university": "Kansas State University",
-   "department": "",
-   "advisor": "Mateo Daniel Roig Greidanus",
-   "city": "",
-   "state": "Kansas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Electrical & Electronics Engineering",
-   "topics": [
-    "Power Electronics",
-    "Edge AI",
-    "Control Systems",
-    "Digital Twins"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Summer or Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The REACT Power Electronics Laboratory is recruiting two PhD students to focus on physics-based modeling, Edge AI for cyber-resilient power electronics, and advanced control and optimization. Projects may involve converter-level digital twins and physics-informed machine learning.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/renewable-energy-systems",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "80dbe16240ef",
-   "title": "PhD in Distributed Systems and Sustainable Cloud Infrastructure",
-   "university": "Emory University",
-   "department": "",
-   "advisor": "Paul Townend",
-   "city": "",
-   "state": "Georgia",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Computer Engineering & Robotics",
-   "topics": [
-    "Distributed Systems",
-    "Cloud Computing",
-    "Sustainable AI"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Autumn/Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This research focus is on distributed systems, cloud computing, data centers, and sustainable AI/cloud infrastructure. Topics include modeling, simulation, and quantifying the societal and environmental impact of computing systems.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/renewable-energy-systems",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "69c1a511c641",
-   "title": "Ph.D. in Electrical and Computer Engineering",
-   "university": "The University of Alabama",
-   "department": "",
-   "advisor": "Edward Sazonov",
-   "city": "",
-   "state": "Alabama",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Electrical & Electronics Engineering",
-   "topics": [
-    "Machine Learning",
-    "Wireless Sensing",
-    "Embedded Systems",
-    "Robotics"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027 and Spring 2028",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The department offers fully funded opportunities with a competitive stipend, tuition waiver, and health insurance. Research areas include AI and machine learning, wireless sensing and IoT, radar perception for robotics, perovskite solar cells, and embedded systems.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/renewable-energy-systems",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-07",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "36ef0822da7c",
@@ -10083,7 +10962,8 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/energy-engineering"
+    "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+    "https://www.applykite.com/search/positions/phd/united-states/petroleum-engineering"
    ]
   },
   {
@@ -11916,6 +12796,7 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
+    "https://www.applykite.com/search/positions/master/united-states/materials-science",
     "https://www.applykite.com/search/positions/phd/united-states/mechatronics"
    ]
   },
@@ -11954,8 +12835,8 @@
     "https://findajob.agu.org/jobs/student-graduate/north-america",
     "https://www.applykite.com/search/positions/master/united-states/hydrology",
     "https://www.applykite.com/search/positions/master/united-states/remote-sensing",
-    "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
-    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
+    "https://www.applykite.com/search/positions/master/united-states/robotics",
+    "https://www.applykite.com/search/positions/phd/united-states/energy-engineering"
    ]
   },
   {
@@ -11993,9 +12874,10 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.cfd-online.com/Jobs/listjobs.php",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
     "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
-    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
-    "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States"
+    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America"
    ]
   },
   {
@@ -12032,6 +12914,7 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
     "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20091",
     "https://www.cfd-online.com/Jobs/listjobs.php?category=Job%20in%20Academia",
     "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
@@ -12822,9 +13705,10 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.cfd-online.com/Jobs/listjobs.php",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
     "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
-    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
-    "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States"
+    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America"
    ]
   },
   {
@@ -12868,10 +13752,10 @@
    "confidence": 1.0,
    "also_at": [
     "https://www.cfd-online.com/Jobs/listjobs.php",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
     "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20091",
-    "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
-    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
-    "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States"
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
+    "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship"
    ]
   },
   {
@@ -12946,9 +13830,10 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.cfd-online.com/Jobs/listjobs.php",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
     "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
-    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
-    "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States"
+    "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America"
    ]
   },
   {
@@ -13224,6 +14109,7 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
     "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
     "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America"
    ]
@@ -13302,6 +14188,8 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.cfd-online.com/Jobs/listjobs.php",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+    "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
     "https://www.cfd-online.com/Jobs/listjobs.php?continent=North+America",
     "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States"
    ]

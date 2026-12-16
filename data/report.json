@@ -1,23 +1,23 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 393,
- "minutes": 8.7,
+ "listings": 418,
+ "minutes": 8.1,
  "stats": {
-  "opened": 104,
-  "unchanged": 4,
-  "ai_checks": 67,
+  "opened": 84,
+  "unchanged": 1,
+  "ai_checks": 62,
   "rule_checks": 0,
-  "published_pages": 19,
-  "rejected_pages": 48,
-  "fetch_errors": 33,
+  "published_pages": 24,
+  "rejected_pages": 38,
+  "fetch_errors": 21,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 5
+   "candidates": 4
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 13
+   "candidates": 11
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,15 +54,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 116,
+   "candidates": 139,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): PhD in Aerospace Engineering - Interplanetary Logistics",
-  "low confidence (0.50): PhD-position on Multiscale Simulation of Cold Gas Spraying P",
-  "low confidence (0.20): PhD scholarship in Photonic Integrated Circuits for Next-Gen",
-  "low confidence (0.10): PhD Opportunity in Closed-Loop Control of Visible Hybrid Pho"
+  "low confidence (0.20): One PhD Stipend in Material-Efficient Loadbearing Components",
+  "low confidence (0.50): Polymer Membranes PhD | Designing Materials for Gas Separati",
+  "off-topic: Bath Engineering & Design Studentships: Structural Health Mo",
+  "low confidence (0.30): PhD studentship in Electrical and Electronic Engineering - C",
+  "low confidence (0.00): Doctoral Researcher (AI-Driven Design of Energy-Efficient RF",
+  "off-topic: PhD Student in Millimetre-Scale Microbial Worlds in Ocean Se"
  ]
 }
