@@ -2,16 +2,16 @@
  "date": "2026-12-16",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 418,
- "minutes": 8.1,
+ "listings": 421,
+ "minutes": 5.1,
  "stats": {
-  "opened": 84,
-  "unchanged": 1,
-  "ai_checks": 62,
+  "opened": 47,
+  "unchanged": 0,
+  "ai_checks": 39,
   "rule_checks": 0,
-  "published_pages": 24,
-  "rejected_pages": 38,
-  "fetch_errors": 21,
+  "published_pages": 10,
+  "rejected_pages": 29,
+  "fetch_errors": 8,
   "carried_over": 0
  },
  "sources": {
@@ -54,17 +54,20 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 139,
+   "candidates": 129,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): One PhD Stipend in Material-Efficient Loadbearing Components",
-  "low confidence (0.50): Polymer Membranes PhD | Designing Materials for Gas Separati",
-  "off-topic: Bath Engineering & Design Studentships: Structural Health Mo",
-  "low confidence (0.30): PhD studentship in Electrical and Electronic Engineering - C",
-  "low confidence (0.00): Doctoral Researcher (AI-Driven Design of Energy-Efficient RF",
-  "off-topic: PhD Student in Millimetre-Scale Microbial Worlds in Ocean Se"
+  "low confidence (0.20): Fully Funded PhD in Polymer Chemistry: Chemical Recycling an",
+  "off-topic: MSc in Kinesiology (Thesis) - Neural Mechanisms and Motor Co",
+  "off-topic: MSc in Kinesiology (Thesis) - Biomechanics and Physiology of",
+  "off-topic: MSc in Kinesiology (Thesis) - Biomechanics of Injury Prevent",
+  "off-topic: MSc in Kinesiology (Thesis) - Applied Ergonomics and Occupat",
+  "low confidence (0.00): Research Associate / PhD Student within the MSCA Doctoral Ne",
+  "low confidence (0.20): PhD position in flexible printed electronics and sensing for",
+  "off-topic: MSc and PhD positions in Human-AI Interaction",
+  "off-topic: PhD Student Position in Generative AI"
  ]
 }

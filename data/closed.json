@@ -6624,5 +6624,267 @@
    "last_checked": "2026-12-07",
    "category": "main"
   }
+ },
+ "7adbeae35f1a": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "7adbeae35f1a",
+   "title": "PhD and MSc research opportunities in Computer Science",
+   "university": "University of Manitoba",
+   "department": "Computer Science",
+   "advisor": "",
+   "city": "",
+   "state": "Manitoba",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "Software Engineering",
+    "Machine Learning",
+    "Software Quality"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Software Quality and Maintenance Research Lab for application details.",
+   "summary": "The Software Quality and Maintenance Research Lab is offering funded research opportunities focusing on software engineering, software quality, and applied machine learning. Students will investigate how software can be developed, maintained, tested, and evolved more effectively.",
+   "url": "https://www.applykite.com/search/positions/master/canada",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "7f587aec8291": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "7f587aec8291",
+   "title": "Master's position in Industrial and Systems Engineering",
+   "university": "Ontario Tech University",
+   "department": "Faculty of Engineering and Applied Science",
+   "advisor": "Samuel Yousefi",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Industrial & Systems Engineering",
+   "topics": [
+    "industrial engineering",
+    "manufacturing engineering",
+    "data science"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "January 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "A motivated Master's student is sought to join a research group focusing on industrial and systems engineering and manufacturing engineering. The start term is slated for January 2027.",
+   "url": "https://www.applykite.com/search/positions/master/canada/machine-learning",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "8dc5c3efd648": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "8dc5c3efd648",
+   "title": "Fully funded postdoctoral, PhD, and MASc positions in advanced coatings",
+   "university": "Concordia University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Materials Science & Engineering",
+   "topics": [
+    "advanced coatings",
+    "aerospace",
+    "machine learning",
+    "computational modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The project centers on thermal spray coating development, tribology, and advanced characterization for high-performance environments. The work also integrates computational modeling and machine learning.",
+   "url": "https://www.applykite.com/search/positions/master/canada/machine-learning",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "9d56c10afd6d": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "9d56c10afd6d",
+   "title": "MSc and PhD students for Human-AI Interaction Lab",
+   "university": "University of Alberta",
+   "department": "Computing Science",
+   "advisor": "Majeed Kazemitabaar",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "Human-AI Interaction",
+    "HCI",
+    "Interactive AI Systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Majeed Kazemitabaar for application details.",
+   "summary": "Students will contribute to research involving the design and development of interactive AI systems. The position applies human-computer interaction research methods to investigate how people interact with AI technologies.",
+   "url": "https://www.applykite.com/search/positions/master/canada",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "bba11228b0a0": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "bba11228b0a0",
+   "title": "PhD/Master’s Position in Computational Fluid Dynamics for Oil Jet Impingement Cooling of eVTOL Motors",
+   "university": "University of Maine",
+   "department": "Department of Mechanical Engineering",
+   "advisor": "Kewei Xu",
+   "city": "Orono",
+   "state": "Maine",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "Computational Fluid Dynamics",
+    "Thermal Management",
+    "Multiphase Flow",
+    "eVTOL Motors"
+   ],
+   "funding_status": "Funded",
+   "funding": "A graduate research assistantship provides an annual stipend of $31,333.33 for PhD students or $28,000 for Master's students, tuition coverage for up to 9 credits in fall and spring and 6 credits in s",
+   "stipend": "$31,333.33 for PhD students or $28,000 for Master's students per year",
+   "tuition": "Covered",
+   "deadline": "2027-03-31",
+   "deadline_note": "March 31, 2027",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Email Dr. Kewei Xu with a CV, cover letter, research contributions explanation, brief research plan, and start date, referencing record #20216.",
+   "summary": "The student will conduct computational fluid dynamics research focusing on oil jet impingement cooling for high-density electric motors in electric vertical takeoff and landing aircraft. The work involves multiphase flow modeling, conjugate heat transfer, numerical validation, and high-performance computing.",
+   "url": "https://www.applykite.com/positions/phdmasters-position-in-computational-fluid-dynamics-for-oil-jet-impingement-cooling-of-evtol-motors-0z59iy5cw2",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "e5962839e12c": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "e5962839e12c",
+   "title": "Msc thesis project in solar-radiation measurement",
+   "university": "University of Calgary",
+   "department": "",
+   "advisor": "Eric Limacher",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Energy & Nuclear Engineering",
+   "topics": [
+    "Solar Radiation",
+    "Sensor Development",
+    "Renewable Energy"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Eric Limacher for more details on applying to the project.",
+   "summary": "This hands-on thesis project focuses on developing a cost-effective sensor array to measure solar radiation. The student will contribute to technology development supporting solar-energy deployment and renewable-energy initiatives.",
+   "url": "https://www.applykite.com/search/positions/master/canada",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
+ },
+ "eeb3ad5bde07": {
+  "closed_on": "2026-12-16",
+  "listing": {
+   "id": "eeb3ad5bde07",
+   "title": "MSc thesis-based positions in AI-enabled computer vision and robotic intelligence",
+   "university": "Algoma University",
+   "department": "",
+   "advisor": "Omar AL-Buraiki",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "computer vision",
+    "robotic intelligence",
+    "3D-SLAM",
+    "control design"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Winter 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Research areas span computer vision, robotic intelligence, 3D-SLAM, and learning-based control design. The positions are part of the Winter 2027 intake at the Brampton campus.",
+   "url": "https://www.applykite.com/search/positions/master/canada/machine-learning",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "category": "main"
+  }
  }
 }
