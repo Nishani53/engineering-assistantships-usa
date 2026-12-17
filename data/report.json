@@ -1,17 +1,17 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 421,
- "minutes": 5.1,
+ "listings": 430,
+ "minutes": 17.0,
  "stats": {
-  "opened": 47,
-  "unchanged": 0,
-  "ai_checks": 39,
+  "opened": 156,
+  "unchanged": 45,
+  "ai_checks": 75,
   "rule_checks": 0,
-  "published_pages": 10,
-  "rejected_pages": 29,
-  "fetch_errors": 8,
+  "published_pages": 24,
+  "rejected_pages": 51,
+  "fetch_errors": 32,
   "carried_over": 0
  },
  "sources": {
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 11
+   "candidates": 10
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,20 +54,20 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 129,
+   "candidates": 103,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): Fully Funded PhD in Polymer Chemistry: Chemical Recycling an",
-  "off-topic: MSc in Kinesiology (Thesis) - Neural Mechanisms and Motor Co",
-  "off-topic: MSc in Kinesiology (Thesis) - Biomechanics and Physiology of",
-  "off-topic: MSc in Kinesiology (Thesis) - Biomechanics of Injury Prevent",
-  "off-topic: MSc in Kinesiology (Thesis) - Applied Ergonomics and Occupat",
-  "low confidence (0.00): Research Associate / PhD Student within the MSCA Doctoral Ne",
-  "low confidence (0.20): PhD position in flexible printed electronics and sensing for",
-  "off-topic: MSc and PhD positions in Human-AI Interaction",
-  "off-topic: PhD Student Position in Generative AI"
+  "low confidence (0.40): Postdoc Position: CFD of Fixed-Bed Adsorption, Texas Tech Un",
+  "off-topic: Graduate Student (PhD) - Regenerative Medicine Program",
+  "low confidence (0.00): PhD In Multi-Physics Modelling of Atrial Fibrillation and Th",
+  "low confidence (0.40): PhD Position in Computational Fluid Dynamics of Hydrokinetic",
+  "off-topic: Funded MSc or PhD Opportunity in Patient and Community Partn",
+  "low confidence (0.20): PhD Opportunities in AI and Robotics",
+  "deadline long past: Rowan REACTS PhD Fellowship in Chemical Technologies for Sus",
+  "low confidence (0.20): PhD Position in Edible Soft Matter",
+  "low confidence (0.20): Fully Funded PhD in Food Structuring Using Biphasic Systems"
  ]
 }
