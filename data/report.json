@@ -1,23 +1,23 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 430,
- "minutes": 17.0,
+ "listings": 437,
+ "minutes": 18.9,
  "stats": {
-  "opened": 156,
-  "unchanged": 45,
-  "ai_checks": 75,
+  "opened": 128,
+  "unchanged": 11,
+  "ai_checks": 71,
   "rule_checks": 0,
-  "published_pages": 24,
-  "rejected_pages": 51,
-  "fetch_errors": 32,
+  "published_pages": 16,
+  "rejected_pages": 55,
+  "fetch_errors": 40,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 4
+   "candidates": 5
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 12
+   "candidates": 11
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 13
+   "candidates": 14
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -54,20 +54,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 103,
+   "candidates": 115,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.40): Postdoc Position: CFD of Fixed-Bed Adsorption, Texas Tech Un",
-  "off-topic: Graduate Student (PhD) - Regenerative Medicine Program",
-  "low confidence (0.00): PhD In Multi-Physics Modelling of Atrial Fibrillation and Th",
-  "low confidence (0.40): PhD Position in Computational Fluid Dynamics of Hydrokinetic",
-  "off-topic: Funded MSc or PhD Opportunity in Patient and Community Partn",
-  "low confidence (0.20): PhD Opportunities in AI and Robotics",
-  "deadline long past: Rowan REACTS PhD Fellowship in Chemical Technologies for Sus",
-  "low confidence (0.20): PhD Position in Edible Soft Matter",
-  "low confidence (0.20): Fully Funded PhD in Food Structuring Using Biphasic Systems"
+  "off-topic: Graduate Research Assistant",
+  "low confidence (0.30): PhD Studentship - Arc Fault Analysis in Modern Aerospace Pow",
+  "low confidence (0.10): PhD Position Algorithmic Control for Adaptive Power Grids"
  ]
 }
