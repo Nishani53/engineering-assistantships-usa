@@ -1,23 +1,23 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 437,
- "minutes": 18.9,
+ "listings": 406,
+ "minutes": 10.0,
  "stats": {
-  "opened": 128,
-  "unchanged": 11,
-  "ai_checks": 71,
+  "opened": 119,
+  "unchanged": 7,
+  "ai_checks": 65,
   "rule_checks": 0,
-  "published_pages": 16,
-  "rejected_pages": 55,
-  "fetch_errors": 40,
+  "published_pages": 24,
+  "rejected_pages": 41,
+  "fetch_errors": 46,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 5
+   "candidates": 4
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -28,8 +28,9 @@
    "candidates": 11
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
-   "ok": true,
-   "candidates": 10
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='csdms.colorado.edu', port=443): Max retries exceeded with url: /wiki/Jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='csdms."
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,14 +55,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 115,
+   "candidates": 109,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Graduate Research Assistant",
-  "low confidence (0.30): PhD Studentship - Arc Fault Analysis in Modern Aerospace Pow",
-  "low confidence (0.10): PhD Position Algorithmic Control for Adaptive Power Grids"
+  "low confidence (0.20): PhD in Materials Engineering: Digital Fabrication and Innova",
+  "low confidence (0.40): PhD in Electrical and Computer Engineering",
+  "low confidence (0.40): PhD in Management Engineering - Graphs for Industrial AI-bas"
  ]
 }
