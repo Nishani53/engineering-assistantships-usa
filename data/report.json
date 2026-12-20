@@ -1,17 +1,17 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 406,
- "minutes": 10.0,
+ "listings": 402,
+ "minutes": 7.1,
  "stats": {
-  "opened": 119,
-  "unchanged": 7,
-  "ai_checks": 65,
+  "opened": 101,
+  "unchanged": 6,
+  "ai_checks": 58,
   "rule_checks": 0,
-  "published_pages": 24,
-  "rejected_pages": 41,
-  "fetch_errors": 46,
+  "published_pages": 14,
+  "rejected_pages": 44,
+  "fetch_errors": 37,
   "carried_over": 0
  },
  "sources": {
@@ -55,14 +55,13 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 109,
+   "candidates": 100,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD in Materials Engineering: Digital Fabrication and Innova",
-  "low confidence (0.40): PhD in Electrical and Computer Engineering",
-  "low confidence (0.40): PhD in Management Engineering - Graphs for Industrial AI-bas"
+  "low confidence (0.50): Ph.D. and Master's Research in Power Electronics and Analog ",
+  "low confidence (0.10): PhD in Information Technology - Foundation Models for Contro"
  ]
 }
