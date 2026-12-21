@@ -1,17 +1,17 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 402,
- "minutes": 7.1,
+ "listings": 373,
+ "minutes": 9.0,
  "stats": {
   "opened": 101,
-  "unchanged": 6,
-  "ai_checks": 58,
+  "unchanged": 11,
+  "ai_checks": 64,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 44,
-  "fetch_errors": 37,
+  "published_pages": 8,
+  "rejected_pages": 56,
+  "fetch_errors": 26,
   "carried_over": 0
  },
  "sources": {
@@ -38,7 +38,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 14
+   "candidates": 15
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -55,13 +55,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 100,
+   "candidates": 108,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Ph.D. and Master's Research in Power Electronics and Analog ",
-  "low confidence (0.10): PhD in Information Technology - Foundation Models for Contro"
+  "off-topic: PhD/MSc Student Positions in Climate Intervention",
+  "low confidence (0.30): Funded PhD position in Advanced Energy Storage and AI-Driven",
+  "deadline long past: Rowan REACTS PhD Fellowship in Chemical Engineering"
  ]
 }
