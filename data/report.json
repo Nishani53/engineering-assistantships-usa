@@ -1,17 +1,17 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 373,
- "minutes": 9.0,
+ "listings": 355,
+ "minutes": 9.8,
  "stats": {
-  "opened": 101,
-  "unchanged": 11,
-  "ai_checks": 64,
+  "opened": 91,
+  "unchanged": 10,
+  "ai_checks": 57,
   "rule_checks": 0,
-  "published_pages": 8,
-  "rejected_pages": 56,
-  "fetch_errors": 26,
+  "published_pages": 15,
+  "rejected_pages": 42,
+  "fetch_errors": 24,
   "carried_over": 0
  },
  "sources": {
@@ -28,9 +28,8 @@
    "candidates": 11
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTPSConnectionPool(host='csdms.colorado.edu', port=443): Max retries exceeded with url: /wiki/Jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='csdms."
+   "ok": true,
+   "candidates": 9
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -38,7 +37,7 @@
   },
   "ES_JOBS_NET mailing list": {
    "ok": true,
-   "candidates": 15
+   "candidates": 18
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
@@ -61,8 +60,10 @@
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD/MSc Student Positions in Climate Intervention",
-  "low confidence (0.30): Funded PhD position in Advanced Energy Storage and AI-Driven",
-  "deadline long past: Rowan REACTS PhD Fellowship in Chemical Engineering"
+  "low confidence (0.30): PhD position in the biological fate and biocompatibility of ",
+  "low confidence (0.20): PhD or MSc Researcher - Smart Micro-Grid Thematic Project",
+  "low confidence (0.00): PhD project: Modelling Resilience of Water Distribution Netw",
+  "low confidence (0.10): MASc Student in Turbulent Combustion and Fire Modeling",
+  "low confidence (0.10): PhD Student in Turbulent Combustion and Fire Modeling"
  ]
 }
