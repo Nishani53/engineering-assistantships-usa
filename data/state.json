@@ -1882,7 +1882,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "e0e23d56d00be681",
-   "fails": 1,
+   "fails": 2,
    "reason": "Extracted multiple distinct funded and unfunded graduate engineering positions located in Canada from the listing page.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -2530,9 +2530,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "cf59979ece8d2cb6",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists several graduate positions in Canada, two of which are clearly engineering-focused.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/health-informatics": {
    "url": "https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/health-informatics",
@@ -3547,11 +3548,15 @@
   },
   "https://applykite.com/positions/funded-phd-and-msc-positions-in-human-robot-interaction-human-ai-interaction-and-social-computing-nhiktheuny": {
    "url": "https://www.applykite.com/positions/funded-phd-and-msc-positions-in-human-robot-interaction-human-ai-interaction-and-social-computing-nhiktheuny",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-05",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Funded PhD and MSc Positions in Human-Robot | Manitoba | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-23",
+   "hash": "1b4bf8281fe8cc69",
+   "fails": 0,
+   "reason": "The page describes funded graduate positions for MS and PhD students in robotics and human-robot interaction at the University of Manitoba in Canada.",
+   "checked_by": "AI"
   },
   "https://phdfinder.com/2026/11/26/canada-phd-position-in-environmental-flows-at-udes": {
    "url": "https://phdfinder.com/2026/11/26/canada-phd-position-in-environmental-flows-at-udes",
@@ -3583,12 +3588,11 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-15",
-   "hash": "8e06eb79b61d54d3",
-   "fails": 1,
-   "reason": "The page lists multiple specific funded graduate engineering research positions in Canada.",
-   "checked_by": "AI",
-   "last_error": "HTTP 403"
+   "checked": "2026-12-23",
+   "hash": "88555beb625a2177",
+   "fails": 0,
+   "reason": "The page lists multiple positions, and one valid engineering PhD opening at the University of Regina meets all criteria.",
+   "checked_by": "AI"
   },
   "https://sites.duke.edu/prattgsps/engineering-graduate-student-council-2": {
    "url": "https://sites.duke.edu/prattgsps/engineering-graduate-student-council-2",
@@ -4022,10 +4026,10 @@
    "title": "Funded PhD position in Biomechanics and Rehabilitation Science | Owlindex",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-14",
    "hash": "da2b80afddcab074",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page describes a funded PhD position in biomechanics and rehabilitation science at a university in the United States.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -4743,9 +4747,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "054e1801678d8432",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page is a list of several positions in Canada, two of which are clearly engineering graduate research opportunities.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/master/canada/aerospace-engineering": {
    "url": "https://www.applykite.com/search/positions/master/canada/aerospace-engineering",
@@ -4868,9 +4873,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "f0170b71cbdfda36",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a single, fully funded PhD position in structural and civil engineering at the University of Colorado Boulder.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://stonybrook.edu/catalog/graduate/program/civil-engineering-phd": {
    "url": "https://www.stonybrook.edu/catalog/graduate/program/civil-engineering-phd",
@@ -4996,7 +5002,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "0b0c982702a81f9a",
-   "fails": 1,
+   "fails": 2,
    "reason": "Extracted several verified graduate engineering research positions located in Canada from the provided listing page.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -5555,7 +5561,7 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "02b6e824718a6b0f",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists multiple positions, but only one is located in Canada or the US and represents an open graduate research position in engineering.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -5952,9 +5958,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "9e1b8d890cf7f95c",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists several positions worldwide, but only the University of Alberta position is located in Canada or the US and recruits a graduate student for engineering.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/en-pk/search/positions/phd/united-states/polymer-science": {
    "url": "https://www.applykite.com/en-pk/search/positions/phd/united-states/polymer-science",
@@ -7710,10 +7717,10 @@
    "title": "Ph.D. Student position in Civil Engineering | Owlindex",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-14",
    "hash": "93ca45bf876ab813",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page lists multiple funded graduate student positions in civil engineering at a US university.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -7723,10 +7730,10 @@
    "title": "Ph.D. Student position in Civil Engineering | Owlindex",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-14",
    "hash": "93ca45bf876ab813",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page lists specific graduate student positions in civil engineering at a US university.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -9203,11 +9210,15 @@
   },
   "https://applykite.com/positions/fully-funded-phd-in-multi-material-3d-printing-and-advanced-manufacturing-at-sdsuucsd-dn5bal68v1": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-in-multi-material-3d-printing-and-advanced-manufacturing-at-sdsuucsd-dn5bal68v1",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-13",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Fully Funded PhD in Multi-Material 3D Printing | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "faa74afcac56ba61",
+   "fails": 0,
+   "reason": "The position is expired and no longer accepting applications.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/master/canada/remote-sensing": {
    "url": "https://www.applykite.com/search/positions/master/canada/remote-sensing",
@@ -9566,10 +9577,10 @@
    "title": "Master's opportunities in Medical Science in United States | ApplyKite",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-14",
    "hash": "cf41e8dfe2459bf0",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page lists multiple graduate openings, two of which are clearly engineering-related positions in the United States.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -9763,10 +9774,10 @@
    "title": "Funded PhD Positions in Food Engineering: Sustainable & Smart Food Systems - Purdue University The Ciftci Lab in Purdue University's Food Science department is recruiting highly motivated PhD students",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-14",
    "hash": "9ac748690ec153ff",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page describes a funded PhD position in food engineering and smart systems at Purdue University.",
    "checked_by": "AI",
    "last_error": "blocked by robots.txt"
@@ -10003,7 +10014,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "f4a70c5a0bd490c7",
-   "fails": 1,
+   "fails": 2,
    "reason": "Extracted multiple Canadian graduate research positions in engineering and environmental sustainability fields with specified universities and advisors.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -10040,7 +10051,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "1e7bd718cca65e81",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a funded PhD position in civil and structural engineering at the University at Buffalo with complete details.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -10297,7 +10308,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "c24e56a4ad203a88",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page lists multiple specific graduate research opportunities and PhD openings in engineering and applied sciences at various United States universities.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -10334,7 +10345,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "6fa6a40fd45f7243",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page lists multiple positions, but only the University of Delaware opening in Electrical & Electronics Engineering is relevant to engineering graduate studies.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -10659,7 +10670,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "hash": "ed78190c76390505",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page lists multiple specific graduate research openings in Canadian universities across civil, coastal, and transportation engineering fields.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -10754,10 +10765,10 @@
    "source": "iMechanica Jobs (mechanics and materials)",
    "kind": "posting",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "031c60fe9d52137e",
+   "checked": "2026-12-23",
+   "hash": "eb04d85cc99ffe37",
    "fails": 0,
-   "reason": "The page describes a funded graduate position in an engineering-related field located in the United States and meets all inclusion criteria.",
+   "reason": "The page describes a single funded graduate research position in engineering with clear project details and eligibility requirements.",
    "checked_by": "AI"
   },
   "https://cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145": {
@@ -10766,10 +10777,10 @@
    "source": "CFD Online Jobs Database",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "adf92cb701668097",
+   "checked": "2026-12-23",
+   "hash": "ce1e5fcd11f959cf",
    "fails": 0,
-   "reason": "Extracted all valid US and Canadian graduate student engineering positions from the CFD Online job database listing.",
+   "reason": "Extracted multiple valid graduate engineering student positions in the US and Canada from the CFD Online job board.",
    "checked_by": "AI"
   },
   "https://cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027": {
@@ -10778,10 +10789,10 @@
    "source": "CFD Online Jobs Database",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "adf92cb701668097",
+   "checked": "2026-12-23",
+   "hash": "ce1e5fcd11f959cf",
    "fails": 0,
-   "reason": "Successfully extracted open, unexpired graduate research positions in engineering located in the US and Canada.",
+   "reason": "Extracted all valid US and Canadian graduate student research positions in engineering from the CFD job listing database.",
    "checked_by": "AI"
   },
   "https://cfd-online.com/Forums/main/83632-phd-mechanical-eng-chemical-eng.html": {
@@ -10897,11 +10908,11 @@
    "title": "How to Study in the US With the MS Assistantship in Texas Wildlife Census 2027 - EduNation",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
-   "checked": "2026-12-16",
-   "hash": "9bbd46e7bb22a89c",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "426401d7f14d6860",
    "fails": 0,
-   "reason": "The page describes a funded MS assistantship in wildlife monitoring at Texas A&M University, which is an environmental/agricultural science position related to biological systems.",
+   "reason": "The page describes a specific funded MS assistantship in wildlife ecology at Texas A&M University, which is classified as not related to engineering.",
    "checked_by": "AI"
   },
   "https://jobleads.com/us/job/graduate-research-assistantship-ms--champaign--e70f080d8375e02e5ed53ad6acd62b5a6": {
@@ -10972,9 +10983,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "bf859aff6fcaafed",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a specific graduate student opening in an engineering school at a US university.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 410"
   },
   "https://umassd.edu/directory/wchang2": {
    "url": "https://www.umassd.edu/directory/wchang2",
@@ -11042,10 +11054,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "19c99a09addd42a4",
+   "checked": "2026-12-23",
+   "hash": "676693d5eecf5d28",
    "fails": 0,
-   "reason": "The page lists multiple specific graduate research opportunities in Canada across various engineering fields.",
+   "reason": "The page lists multiple specific funded graduate engineering research positions at Canadian universities with faculty contacts.",
    "checked_by": "AI"
   },
   "https://phdfinder.com/2026/11/25/canada-phd-msc-position-in-ai-at-mcgill-university-fully-funded": {
@@ -11056,9 +11068,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "a0d818716cfc536b",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a funded graduate student opening for MSc and PhD degrees at McGill University in Canada.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 410"
   },
   "https://ca.talent.com/view?id=649001302393749747": {
    "url": "https://ca.talent.com/view?id=649001302393749747",
@@ -11068,9 +11081,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "a76c769177cd064c",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a funded graduate research assistantship at a Canadian university in an energy-related field, though the application deadline has passed recently.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 404"
   },
   "https://applykite.com/search/positions/master/united-states/industrial-engineering": {
    "url": "https://www.applykite.com/search/positions/master/united-states/industrial-engineering",
@@ -11080,9 +11094,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "e94652902b226fab",
-   "fails": 0,
+   "fails": 1,
    "reason": "Extracted multiple graduate student research opportunities and assistantships in engineering disciplines from the US university listings.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://hiringcafe.com/job/graduate-research-assistant-milwaukee-school-of-engineering-milwaukee-w5y6k96vtrlrf4ia": {
    "url": "https://hiringcafe.com/job/graduate-research-assistant-milwaukee-school-of-engineering-milwaukee-w5y6k96vtrlrf4ia",
@@ -11216,9 +11231,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "9f2490af6051d90c",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a single specific, fully funded PhD opening in civil and architectural engineering at the University of Miami for US citizens and permanent residents.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/phd/united-states/computer-science": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/computer-science",
@@ -11228,9 +11244,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "adfcb946d3d0aec8",
-   "fails": 0,
+   "fails": 1,
    "reason": "Extracted multiple valid graduate engineering and applied science research positions across US universities from the provided listings.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://owlindex.com/service-explorer/phd-explorer/details/b3e6120d-216b-4110-ba36-821548ce29dd?category-drop=520ed6da-b3df-40a1-be5d-885ef0c4480e": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/b3e6120d-216b-4110-ba36-821548ce29dd?category-drop=520ed6da-b3df-40a1-be5d-885ef0c4480e",
@@ -11240,9 +11257,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "9689c7b6399d1888",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a single fully funded PhD position in Industrial Engineering at a university in the United States.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/phd/united-states": {
    "url": "https://www.applykite.com/search/positions/phd/united-states",
@@ -11252,9 +11270,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "b998f658dca47a29",
-   "fails": 0,
+   "fails": 1,
    "reason": "Extracted multiple fully funded graduate research positions in engineering fields from the provided list of openings in the US.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://academicpositions.com/ad/tampere-university/2026/doctoral-researcher-ai-driven-design-of-energy-efficient-rf-circuits/255914": {
    "url": "https://academicpositions.com/ad/tampere-university/2026/doctoral-researcher-ai-driven-design-of-energy-efficient-rf-circuits/255914",
@@ -11288,9 +11307,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "30f61b8282b1f7f5",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists several specific graduate research opportunities and openings in engineering fields across US universities.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/master/united-states/robotics": {
    "url": "https://www.applykite.com/search/positions/master/united-states/robotics",
@@ -11300,9 +11320,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "fe96923d92df9830",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists multiple specific graduate research opportunities and assistantships in engineering and related fields across universities in the United States.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://shiksha.com/studyabroad/canada/universities/mcgill-university/msc-in-mechanical-engineering": {
    "url": "https://www.shiksha.com/studyabroad/canada/universities/mcgill-university/msc-in-mechanical-engineering",
@@ -11318,10 +11339,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "44a24cbd6174ae45",
+   "checked": "2026-12-23",
+   "hash": "dded1dd3c3e97b9a",
    "fails": 0,
-   "reason": "The page describes a single, specific funded PhD position in engineering at the University of British Columbia in Canada.",
+   "reason": "The page describes a single, specific fully funded PhD position in offshore wind energy at the University of British Columbia.",
    "checked_by": "AI"
   },
   "https://collegedunia.com/canada/ms-data-science-and-analytics-universities": {
@@ -11368,9 +11389,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "7313c5088cd2346b",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists multiple graduate student openings, and valid engineering PhD positions were extracted based on the provided criteria.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://vlsi.kr/en/bachelor-master-circuit-design-jobs-en": {
    "url": "https://www.vlsi.kr/en/bachelor-master-circuit-design-jobs-en",
@@ -11440,9 +11462,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "62f5e297208d1a54",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a specific PhD graduate research assistantship at Oklahoma State University in bioinformatics and metagenomics.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 410"
   },
   "https://applykite.com/search/positions/phd/all/hydrology": {
    "url": "https://www.applykite.com/search/positions/phd/all/hydrology",
@@ -11452,9 +11475,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "0fa531e70a12c6a4",
-   "fails": 0,
+   "fails": 1,
    "reason": "Only one position on the page is located in the United States and recruits a graduate student for an engineering-related project.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://joshswaterjobs.com/opportunities/458384": {
    "url": "https://www.joshswaterjobs.com/opportunities/458384",
@@ -11500,9 +11524,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "2fac818e6192ca05",
-   "fails": 0,
+   "fails": 1,
    "reason": "Successfully extracted all valid graduate student research positions in the US from the provided list.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://utp.edu.my/study/postgraduate/programme/msc-by-research-petroleum-engineering": {
    "url": "https://www.utp.edu.my/study/postgraduate/programme/msc-by-research-petroleum-engineering",
@@ -11538,7 +11563,7 @@
    "source": "iMechanica Jobs (mechanics and materials)",
    "kind": "posting",
    "status": "published",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "hash": "eb04d85cc99ffe37",
    "fails": 0,
    "reason": "The page describes a single advertised PhD position in computational materials modeling at an institution in the US.",
@@ -11561,11 +11586,11 @@
    "title": "PhD Studentship in Mechanical Engineering - Composite Scaffolds for Large Bone Defects at Newcastle University",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
-   "checked": "2026-12-16",
-   "hash": "c0370d7219459b5a",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "64643dc840e0df40",
    "fails": 0,
-   "reason": "The position is located in the UK (Newcastle upon Tyne), which violates the requirement that positions must be in the United States or Canada.",
+   "reason": "The position is at Newcastle University in the United Kingdom, which is outside the United States and Canada.",
    "checked_by": "AI"
   },
   "https://applykite.com/positions/fully-funded-phd-in-polymer-chemistry-chemical-recycling-and-valorization-of-composites-5a1juou43b": {
@@ -11588,9 +11613,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "6f1289a00002b911",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a specific PhD position at the University of Nottingham, but since the university is located in the United Kingdom, it falls outside the geographic scope (US and Canada only).",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 404"
   },
   "https://applykite.com/en-kr/search/positions/phd/all/polymer-science": {
    "url": "https://www.applykite.com/en-kr/search/positions/phd/all/polymer-science",
@@ -11622,10 +11648,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "fbcf707728a29abc",
+   "checked": "2026-12-23",
+   "hash": "50409eb1bd529116",
    "fails": 0,
-   "reason": "The page describes a funded Master's graduate assistantship in freshwater ecology at the University of North Dakota with a specific application deadline and supervisor.",
+   "reason": "The page describes a funded graduate assistantship in freshwater ecology for a Master's student at the University of North Dakota in the US.",
    "checked_by": "AI"
   },
   "https://waterboards.ca.gov/about_us/employment/student_programs.html": {
@@ -11750,10 +11776,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "fd163ff6ecbe6435",
+   "checked": "2026-12-23",
+   "hash": "b1c27f14c9294ade",
    "fails": 0,
-   "reason": "The page describes a single funded PhD position in biomechanics at the University of British Columbia.",
+   "reason": "The page describes a single valid, funded PhD position in biomedical engineering and biomechanics at the University of British Columbia in Canada.",
    "checked_by": "AI"
   },
   "https://applykite.com/en-pk/search/positions/phd/canada/biology": {
@@ -11764,9 +11790,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "eb152fe9b076c718",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists multiple graduate positions, including an engineering-related biomechanics PhD opening at the University of British Columbia.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://academicjobs.com/university-jobs/research-associate-in-cfd-and-aerodynamics-optimisation-manchester-england/841267": {
    "url": "https://www.academicjobs.com/university-jobs/research-associate-in-cfd-and-aerodynamics-optimisation-manchester-england/841267",
@@ -11908,9 +11935,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "874e7a34b13701c3",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists several graduate research positions across Canadian universities, some of which are clearly within engineering and explicitly funded.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://xing.com/pages/graduateschoolofexcellenceadvancedmanufacturingengineering": {
    "url": "https://www.xing.com/pages/graduateschoolofexcellenceadvancedmanufacturingengineering",
@@ -11932,9 +11960,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "a640dc413089a982",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page is a list of multiple positions, out of which two graduate engineering positions in Canada met all the inclusion criteria.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://gjobs.ca/jobs/2454062": {
    "url": "https://www.gjobs.ca/jobs/2454062",
@@ -11942,10 +11971,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-16",
-   "hash": "1425dbecfe85ec3e",
+   "checked": "2026-12-23",
+   "hash": "486487543113c5dc",
    "fails": 0,
-   "reason": "The page describes graduate research positions in Canada funded by the government, though the application deadline has passed.",
+   "reason": "The posting is excluded because the application deadline of November 30, 2026 has passed and the text explicitly states the job closed.",
    "checked_by": "AI"
   },
   "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027": {
@@ -11956,9 +11985,10 @@
    "status": "published",
    "checked": "2026-12-16",
    "hash": "c45b8c623fa6c4dc",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes a fully funded PhD position in hydrologic modeling at a US institution, matching all inclusion criteria.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://phdfinder.com/programs/usa/petroleum-engineering": {
    "url": "https://phdfinder.com/programs/usa/petroleum-engineering",
@@ -12046,11 +12076,15 @@
   },
   "https://news.miami.edu/coe/stories/2019/04/phd-candidate-presents-research-at-the-american-chemical-society-conference.html": {
    "url": "https://news.miami.edu/coe/stories/2019/04/phd-candidate-presents-research-at-the-american-chemical-society-conference.html",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-17",
-   "last_error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-",
-   "source": "Web search"
+   "title": "PhD Candidate Presents Research at the American Chemical Society Conference",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "f0b4b2cb7d9c1f55",
+   "fails": 0,
+   "reason": "This page is a news article reporting on an existing PhD candidate presenting their research at a conference, rather than an open position posting.",
+   "checked_by": "AI"
   },
   "https://joshswaterjobs.com/academia": {
    "url": "https://www.joshswaterjobs.com/academia",
@@ -15990,6 +16024,462 @@
    "hash": "91cd0ba88bea8ad6",
    "fails": 0,
    "reason": "The page describes an internal pre-doctoral researcher program and summer internship at a research foundation rather than an open graduate assistantship or enrollment position at a university.",
+   "checked_by": "AI"
+  },
+  "https://imechanica.org/blog": {
+   "url": "https://imechanica.org/blog",
+   "title": "Blog posts | iMechanica",
+   "source": "iMechanica",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-23",
+   "hash": "84db67bbf0def1aa",
+   "fails": 0,
+   "reason": "The page describes a specific funded Ph.D. position in an engineering-related field at a US university.",
+   "checked_by": "AI"
+  },
+  "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/nasa-space-technology-graduate-research-opportunities-released": {
+   "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/nasa-space-technology-graduate-research-opportunities-released",
+   "title": "NASA Space Technology Graduate Research Opportunities Released - NASA Science",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "554aa8182e5e6dc7",
+   "fails": 0,
+   "reason": "The page describes a broad NASA fellowship program (NSTGRO) rather than an individual specific position opening or lab vacancy.",
+   "checked_by": "AI"
+  },
+  "https://mae.osu.edu/events/2026/12/experimental-investigation-passive-micro-cavity-actuator-dynamic-stall-suppression": {
+   "url": "https://mae.osu.edu/events/2026/12/experimental-investigation-passive-micro-cavity-actuator-dynamic-stall-suppression",
+   "title": "An Experimental Investigation of a Passive Micro-Cavity Actuator for Dynamic Stall Suppression | Mechanical and Aerospace Engineering",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "468d6bbd76251509",
+   "fails": 0,
+   "reason": "The page is a seminar announcement about an ongoing student research project rather than an active graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://cordis.europa.eu/project/id/101119555": {
+   "url": "https://cordis.europa.eu/project/id/101119555",
+   "title": "Human footprint on water from remote cold areas to the tropical belt. INtegrated Approach TO secure water QUAlity by exploiting Sustainable processes | IN2AQUAS | Project | Fact Sheet | HORIZON | CORD",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "86b1e3fa5d871c3c",
+   "fails": 0,
+   "reason": "This is a European Union research project funding description (CORDIS) located outside the US and Canada and does not recruit a specific student for an individual position.",
+   "checked_by": "AI"
+  },
+  "https://umassd.edu/directory/ssengupta": {
+   "url": "https://www.umassd.edu/directory/ssengupta",
+   "title": "Sukalyan Sengupta, PhD | UMass Dartmouth",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "861db8561560ba20",
+   "fails": 0,
+   "reason": "The page is a faculty profile and contains no specific student position postings or openings.",
+   "checked_by": "AI"
+  },
+  "https://rowan.edu/academics/degrees-programs/ms-in-material-science-and-engineering": {
+   "url": "https://www.rowan.edu/academics/degrees-programs/ms-in-material-science-and-engineering",
+   "title": "MS in Material Science and Engineering | www.rowan.edu | Rowan University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "f13dfef3efff7307",
+   "fails": 0,
+   "reason": "The page is a general program overview for an MS in Material Science and Engineering and does not advertise a specific open position, project, or assistantship.",
+   "checked_by": "AI"
+  },
+  "https://fau.eu/degree-program/materials-science-and-engineering-m-sc": {
+   "url": "https://www.fau.eu/degree-program/materials-science-and-engineering-m-sc",
+   "title": "Materials Science and Engineering (M.Sc.) | FAU",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "2edf6f2a1158fab1",
+   "fails": 0,
+   "reason": "This is a general master's degree program page for Materials Science and Engineering at FAU in Germany, not a specific funded graduate position recruiting a student in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://engineering.purdue.edu/ME/profile/nicole.l.key.1": {
+   "url": "https://engineering.purdue.edu/ME/profile/nicole.l.key.1",
+   "title": "Nicole Key - Mechanical Engineering - Purdue University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "181a33779aedf62d",
+   "fails": 0,
+   "reason": "This is a faculty profile page and does not contain a specific student position posting.",
+   "checked_by": "AI"
+  },
+  "https://ljmu.ac.uk/study/courses/postgraduates/2027/35346-civil-engineering-msc": {
+   "url": "https://www.ljmu.ac.uk/study/courses/postgraduates/2027/35346-civil-engineering-msc",
+   "title": "Civil Engineering MSc | Liverpool | 2027 entry | Liverpool John Moores University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "d67a4e2287e55fd1",
+   "fails": 0,
+   "reason": "This is a general course and admissions page for a Master's degree at a UK university, not a specific funded graduate position recruiting an individual student in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://nusgs.nus.edu.sg/newsfeed/nus-masters-info-session-dept-of-biomedical-engineering?from=list": {
+   "url": "https://nusgs.nus.edu.sg/newsfeed/nus-masters-info-session-dept-of-biomedical-engineering?from=list",
+   "title": "NUS Graduate School (NUSGS)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "8636208094655f95",
+   "fails": 0,
+   "reason": "The page is an information session for a master's program at the National University of Singapore, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://umassd.edu/engineering/programs/graduate/doctoral-degree-programs/biomedical-engineering-and-biotechnology/faculty": {
+   "url": "https://www.umassd.edu/engineering/programs/graduate/doctoral-degree-programs/biomedical-engineering-and-biotechnology/faculty",
+   "title": "Biomedical Engineering and Biotechnology MS, PhD Program | UMass Dartmouth",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "17a2316a46fc085a",
+   "fails": 0,
+   "reason": "The page describes a general graduate program overview rather than a specific open position for a student.",
+   "checked_by": "AI"
+  },
+  "https://mastersportal.com/studies/652/biomedical-engineering.html": {
+   "url": "https://www.mastersportal.com/studies/652/biomedical-engineering.html",
+   "title": "Biomedical Engineering M.Sc. at ETH Zurich - Swiss Federal Institute of Technology | Mastersportal",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "e3c3d1020946f3e0",
+   "fails": 0,
+   "reason": "This is a general master's program overview page for ETH Zurich in Switzerland, not a specific funded graduate position recruiting a student in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://engineering.wayne.edu/biomedical/academics": {
+   "url": "https://engineering.wayne.edu/biomedical/academics",
+   "title": "Academics - Biomedical Engineering - Wayne State University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "ad1fa730ea2fd719",
+   "fails": 0,
+   "reason": "The page describes general academic programs and degrees in biomedical engineering without posting any specific graduate student positions or research openings.",
+   "checked_by": "AI"
+  },
+  "https://nottingham.ac.uk/pgstudy/course/taught/bioengineering-msc": {
+   "url": "https://www.nottingham.ac.uk/pgstudy/course/taught/bioengineering-msc",
+   "title": "Bioengineering MSc",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "20cfb2de712bce14",
+   "fails": 0,
+   "reason": "This page describes a master's degree program rather than a specific funded graduate research position.",
+   "checked_by": "AI"
+  },
+  "https://grad.ucsd.edu/oar2/undergraduate-students/stars/twentysevenproject-descriptions.html": {
+   "url": "https://grad.ucsd.edu/oar2/undergraduate-students/stars/twentysevenproject-descriptions.html",
+   "title": "STARS 2027 - Research Project Descriptions",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "2b0a1d8bd6fb3100",
+   "fails": 0,
+   "reason": "The page describes an undergraduate summer research program (STRS) rather than graduate student positions.",
+   "checked_by": "AI"
+  },
+  "https://news.asu.edu/b/20261130-handson-asu-research-powers-solutions-future": {
+   "url": "https://news.asu.edu/b/20261130-handson-asu-research-powers-solutions-future",
+   "title": "Hands-on ASU research powers solutions for the future | ASU News",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "00a8ac9ee3f267ce",
+   "fails": 0,
+   "reason": "The page is a news article about ongoing research and student experiences in a lab, not a specific graduate position posting recruiting for an opening.",
+   "checked_by": "AI"
+  },
+  "https://academicpositions.com/jobs/position/phd/field/machine-learning?page=4&rs=0aCI030kVlrj": {
+   "url": "https://academicpositions.com/jobs/position/phd/field/machine-learning?page=4&rs=0aCI030kVlrj",
+   "title": "134 PhD jobs in Machine Learning - Academic Positions",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "219d2cccd00b8790",
+   "fails": 0,
+   "reason": "All listed positions are located outside of the United States and Canada (primarily in European universities), so none qualify.",
+   "checked_by": "AI"
+  },
+  "https://interninsider.me/internships/arup/graduate-transport-planner-ed2484c7-9752-49ca-9c15-709731a0e81a": {
+   "url": "https://interninsider.me/internships/arup/graduate-transport-planner-ed2484c7-9752-49ca-9c15-709731a0e81a",
+   "title": "Graduate Transport Planner at Arup, Montreal, Quebec, Canada",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "7a6d69fc8810ba7b",
+   "fails": 0,
+   "reason": "The page describes a non-graduate professional job and full-time internship for an industry role at Arup, not an academic graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://gradstudies.engineering.utoronto.ca/event/graduate-engineering-networking-series-october-2020": {
+   "url": "https://gradstudies.engineering.utoronto.ca/event/graduate-engineering-networking-series-october-2020",
+   "title": "Graduate Engineering Networking Series – October 2020 - Engineering Graduate Studies",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "75975cbd9e69f8ba",
+   "fails": 0,
+   "reason": "The page is a news and event listing for a past alumni networking event rather than an open graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://stevens.edu/news/drawing-on-science-stevens-students-bring-bone-tissue-engineering-research-to-life": {
+   "url": "https://www.stevens.edu/news/drawing-on-science-stevens-students-bring-bone-tissue-engineering-research-to-life",
+   "title": "Stevens Ph.D. Research Explores New Approaches to Bone Regeneration | Stevens Institute of Technology",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "af916cf92de857b2",
+   "fails": 0,
+   "reason": "This is a news article highlighting ongoing research by current students rather than an open graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://tcd.ie/engineering/about-us/vacancies": {
+   "url": "https://www.tcd.ie/engineering/about-us/vacancies",
+   "title": "Vacancies - Engineering | Trinity College Dublin",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "8084cee9b390b18e",
+   "fails": 0,
+   "reason": "The positions listed are at Trinity College Dublin in Ireland, which is outside the required United States or Canada region.",
+   "checked_by": "AI"
+  },
+  "https://phd-monitor.ir/positions/0d6c0779-a3ea-4aa8-bea2-3d51c7394ff8": {
+   "url": "https://phd-monitor.ir/positions/0d6c0779-a3ea-4aa8-bea2-3d51c7394ff8",
+   "title": "PhD in High Temperature Heat Pumps with Thermal Energy Storage — Technical University Of Denmark — PhD Monitor",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "c26ad27d3f418a33",
+   "fails": 0,
+   "reason": "The position is located at the Technical University of Denmark, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://umassd.edu/directory/sbhowmick": {
+   "url": "https://www.umassd.edu/directory/sbhowmick",
+   "title": "Sankha Bhowmick, PhD | UMass Dartmouth",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "96d29bf2ae84f49a",
+   "fails": 0,
+   "reason": "The page is a faculty profile and contains no active graduate student position listings.",
+   "checked_by": "AI"
+  },
+  "https://umassd.edu/programs/civil-environmental-engineering-ms": {
+   "url": "https://www.umassd.edu/programs/civil-environmental-engineering-ms",
+   "title": "Civil & Environmental Engineering MS Program | UMass Dartmouth",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "517b643c01bb484d",
+   "fails": 0,
+   "reason": "The page describes a general Master of Science program in Civil & Environmental Engineering rather than a specific, active graduate research position recruiting a student.",
+   "checked_by": "AI"
+  },
+  "https://umassd.edu/directory/mrahman15": {
+   "url": "https://www.umassd.edu/directory/mrahman15",
+   "title": "Md Habibor Rahman, PhD | UMass Dartmouth",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "9cde25db17276cde",
+   "fails": 0,
+   "reason": "The page is a faculty profile detailing research interests and background, but it does not contain an active graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://gradscoutfunding.com/blog/find-phd-supervisors-in-optics-and-photonics": {
+   "url": "https://gradscoutfunding.com/blog/find-phd-supervisors-in-optics-and-photonics",
+   "title": "How to Find PhD Supervisors in Optics and Photonics (and Get Funded) | GradScoutFunding",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "3452c1fd2a0c8cc1",
+   "fails": 0,
+   "reason": "This is an informational blog post and guide about how to find PhD supervisors in optics and photonics, not an active graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://qpaqt.unm.edu/how-to-apply.html": {
+   "url": "https://qpaqt.unm.edu/how-to-apply.html",
+   "title": "How to Apply :: Quantum Photonics and Quantum Technology (QPAQT) graduate program | The University of New Mexico",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "6f72baaba90c28ff",
+   "fails": 0,
+   "reason": "The page describes application instructions and deadlines for a general graduate program cohort (QPAQT) at the University of New Mexico rather than a specific student recruitment or lab assistantship ",
+   "checked_by": "AI"
+  },
+  "https://nithecs.ac.za/engagement/opportunities/external-opportunties/postgraduate-positions-in-optical-quantum-computing-at-stellenbosch-university-1": {
+   "url": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/postgraduate-positions-in-optical-quantum-computing-at-stellenbosch-university-1",
+   "title": "Postgraduate Positions in Optical Quantum Computing at Stellenbosch University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "ccbaeecc5a386b7f",
+   "fails": 0,
+   "reason": "The position is located at Stellenbosch University in South Africa, which is outside the US and Canada.",
+   "checked_by": "AI"
+  },
+  "https://ee.columbia.edu/news/new-study-showcases-3d-photonics-record-performance-ai": {
+   "url": "https://www.ee.columbia.edu/news/new-study-showcases-3d-photonics-record-performance-ai",
+   "title": "New Study Showcases 3D Photonics with Record Performance for AI | Electrical Engineering",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "72d1775c261e0d02",
+   "fails": 0,
+   "reason": "This is a news article reporting on a published research study and does not advertise an open graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://researchersjob.com/phd-scholarship-multi-material-additive-manufacturing": {
+   "url": "https://researchersjob.com/phd-scholarship-multi-material-additive-manufacturing",
+   "title": "PhD Scholarship: Multi-Material Additive Manufacturing at DTU Construct, - Researchersjob",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "3338fb0c59b2cbd0",
+   "fails": 0,
+   "reason": "The position is located in Denmark, which violates the criteria requiring enrollment in the United States or Canada.",
+   "checked_by": "AI"
+  },
+  "https://uantwerpen.be/en/jobs/vacancies/academic-staff?q=4621": {
+   "url": "https://www.uantwerpen.be/en/jobs/vacancies/academic-staff?q=4621",
+   "title": "Doctoral scholarship holder in Transport resilience against natural and anthropogenic disruptions | University of Antwerp",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "24e062dd2a34d5ca",
+   "fails": 0,
+   "reason": "The university is located in Belgium, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/positions/epsrc-cdt-mres-phd-in-future-infrastructure-and-built-environment-quantitative-study-of-water-resilience-in-a-changing-climate-z66urlff7h": {
+   "url": "https://www.applykite.com/positions/epsrc-cdt-mres-phd-in-future-infrastructure-and-built-environment-quantitative-study-of-water-resilience-in-a-changing-climate-z66urlff7h",
+   "title": "EPSRC CDT MRes + PhD in Future Infrastructure | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "aaef529f7849b4e0",
+   "fails": 0,
+   "reason": "The position is located at the University of Cambridge in the United Kingdom, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://ljmu.ac.uk/study/courses/postgraduates/2027/36181-wireless-communications-msc": {
+   "url": "https://www.ljmu.ac.uk/study/courses/postgraduates/2027/36181-wireless-communications-msc",
+   "title": "Wireless Communications MSc | Liverpool | 2027 entry | Liverpool John Moores University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "18bb2b6368618a1b",
+   "fails": 0,
+   "reason": "The page describes a taught master's course (Wireless Communications MSc) at a university in the UK, rather than a funded graduate research position in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://ljmu.ac.uk/study/courses/postgraduates/2026/36156-wireless-communications-msc": {
+   "url": "https://www.ljmu.ac.uk/study/courses/postgraduates/2026/36156-wireless-communications-msc",
+   "title": "Wireless Communications MSc | Liverpool | 2026 entry | Liverpool John Moores University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "543b49f993a95937",
+   "fails": 0,
+   "reason": "This page describes a general taught Master's degree program rather than a specific funded graduate research position for an individual student.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/en-cn/search/positions/master/canada/cognitive-science": {
+   "url": "https://www.applykite.com/en-cn/search/positions/master/canada/cognitive-science",
+   "title": "Master's opportunities in Cognitive Science in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-23",
+   "hash": "1ede1d1fe62ed177",
+   "fails": 0,
+   "reason": "The page lists several specific graduate research openings across Canadian universities in engineering and applied science fields.",
+   "checked_by": "AI"
+  },
+  "https://chem.umd.edu/news/nsf-graduate-research-fellowships-awarded-10-science-terps": {
+   "url": "https://chem.umd.edu/news/nsf-graduate-research-fellowships-awarded-10-science-terps",
+   "title": "NSF Graduate Research Fellowships Awarded to 10 Science Terps | Department of Chemistry and Biochemistry | University of Maryland",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "7e3b2554477af8c3",
+   "fails": 0,
+   "reason": "This is a news article reporting on previously awarded fellowships and does not recruit students for an open position.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/australia/mechatronics": {
+   "url": "https://www.applykite.com/search/positions/phd/australia/mechatronics",
+   "title": "PhD opportunities in Mechatronics in Australia | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "d59812fea3eb247f",
+   "fails": 0,
+   "reason": "All positions listed on this page are located in Australia, which does not meet the geographic requirement of being in the United States or Canada.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120469": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job?id=120469",
+   "title": "Graduate Research Assistant | Natural Resources Job Board",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-23",
+   "hash": "705a86d211113406",
+   "fails": 0,
+   "reason": "The page describes a specific master's level graduate research assistantship in natural resources at the University of Wyoming, which is rated as not related to engineering.",
    "checked_by": "AI"
   }
  },

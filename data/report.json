@@ -1,17 +1,17 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 355,
- "minutes": 9.8,
+ "listings": 349,
+ "minutes": 7.9,
  "stats": {
-  "opened": 91,
-  "unchanged": 10,
-  "ai_checks": 57,
+  "opened": 89,
+  "unchanged": 1,
+  "ai_checks": 52,
   "rule_checks": 0,
-  "published_pages": 15,
-  "rejected_pages": 42,
-  "fetch_errors": 24,
+  "published_pages": 12,
+  "rejected_pages": 40,
+  "fetch_errors": 36,
   "carried_over": 0
  },
  "sources": {
@@ -54,16 +54,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 108,
+   "candidates": 117,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.30): PhD position in the biological fate and biocompatibility of ",
-  "low confidence (0.20): PhD or MSc Researcher - Smart Micro-Grid Thematic Project",
-  "low confidence (0.00): PhD project: Modelling Resilience of Water Distribution Netw",
-  "low confidence (0.10): MASc Student in Turbulent Combustion and Fire Modeling",
-  "low confidence (0.10): PhD Student in Turbulent Combustion and Fire Modeling"
+  "off-topic: MSc and PhD positions in Optical Quantum Computing",
+  "low confidence (0.20): PhD Scholarship: Multi-Material Additive Manufacturing",
+  "off-topic: MSc and PhD positions in Human-AI Interaction Lab",
+  "low confidence (0.50): Graduate Research Assistant",
+  "off-topic: MS Assistantship in Texas Wildlife Census"
  ]
 }
