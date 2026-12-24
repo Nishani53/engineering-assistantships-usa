@@ -962,41 +962,6 @@
    "category": "main"
   }
  },
- "8937105bf416": {
-  "closed_on": "2026-12-10",
-  "listing": {
-   "id": "8937105bf416",
-   "title": "PhD in fire modeling research",
-   "university": "University of Waterloo",
-   "department": "",
-   "advisor": "",
-   "city": "Waterloo",
-   "state": "Ontario",
-   "country": "Canada",
-   "degree": "PhD",
-   "field": "Civil & Structural Engineering",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This PhD position focuses on advanced fire modeling research within a Canadian institution. The student will engage in computational or experimental work related to fire dynamics and safety engineering.",
-   "url": "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
-   "sources": [
-    "CFD Online Jobs Database",
-    "CFD Online Jobs Database (fluids, aerospace, energy)",
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "category": "main"
-  }
- },
  "8ca6ffd73e5c": {
   "closed_on": "2026-12-10",
   "listing": {
@@ -7091,39 +7056,6 @@
    "how_to_apply": "Submit an employment application online along with a cover letter, CV, transcripts, proof of enrollment, and two references.",
    "summary": "The Department of Mechanical Engineering at California State University, Los Angeles is seeking graduate assistants to provide non-teaching and research assistance to faculty members. Selected students will work up to 20 hours per week supporting departmental research and equipment operations.",
    "url": "https://csucareers.calstate.edu/mob/cw/en-us/job/563476/202627-graduate-assistant-12-month-mechanical-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
-   "category": "main"
-  }
- },
- "6fa293ee750b": {
-  "closed_on": "2026-12-17",
-  "listing": {
-   "id": "6fa293ee750b",
-   "title": "Graduate Assistantship in Phase-Change Heat Transfer in Porous Media",
-   "university": "Queen's University",
-   "department": "Mining Engineering and Mechanical Engineering",
-   "advisor": "Dr. Mahmoud Alzoubi",
-   "city": "Kingston",
-   "state": "Ontario",
-   "country": "Canada",
-   "degree": "PhD",
-   "field": "Mechanical Engineering",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "Guaranteed funding to full-time research graduate students at Smith Engineering for the standard duration of their degrees, provided they maintain good academic standing.",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Email an updated CV, statement of purpose, academic transcripts, and reference contacts in PDF format to the supervisor with the specified subject line.",
-   "summary": "This PhD project focuses on developing a renewable-energy-based artificial ground freezing system to address permafrost degradation and protect critical infrastructure in northern Canada. The research combines numerical modelling, computational fluid dynamics, and experimental investigations into heat and mass transfer in porous materials.",
-   "url": "https://propakistani.pk/edunation/guides/how-to-study-in-canada-with-the-graduate-assistantship-in-phase-change-heat-transfer-in-porous-media-phd-2027",
    "sources": [
     "Web search"
    ],
@@ -14630,6 +14562,1301 @@
    ],
    "first_seen": "2026-12-16",
    "last_checked": "2026-12-16",
+   "category": "main"
+  }
+ },
+ "0f19fe0e0ae7": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "0f19fe0e0ae7",
+   "title": "PhD student",
+   "university": "University of Missouri",
+   "department": "Mechanical and Aerospace Engineering",
+   "advisor": "",
+   "city": "Columbia",
+   "state": "Missouri",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "The University of Missouri seeks a PhD student for research related to fluid dynamics or thermal systems. The selected candidate will pursue doctoral research in an engineering discipline.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "10b00b116495": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "10b00b116495",
+   "title": "PhD Position: Experiments/Simulations in Fluid",
+   "university": "University of Illinois at Chicago",
+   "department": "Mechanical Engineering",
+   "advisor": "",
+   "city": "Chicago",
+   "state": "Illinois",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "The University of Illinois at Chicago is offering a PhD position focusing on experimental or computational fluid mechanics. The student will engage in advanced fluid dynamics research.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "2ed8f2354094": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "2ed8f2354094",
+   "title": "PhD Student in Advanced Immunoengineering",
+   "university": "Missouri University of Science and Technology",
+   "department": "Department of Chemical and Biochemical Engineering",
+   "advisor": "Mostafa Yazdi",
+   "city": "Rolla",
+   "state": "Missouri",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Assistant Professor Mostafa Yazdi directly to express interest.",
+   "summary": "The selected student will join the Advanced Immunoengineering for Translational Medicine Laboratory under Dr. Mostafa Yazdi. The interdisciplinary research spans biomaterials, nanoparticle engineering, cancer immunotherapy, and tissue engineering.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/biomaterials",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "36ef0822da7c": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "36ef0822da7c",
+   "title": "Ph.D. Position in Computational Fluid Dynamics & AI",
+   "university": "Texas A&M University",
+   "department": "Zachry Department of Civil and Environmental Engineering",
+   "advisor": "Dr. Yao",
+   "city": "College Station",
+   "state": "Texas",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "Computational fluid dynamics",
+    "Physics-based AI",
+    "Numerical methods",
+    "Environmental engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "Graduate assistantship support, tuition coverage, and research stipends in accordance with Texas A&M University departmental guidelines.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Open until filled (Rolling basis)",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send a single PDF file containing a cover letter, CV, transcripts, and proof of English proficiency to Dr. Yao by email.",
+   "summary": "The MSCE Lab at Texas A&M University is seeking a graduate student to conduct research in computational fluid dynamics, numerical methods, and physics-based artificial intelligence. The successful applicant will investigate applications in environmental and energy systems such as multiphase flow and transport processes.",
+   "url": "https://researchersjob.com/ph-d-position-in-computational-fluid-dynamics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-07",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "379aeebf9e84": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "379aeebf9e84",
+   "title": "PhD Student in Metabolic Engineering and Synthetic Biology",
+   "university": "University of California, Davis",
+   "department": "",
+   "advisor": "Yi Wang",
+   "city": "Davis",
+   "state": "California",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Inquire with Professor Yi Wang regarding application instructions and lab openings.",
+   "summary": "Yi Wang’s lab is recruiting a doctoral student to work on metabolic engineering, synthetic biology, and bioprocess engineering. Projects also involve rare earth element recovery and process development for sustainable biotechnology applications.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/biomaterials",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "4626e46a385b": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "4626e46a385b",
+   "title": "Graduate Positions in Aquatic Ecology",
+   "university": "University of Calgary",
+   "department": "",
+   "advisor": "",
+   "city": "Calgary",
+   "state": "Alberta",
+   "country": "Canada",
+   "degree": "Graduate (unspecified)",
+   "field": "Other engineering field",
+   "topics": [
+    "aquatic ecology",
+    "water quality",
+    "harmful algal blooms",
+    "freshwater ecosystems"
+   ],
+   "funding_status": "Funded",
+   "funding": "Two funded graduate positions",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit an inquiry to the department handling aquatic ecology admissions.",
+   "summary": "Two funded graduate positions are available to research how human activities influence freshwater ecosystems and aquatic communities. Potential projects address road salt pollution, nutrient pollution, harmful algal blooms, and urban pond food webs.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "possible"
+  }
+ },
+ "48f5b9545102": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "48f5b9545102",
+   "title": "PhD in Active Tectonics and Earthquake Hazards",
+   "university": "University of Victoria",
+   "department": "Yukon Geological Survey",
+   "advisor": "",
+   "city": "Victoria",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Other engineering field",
+   "topics": [
+    "active tectonics",
+    "earthquake hazards",
+    "geomorphology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the university admissions process.",
+   "summary": "The doctoral project investigates active faults of the Canadian Cordillera and their implications for earthquake hazard. The research combines fault mapping, paleoseismic trenching, geomorphology, and earthquake-hazard analysis.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "49dc7a892cf1": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "49dc7a892cf1",
+   "title": "PhD Position in Computational Fracture Mechanics and Soft Materials",
+   "university": "University of British Columbia",
+   "department": "Department of Mechanical Engineering & Department of Mathematics",
+   "advisor": "Prof. Mattia Bacca",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "Computational Mechanics",
+    "Fracture Mechanics",
+    "Soft Materials",
+    "Finite Element Analysis",
+    "Biomechanics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Minimum funding package of CAD 40,000 per year for the first four years of full-time PhD study, combining research assistantships, teaching assistantships, and scholarships.",
+   "stipend": "CAD 40,000 per year",
+   "tuition": "Not stated",
+   "deadline": "2027-01-10",
+   "deadline_note": "Dec 10 for full consideration, Jan 10 final deadline",
+   "start_term": "September 2027",
+   "international": "Not stated",
+   "how_to_apply": "Interested candidates should email their Curriculum Vitae and academic transcripts to Prof. Mattia Bacca.",
+   "summary": "The Micro & Nano Mechanics Lab at the University of British Columbia is seeking a PhD student to research computational solid mechanics, fracture mechanics, and finite-element modelling of soft materials. The project focuses on developing advanced numerical methods to simulate crack initiation and propagation in highly deformable solids for applications including surgical simulation.",
+   "url": "https://imechanica.org/phd-position-computational-fracture-mechanics-and-soft-materials",
+   "sources": [
+    "iMechanica Jobs (mechanics and materials)"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "4f9c78e8a75d": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "4f9c78e8a75d",
+   "title": "Graduate Student Position in Experimental Fluid Mechanics",
+   "university": "University of Texas at Dallas",
+   "department": "Mechanical Engineering",
+   "advisor": "",
+   "city": "Richardson",
+   "state": "Texas",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "The University of Texas at Dallas has a graduate student position open in experimental fluid mechanics. The candidate will perform laboratory experiments and analyze fluid flow behaviors.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "5d90b07d1072": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "5d90b07d1072",
+   "title": "MASc or PhD Student in Sustainable Civil and Environmental Engineering",
+   "university": "Carleton University",
+   "department": "Department of Civil and Environmental Engineering",
+   "advisor": "Jennifer Drake",
+   "city": "Ottawa",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "permeable pavement",
+    "roadway infrastructure",
+    "sustainable engineering",
+    "stormwater management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded graduate position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Associate Professor Jennifer Drake with a CV and transcript.",
+   "summary": "The research will investigate Canada's first permeable pavement roadway shoulder as a sustainable civil and environmental engineering application. Students will study how permeable pavement can be utilized in innovative roadway infrastructure design and performance.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "621be3a6600d": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "621be3a6600d",
+   "title": "Graduate Assistantship in Phase-Change Heat Transfer in Porous Media",
+   "university": "Queen’s University",
+   "department": "Mining Engineering or Mechanical Engineering",
+   "advisor": "Dr. Mahmoud Alzoubi",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "Phase-Change Materials",
+    "Porous Media",
+    "Heat Transfer",
+    "Computational Fluid Dynamics",
+    "Renewable Energy"
+   ],
+   "funding_status": "Funded",
+   "funding": "Guaranteed funding to full-time research graduate students at Smith Engineering for the standard duration of their degrees, provided they maintain good academic standing.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Not specified",
+   "start_term": "2027",
+   "international": "Not stated",
+   "how_to_apply": "Send your updated CV, statement of purpose, academic transcripts, and reference contacts via email to Dr. Mahmoud Alzoubi.",
+   "summary": "Queen's University offers a research Master's assistantship focusing on a renewable-energy-based artificial ground freezing system to protect northern infrastructure. The project combines numerical modelling, computational fluid dynamics, and experimental investigations of heat and mass transfer in porous materials.",
+   "url": "https://propakistani.pk/edunation/guides/how-to-study-in-canada-with-the-graduate-assistantship-in-phase-change-heat-transfer-in-porous-media-masters-2027",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "680eeb2984a2": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "680eeb2984a2",
+   "title": "MSc and PhD Positions in Freshwater Science",
+   "university": "The University of British Columbia",
+   "department": "Department of Forest & Conservation Sciences",
+   "advisor": "Olden Lab",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "freshwater science",
+    "conservation",
+    "resource management",
+    "aquatic systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the Olden Lab website for application instructions.",
+   "summary": "Graduate positions are available in freshwater science, management, and conservation at the Olden Lab. The research is centered on freshwater systems with connections to ecology, conservation, and resource management.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-15",
+   "category": "possible"
+  }
+ },
+ "6b5588e20127": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "6b5588e20127",
+   "title": "PhD in fire modeling research",
+   "university": "University of Waterloo",
+   "department": "Civil and Environmental Engineering",
+   "advisor": "",
+   "city": "Waterloo",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit an expression of interest and academic transcripts to the department.",
+   "summary": "The University of Waterloo is offering a PhD student position focused on advanced fire modeling research. The project involves numerical simulations and safety analysis of fire dynamics in structural and built environments.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-23",
+   "category": "main"
+  }
+ },
+ "6d969ca79359": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "6d969ca79359",
+   "title": "PhD Position in Phase-Change Heat Transfer in Porous Media",
+   "university": "Queen’s University",
+   "department": "Mining Engineering or Mechanical Engineering",
+   "advisor": "Dr. Mahmoud Alzoubi",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "Heat Transfer",
+    "Porous Media",
+    "Computational Fluid Dynamics",
+    "Renewable Energy"
+   ],
+   "funding_status": "Funded",
+   "funding": "Guaranteed funding for full-time research graduate students at Smith Engineering for the standard duration of their degrees (4 years for PhD), provided they maintain good academic standing.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Not specified",
+   "start_term": "2027",
+   "international": "Not stated",
+   "how_to_apply": "Send an updated CV, statement of purpose, academic transcripts, and reference contacts in PDF format via email to Dr. Mahmoud Alzoubi using the specified email subject format.",
+   "summary": "This PhD project focuses on developing a renewable-energy-based artificial ground freezing system using numerical modelling and experimental research to protect critical infrastructure in northern Canada. The student will join Smith Engineering under the supervision of Dr. Mahmoud Alzoubi.",
+   "url": "https://propakistani.pk/edunation/guides/how-to-study-in-canada-with-the-graduate-assistantship-in-phase-change-heat-transfer-in-porous-media-phd-2027",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "724b4e0307d2": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "724b4e0307d2",
+   "title": "PhD Student - RECYCLEAN Canada Project",
+   "university": "University of Toronto",
+   "department": "Engineering",
+   "advisor": "Aimy Bazylak",
+   "city": "Toronto",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [
+    "fuel cells",
+    "electrolyzers",
+    "lithium-ion batteries",
+    "critical minerals"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the advisor directly to express interest.",
+   "summary": "The student will join the University of Toronto Engineering community to work on the RECYCLEAN Canada project focusing on recycling and recovery of critical minerals and PFAS from electrochemical energy technologies. Research will address fuel cells, electrolyzers, and lithium-ion batteries with connections to clean energy development.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "76756df1d478": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "76756df1d478",
+   "title": "MASc, PhD, and Direct-Entry PhD positions in Civil and Mineral Engineering",
+   "university": "University of Toronto",
+   "department": "Department of Civil and Mineral Engineering",
+   "advisor": "Minghan Xu",
+   "city": "Toronto",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Energy & Nuclear Engineering",
+   "topics": [
+    "geothermal energy",
+    "deep mining",
+    "heat transfer",
+    "energy systems"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Minghan Xu regarding the group openings.",
+   "summary": "The research focuses on using renewable and geothermal energy for deep mining operations. The work brings together mining and energy research with emphasis on heat transfer, modelling, and ventilation systems.",
+   "url": "https://www.applykite.com/search/positions/master/canada/architecture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "82ac620887c2": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "82ac620887c2",
+   "title": "PhD opportunity in Bioengineering and Materials Science",
+   "university": "Cornell University",
+   "department": "Department of Food Science",
+   "advisor": "Dr. Ke Wang",
+   "city": "",
+   "state": "New York",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Ke Wang through Cornell AgriTech for application details.",
+   "summary": "This doctoral project focuses on developing biomaterials through precision fermentation, connecting bioengineering and materials science with biotechnology. The student will join Dr. Ke Wang’s group in the Department of Food Science at Cornell AgriTech.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/biomaterials",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "87520b1ad357": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "87520b1ad357",
+   "title": "Ph.D. Positions in Polymer Chemistry and Synthetic Biomaterials",
+   "university": "Clarkson University",
+   "department": "Lu Research Group (PhotoMeChem Lab)",
+   "advisor": "Lu",
+   "city": "",
+   "state": "New York",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Lu Research Group at Clarkson University with CV and transcripts.",
+   "summary": "Two fully funded positions are available in the Lu Research Group focusing on polymer chemistry and synthetic biomaterials. Research includes designing molecular mechanical sensors, advancing fluorescence imaging, and studying nanoscale biomechanics.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/biomaterials",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "8b9996213296": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "8b9996213296",
+   "title": "PhD position on airfoil noise with DNS and interpretable DL",
+   "university": "Université de Sherbrooke",
+   "department": "Mechanical Engineering",
+   "advisor": "",
+   "city": "Sherbrooke",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "DNS",
+    "Deep Learning",
+    "Airfoil Noise"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-01",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This position investigates airfoil noise prediction using direct numerical simulations and interpretable deep learning. The candidate will combine fluid dynamics with machine learning methods.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php?category=PhD%20Studentship",
+   "sources": [
+    "CFD Online Jobs Database (fluids, aerospace, energy)"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "97904c193752": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "97904c193752",
+   "title": "Two Fully Funded Ph.D. Positions in CFD and SciML",
+   "university": "Vanderbilt University",
+   "department": "",
+   "advisor": "",
+   "city": "Nashville",
+   "state": "Tennessee",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "CFD",
+    "Scientific Machine Learning",
+    "Mechanical Engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position with financial support.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the principal investigator via email with your CV and statement of purpose.",
+   "summary": "These fully funded doctoral positions combine computational fluid dynamics with scientific machine learning (SciML). Students will develop physics-informed machine learning models to accelerate and improve fluid flow simulations.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)",
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "9cf4ec1c4a9e": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "9cf4ec1c4a9e",
+   "title": "Multiple Ph.D. Positions -- Computational Fluid Dynamics",
+   "university": "Florida State University",
+   "department": "Mechanical Engineering",
+   "advisor": "",
+   "city": "Tallahassee",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "Florida State University has multiple PhD openings for research in computational fluid dynamics. Students will work on numerical simulation and modeling projects.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "9de25355b6a7": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "9de25355b6a7",
+   "title": "PhD Position 2: Snow Biogeochemistry",
+   "university": "University of Colorado Boulder",
+   "department": "Environmental Engineering",
+   "advisor": "Alia Khan",
+   "city": "Boulder",
+   "state": "Colorado",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Environmental Engineering",
+   "topics": [
+    "Biogeochemistry",
+    "Wet Lab",
+    "Snow Algae",
+    "Environmental Sample Processing"
+   ],
+   "funding_status": "Funded",
+   "funding": "Full tuition payment, 90% health care coverage, academic-year stipend (minimum ~$3,224/month), and a relocation scholarship (~$5,000).",
+   "stipend": "$3,224 per month",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "December 1st priority",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Submit a formal PhD program application indicating your track preference and email Dr. Khan with your CV and statement of interest.",
+   "summary": "The Cryosphere Remote Sensing and Biogeochemistry Group at CU Boulder is recruiting a PhD student for field and wet lab biogeochemistry to research snow algae and glacier melt in polar environments. The student will use hands-on analytical chemistry and microbiology protocols to analyze environmental samples.",
+   "url": "https://eeb.uconn.edu/opportunities-archive",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "ab596517597e": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "ab596517597e",
+   "title": "Fully Funded PhD Position in Energy Management Systems and Battery Management Systems",
+   "university": "Concordia University",
+   "department": "",
+   "advisor": "Karim Zaghib",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "energy management",
+    "battery management systems",
+    "lithium-ion batteries",
+    "low-temperature operation"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2026",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Karim Zaghib with application materials.",
+   "summary": "The successful PhD student will work on intelligent energy management algorithms for coordinating battery storage, hydrogen fuel cells, and solar PV. The research focuses on advanced lithium-ion battery technologies under extreme low-temperature conditions.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "ac856d49faac": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "ac856d49faac",
+   "title": "PhD/Master’s Position in CFD for Impingement Cooling",
+   "university": "University of Maine",
+   "department": "Department of Mechanical Engineering",
+   "advisor": "Dr. Kewei Xu",
+   "city": "Orono",
+   "state": "Maine",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "CFD",
+    "Thermal-Fluid Modeling",
+    "Multiphase Flow",
+    "Impingement Cooling",
+    "Heat Transfer"
+   ],
+   "funding_status": "Funded",
+   "funding": "Annual stipend of $31,333.33 (Ph.D.) or $28,000.00 (Master’s), tuition coverage, and health and dental insurance contributions.",
+   "stipend": "$31,333.33 (Ph.D.) or $28,000.00 (Master’s) per year",
+   "tuition": "Covered",
+   "deadline": "2027-04-01",
+   "deadline_note": "Applications will be reviewed on a rolling basis until the position is filled",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Email Dr. Kewei Xu with a CV and cover letter explaining research fit and plan.",
+   "summary": "This graduate research assistantship focuses on numerical modeling of free-surface multiphase flow and heat transfer using computational fluid dynamics for oil jet impingement cooling in electric aircraft motors. The student will work in the Department of Mechanical Engineering utilizing high-performance computing resources to evaluate cooling performance and validate numerical predictions.",
+   "url": "https://www.cfd-online.com/Jobs/showjob.php?record_id=20216",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)",
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "b92d02ffb654": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "b92d02ffb654",
+   "title": "Fully Funded PhD Position in Energy Storage Modelling and Intelligent Energy Management",
+   "university": "Concordia University",
+   "department": "Volt-Age research environment",
+   "advisor": "Karim Zaghib",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "energy storage modelling",
+    "battery degradation",
+    "predictive modelling",
+    "lifecycle performance"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Volt-Age research environment or contact Professor Karim Zaghib.",
+   "summary": "The project aims to develop physics-based and data-driven models for battery charging, discharging, degradation, and lifecycle performance. The research focus includes battery management strategies and predictive modelling for battery degradation.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "bbad11c1ece9": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "bbad11c1ece9",
+   "title": "PhD Student or Postdoc in Immunotherapy and Biomaterials",
+   "university": "Harvard University",
+   "department": "Biomedical Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Massachusetts",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Biomedical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply by contacting the recruitment team or listing professors for the joint project.",
+   "summary": "The research project involves a joint initiative between IIBR and Harvard University focusing on immunology, bioengineering, and biomaterials. The work emphasizes developing biomaterial-based synthetic immune niches for translational applications.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/biomaterials",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "be368b27c396": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "be368b27c396",
+   "title": "PhD position",
+   "university": "University of Nebraska-Lincoln",
+   "department": "Mechanical and Materials Engineering",
+   "advisor": "",
+   "city": "Lincoln",
+   "state": "Nebraska",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "The University of Nebraska-Lincoln is recruiting a PhD student for research involving fluid dynamics or related engineering modeling. The student will join a faculty research group to conduct doctoral studies.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "c324ffa25955": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "c324ffa25955",
+   "title": "Fully funded PhD positions in Building, Civil, and Environmental Engineering",
+   "university": "Concordia University",
+   "department": "Department of Building, Civil, and Environmental Engineering (BCEE)",
+   "advisor": "Chih-Shen Cheng",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "digital twin",
+    "scan-to-BIM",
+    "climate-resilient infrastructure",
+    "construction management"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Chih-Shen Cheng to express interest.",
+   "summary": "The project focuses on scan-to-BIM-to-digital twin methods for climate-resilient infrastructure. Students will engage in multidisciplinary digital twin work spanning civil engineering, construction management, and numerical modeling.",
+   "url": "https://www.applykite.com/search/positions/master/canada/architecture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "d0d73a4026ae": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "d0d73a4026ae",
+   "title": "Master's and PhD Positions in Mechatronics and Electrified Vehicles",
+   "university": "McMaster University",
+   "department": "McMaster Automotive Resource Centre",
+   "advisor": "Ryan Ahmed",
+   "city": "Hamilton",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "electrified vehicles",
+    "mechatronics",
+    "artificial intelligence",
+    "energy storage"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Ryan Ahmed with a CV and transcript.",
+   "summary": "Successful candidates will join Professor Ryan Ahmed's group at the McMaster Automotive Resource Centre to work on electrified vehicles and smart mobility. Research spans artificial intelligence, mechatronics engineering, energy storage systems, and electric powertrains.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/petroleum-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "d3b676794713": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "d3b676794713",
+   "title": "PhD and Research Assistant positions in Environmental Intelligence and Water Prediction",
+   "university": "University of Saskatchewan",
+   "department": "Razavi EnviroFutures Lab",
+   "advisor": "",
+   "city": "Saskatoon",
+   "state": "Saskatchewan",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [
+    "environmental intelligence",
+    "water prediction",
+    "Earth system science",
+    "physical modelling"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit application materials directly to the lab recruitment portal.",
+   "summary": "Researchers will contribute to projects connecting environmental data, physical modelling, and advanced computational methods. The work aims to improve prediction of water and Earth-system processes.",
+   "url": "https://www.applykite.com/search/positions/master/canada/architecture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "d7311b10a32c": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "d7311b10a32c",
+   "title": "Ph.D. Positions in CFD of Hurricane Flows",
+   "university": "University of Houston",
+   "department": "Civil and Environmental Engineering",
+   "advisor": "",
+   "city": "Houston",
+   "state": "Texas",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "The University of Houston invites PhD students to study computational fluid dynamics of hurricane flows. The research involves analyzing wind effects and atmospheric boundary layer phenomena.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "dc2ca9fc5552": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "dc2ca9fc5552",
+   "title": "PhD Position in Ries Lab: Impacts of Alkalinity Enhancement on Marine Calcifiers",
+   "university": "Northeastern University",
+   "department": "Marine and Environmental Sciences",
+   "advisor": "Justin Ries",
+   "city": "Boston",
+   "state": "Massachusetts",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Environmental Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-01",
+   "deadline_note": "",
+   "start_term": "Summer/Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Northeastern Department of Marine and Environmental Sciences graduate application portal and direct specific inquiries to Prof. Justin Ries.",
+   "summary": "The Ries Lab at Northeastern University is seeking a PhD student with training in marine geochemistry and invertebrate biology to study the impacts of alkalinity enhancement on calcareous biomineralization. The research investigates seawater alkalinity effects on shell production, mineralogy, and calcifying fluid chemistry in marine calcifiers.",
+   "url": "https://eeb.uconn.edu/opportunities-archive",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "df0f550cf58e": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "df0f550cf58e",
+   "title": "DNS of Hypersonic Boundary-Layer Transition",
+   "university": "University of Arizona",
+   "department": "",
+   "advisor": "",
+   "city": "Tucson",
+   "state": "Arizona",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Aerospace Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-08-01",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This PhD opportunity utilizes direct numerical simulation to study hypersonic boundary-layer transition. The work addresses critical aerodynamic and aerospace challenges.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php?country=United+States",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)",
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "e070e33aadad": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "e070e33aadad",
+   "title": "MSc and PhD Students in Coastal Engineering",
+   "university": "École de technologie supérieure",
+   "department": "Research Chair in Maritime and Coastal Hydrodynamics",
+   "advisor": "",
+   "city": "Montréal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Water Resources & Coastal Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the department or research group directly for application instructions.",
+   "summary": "École de technologie supérieure in Montréal is offering three fully funded PhD projects through its Research Chair in Maritime and Coastal Hydrodynamics focusing on coastal engineering and erosion. The research addresses climate change challenges, coastal flooding, and the morphodynamics of coarse-gravel beaches.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/geography",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "f16d5fcefc7a": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "f16d5fcefc7a",
+   "title": "PhD Student in Multi-hazard Risk Assessment",
+   "university": "University at Buffalo",
+   "department": "Civil, Structural and Environmental Engineering",
+   "advisor": "Pinar Okumus, Negar Elhami-Khorasani, Ravi Ranade",
+   "city": "Buffalo",
+   "state": "New York",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "structural engineering",
+    "seismic hazard",
+    "coastal flooding",
+    "corrosion deterioration"
+   ],
+   "funding_status": "Funded",
+   "funding": "Stipend, paid tuition and health care provided for doctoral students.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professors Pinar Okumus, Negar Elhami-Khorasani, or Ravi Ranade directly for the position description.",
+   "summary": "The successful doctoral student will investigate the compounding risks of coastal saltwater corrosion and seismic hazards on infrastructure in coastal regions. The research aims to help vulnerable communities measure these combined risks and develop effective mitigation strategies.",
+   "url": "https://engineering.buffalo.edu/civil-structural-environmental/graduate/funded-phd-opportunities.host.html/content/shared/engineering/civil-structural-environmental/research/graduate-research-opportunities/multi-hazard-risk-assessment-application.detail.html",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "category": "main"
+  }
+ },
+ "f48ab6891eaf": {
+  "closed_on": "2026-12-24",
+  "listing": {
+   "id": "f48ab6891eaf",
+   "title": "PhD assistantship in entropy stable methods for CFD",
+   "university": "Old Dominion University",
+   "department": "Mechanical and Aerospace Engineering",
+   "advisor": "",
+   "city": "Norfolk",
+   "state": "Virginia",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the CFD Jobs Database to learn more about applying.",
+   "summary": "Old Dominion University offers a PhD assistantship centered on entropy stable methods for computational fluid dynamics. The student will develop numerical algorithms for high-speed or complex flows.",
+   "url": "https://www.cfd-online.com/Forum/news.cgi/read/114656",
+   "sources": [
+    "CFD Online Jobs Database"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
    "category": "main"
   }
  }

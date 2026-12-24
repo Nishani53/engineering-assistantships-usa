@@ -1,17 +1,17 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 349,
- "minutes": 7.9,
+ "listings": 331,
+ "minutes": 7.6,
  "stats": {
-  "opened": 89,
-  "unchanged": 1,
+  "opened": 136,
+  "unchanged": 46,
   "ai_checks": 52,
   "rule_checks": 0,
-  "published_pages": 12,
-  "rejected_pages": 40,
-  "fetch_errors": 36,
+  "published_pages": 21,
+  "rejected_pages": 31,
+  "fetch_errors": 37,
   "carried_over": 0
  },
  "sources": {
@@ -25,7 +25,7 @@
   },
   "AEESP Job Board (environmental engineering)": {
    "ok": true,
-   "candidates": 11
+   "candidates": 12
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
@@ -54,16 +54,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 117,
+   "candidates": 104,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: MSc and PhD positions in Optical Quantum Computing",
-  "low confidence (0.20): PhD Scholarship: Multi-Material Additive Manufacturing",
-  "off-topic: MSc and PhD positions in Human-AI Interaction Lab",
-  "low confidence (0.50): Graduate Research Assistant",
-  "off-topic: MS Assistantship in Texas Wildlife Census"
+  "low confidence (0.50): Polymer Engineering PhD | Kinetic-Constrained Machine Learni",
+  "low confidence (0.20): PhD Position Data-Driven Distribution Systems Planning with ",
+  "low confidence (0.00): PhD Position in Computational Fracture Mechanics and Soft Ma"
  ]
 }
