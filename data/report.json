@@ -1,23 +1,23 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 331,
- "minutes": 7.6,
+ "listings": 314,
+ "minutes": 6.6,
  "stats": {
-  "opened": 136,
-  "unchanged": 46,
+  "opened": 96,
+  "unchanged": 13,
   "ai_checks": 52,
   "rule_checks": 0,
-  "published_pages": 21,
-  "rejected_pages": 31,
-  "fetch_errors": 37,
+  "published_pages": 18,
+  "rejected_pages": 34,
+  "fetch_errors": 31,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 4
+   "candidates": 5
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -54,14 +54,19 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 104,
+   "candidates": 105,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Polymer Engineering PhD | Kinetic-Constrained Machine Learni",
-  "low confidence (0.20): PhD Position Data-Driven Distribution Systems Planning with ",
-  "low confidence (0.00): PhD Position in Computational Fracture Mechanics and Soft Ma"
+  "low confidence (0.50): Graduate Assistant - Office of Research and Innovation",
+  "low confidence (0.40): Coordinator for Writing Services",
+  "low confidence (0.30): PhD Advanced Nuclear Engineering",
+  "low confidence (0.20): Nuclear Engineering PhD | Nuclear Material Accountancy for A",
+  "low confidence (0.40): PhD Candidates in Nuclear Powered Ships",
+  "low confidence (0.20): PhD Position Researcher in Electrochemical CO Conversion",
+  "off-topic: Fully Funded PhD Positions (2027 and beyond) in Binary Analy",
+  "low confidence (0.20): PhD position in multiscale modeling of polymer-tissue adhesi"
  ]
 }
