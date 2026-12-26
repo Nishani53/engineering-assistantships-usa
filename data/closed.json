@@ -17811,5 +17811,332 @@
    "last_checked": "2026-12-16",
    "category": "main"
   }
+ },
+ "1e7848d63b4d": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "1e7848d63b4d",
+   "title": "PhD in Industrial Chemistry and Chemical Engineering - Towards Autonomous Discovery of Kinetic Mechanisms from Big Data",
+   "university": "Politecnico di Milano",
+   "department": "Department of Industrial Chemistry and Chemical Engineering",
+   "advisor": "Prof. Alberto Cuoci, Prof. Tiziano Faravelli",
+   "city": "Milan",
+   "state": "",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [
+    "Chemical Kinetics",
+    "Physics-Informed Machine Learning",
+    "Neural ODEs",
+    "Combustion Modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Monthly net income of 1750.0",
+   "stipend": "1750.0 per month",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Contact the research directors via email for application instructions.",
+   "summary": "This PhD project focuses on developing an interpretable, physics-informed machine learning framework for the autonomous discovery of chemical kinetic mechanisms from large datasets. The student will work at Politecnico di Milano to integrate neural ODEs, numerical optimization, and chemical kinetics for complex reaction systems.",
+   "url": "https://www.polimi.it/fileadmin/user_upload/dottorato/bandi/bandi_aggiuntivi/ciclo42/3_dic26/bandi/SCHEDA_5840-CIIC-BORSE_TEF-TOWARDS_AUTONOMOUS_DISCOVERY.PDF",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-19",
+   "last_checked": "2026-12-19",
+   "category": "main"
+  }
+ },
+ "3a43b40b31b6": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "3a43b40b31b6",
+   "title": "Ph.D. Position in AI-Enabled Modeling of Natural Hazards and Infrastructure Resilience",
+   "university": "Colorado State University",
+   "department": "",
+   "advisor": "Debasish Jana",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "Wind Engineering",
+    "Infrastructure Resilience",
+    "Ecohydrology",
+    "AI Modeling"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Debasish Jana for application details.",
+   "summary": "The project examines how wildfires and cascading hazards affect critical infrastructure using ecohydrology, wind engineering, and AI. The student will contribute to physics-based and data-driven modeling.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/aerospace-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "44730d5266b6": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "44730d5266b6",
+   "title": "PhD Positions in Intelligent Systems, Robotics and Automation",
+   "university": "University of Nevada, Reno",
+   "department": "",
+   "advisor": "Behrooz (Bruce) Abbasi",
+   "city": "",
+   "state": "Nevada",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "Robotics",
+    "Automation",
+    "Intelligent Systems",
+    "Harsh Environments"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Behrooz (Bruce) Abbasi's research group is recruiting fully funded PhD students to develop intelligent systems and robotics for harsh, GPS-denied environments. The research applies to mining, heavy industry, and underground spaces.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/aerospace-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "5663688cf17f": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "5663688cf17f",
+   "title": "PhD in Computational Fluid Dynamics for Thermal Management",
+   "university": "University of British Columbia Okanagan",
+   "department": "School of Engineering",
+   "advisor": "Joshua Brinkerhoff and Sunny Li",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The project focuses on computational fluid dynamics and OpenFOAM development to manage transformer thermal loading and overloading. Researchers will model waste heat recovery and active cooling in collaboration with industrial partners.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-19",
+   "last_checked": "2026-12-19",
+   "category": "main"
+  }
+ },
+ "66a229ec52f8": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "66a229ec52f8",
+   "title": "Fully Funded PhD Positions in Bioengineering, Mechanical and Aerospace Engineering, or Structural Engineering",
+   "university": "University of California, San Diego",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "California",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Yang Lab at San Diego State University and University of California, San Diego is inviting applications for fully funded PhD positions through a joint training program. Applicants may pursue research tracks in Bioengineering, Mechanical and Aerospace Engineering, or Structural Engineering focusing on advanced manufacturing.",
+   "url": "https://www.applykite.com/search/positions/phd/israel/mechatronics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "7300230df4e3": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "7300230df4e3",
+   "title": "Fully Funded Carbon Capture PhD",
+   "university": "McGill University",
+   "department": "Chemical Engineering",
+   "advisor": "",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Chemical & Biomolecular Engineering",
+   "topics": [
+    "carbon capture",
+    "catalysis",
+    "process engineering",
+    "machine learning",
+    "chemical engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded subject to satisfactory progress and research performance.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-31",
+   "deadline_note": "Apply by 31 December 2026 or before the post is filled.",
+   "start_term": "2027",
+   "international": "Not stated",
+   "how_to_apply": "Email one PDF containing a motivation letter, CV, transcripts and two referees with the specified subject line.",
+   "summary": "This PhD project focuses on developing materials, catalysis, and process solutions for efficient onboard carbon capture to help decarbonize heavy-duty transportation. The student will develop and characterize adsorbent and catalytic materials, conduct process performance studies, and design laboratory-scale systems.",
+   "url": "https://phdhunter.org/opportunities/fully-funded-phd-carbon-capture-process-engineering-mcgill-2027",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "c2706777c8b1": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "c2706777c8b1",
+   "title": "PhD and Master's Study in Chemical, Applied, and Materials Physics",
+   "university": "University of California, Irvine",
+   "department": "Chemical, Applied, and Materials Physics (ChAMP) Graduate Program",
+   "advisor": "",
+   "city": "",
+   "state": "California",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Materials Science & Engineering",
+   "topics": [
+    "Applied Physics",
+    "Materials Science",
+    "Chemical Physics"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application through the University of California, Irvine graduate admissions portal.",
+   "summary": "The interdisciplinary ChAMP graduate program connects physics, chemistry, engineering, and materials science. Students can pursue research crossing traditional departmental boundaries in applied physics and materials.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/aerospace-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "d07f2372b0c7": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "d07f2372b0c7",
+   "title": "PhD Position in Robotics",
+   "university": "University of Memphis",
+   "department": "Autonomous and Complex Systems Laboratory (ACSL)",
+   "advisor": "",
+   "city": "Memphis",
+   "state": "Tennessee",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [
+    "Robotics",
+    "Control Systems",
+    "Machine Learning",
+    "Autonomous Systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Not specified",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send your CV, academic transcripts, and a brief statement of research interests as a single PDF file by email.",
+   "summary": "The Autonomous and Complex Systems Laboratory at the University of Memphis is recruiting PhD students to focus on robotics, control systems, and machine learning. Research topics include safety-critical control, reinforcement learning, and autonomous systems applications in defense, agriculture, and biomedical engineering.",
+   "url": "https://phdfinder.com/2026/11/20/usa-phd-position-in-robotics-at-university-of-memphis",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
+ },
+ "d6bb5bf82d36": {
+  "closed_on": "2026-12-26",
+  "listing": {
+   "id": "d6bb5bf82d36",
+   "title": "PhD and MS Opportunities in Computational Complex Engineered Systems",
+   "university": "Penn State University",
+   "department": "Computational Complex Engineered Systems Design Lab (CSDL)",
+   "advisor": "Ashwin R.",
+   "city": "",
+   "state": "Pennsylvania",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Aerospace Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the lab for application instructions.",
+   "summary": "The lab is recruiting students for fully funded research positions focusing on computational complex engineered systems design. The work involves aerospace engineering, computational mathematics, and artificial intelligence.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/aerospace-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-17",
+   "category": "main"
+  }
  }
 }

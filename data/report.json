@@ -1,17 +1,17 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 314,
- "minutes": 6.6,
+ "listings": 310,
+ "minutes": 5.1,
  "stats": {
-  "opened": 96,
-  "unchanged": 13,
-  "ai_checks": 52,
+  "opened": 68,
+  "unchanged": 7,
+  "ai_checks": 43,
   "rule_checks": 0,
-  "published_pages": 18,
-  "rejected_pages": 34,
-  "fetch_errors": 31,
+  "published_pages": 14,
+  "rejected_pages": 29,
+  "fetch_errors": 18,
   "carried_over": 0
  },
  "sources": {
@@ -54,19 +54,21 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 105,
+   "candidates": 101,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Graduate Assistant - Office of Research and Innovation",
-  "low confidence (0.40): Coordinator for Writing Services",
-  "low confidence (0.30): PhD Advanced Nuclear Engineering",
-  "low confidence (0.20): Nuclear Engineering PhD | Nuclear Material Accountancy for A",
-  "low confidence (0.40): PhD Candidates in Nuclear Powered Ships",
-  "low confidence (0.20): PhD Position Researcher in Electrochemical CO Conversion",
-  "off-topic: Fully Funded PhD Positions (2027 and beyond) in Binary Analy",
-  "low confidence (0.20): PhD position in multiscale modeling of polymer-tissue adhesi"
+  "low confidence (0.40): Two PhD Positions in Human Movement Biomechanics and Neuromu",
+  "low confidence (0.50): PhD Studentship on Thermoacoustic instability in hydrogen-ri",
+  "low confidence (0.40): Doctoral Scholarship on Energy Conversion for New Energy Car",
+  "low confidence (0.40): AI-based text simplification for an evidence-based language ",
+  "low confidence (0.40): Cross-linguistic studies of reading behaviour",
+  "low confidence (0.40): Natural language processing of patient language in addiction",
+  "low confidence (0.40): Literacy as a driver of social outcomes and well-being",
+  "off-topic: PhD in Community Health Sciences – 2027 Entry",
+  "off-topic: Fully Funded PhD in Management Information Systems – 2027 En",
+  "low confidence (0.40): PhD in Industrial Chemistry and Chemical Engineering - Towar"
  ]
 }
