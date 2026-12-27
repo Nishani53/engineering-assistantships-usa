@@ -1,17 +1,17 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 310,
- "minutes": 5.1,
+ "listings": 308,
+ "minutes": 6.6,
  "stats": {
-  "opened": 68,
-  "unchanged": 7,
-  "ai_checks": 43,
+  "opened": 79,
+  "unchanged": 6,
+  "ai_checks": 53,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 29,
-  "fetch_errors": 18,
+  "published_pages": 9,
+  "rejected_pages": 44,
+  "fetch_errors": 20,
   "carried_over": 0
  },
  "sources": {
@@ -54,21 +54,13 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 101,
+   "candidates": 109,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.40): Two PhD Positions in Human Movement Biomechanics and Neuromu",
-  "low confidence (0.50): PhD Studentship on Thermoacoustic instability in hydrogen-ri",
-  "low confidence (0.40): Doctoral Scholarship on Energy Conversion for New Energy Car",
-  "low confidence (0.40): AI-based text simplification for an evidence-based language ",
-  "low confidence (0.40): Cross-linguistic studies of reading behaviour",
-  "low confidence (0.40): Natural language processing of patient language in addiction",
-  "low confidence (0.40): Literacy as a driver of social outcomes and well-being",
-  "off-topic: PhD in Community Health Sciences – 2027 Entry",
-  "off-topic: Fully Funded PhD in Management Information Systems – 2027 En",
-  "low confidence (0.40): PhD in Industrial Chemistry and Chemical Engineering - Towar"
+  "low confidence (0.10): Industrial PhD - Picosecond Pulse Sources for Quantum-Dot Ex",
+  "low confidence (0.30): PhD Studentship in AI-Enabled Mapping Between Surrogate Fuel"
  ]
 }
