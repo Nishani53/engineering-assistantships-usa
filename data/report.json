@@ -1,17 +1,17 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 308,
- "minutes": 6.6,
+ "listings": 296,
+ "minutes": 5.4,
  "stats": {
-  "opened": 79,
-  "unchanged": 6,
-  "ai_checks": 53,
+  "opened": 78,
+  "unchanged": 13,
+  "ai_checks": 47,
   "rule_checks": 0,
-  "published_pages": 9,
-  "rejected_pages": 44,
-  "fetch_errors": 20,
+  "published_pages": 7,
+  "rejected_pages": 40,
+  "fetch_errors": 18,
   "carried_over": 0
  },
  "sources": {
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 9
+   "candidates": 10
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -54,13 +54,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 109,
+   "candidates": 125,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.10): Industrial PhD - Picosecond Pulse Sources for Quantum-Dot Ex",
-  "low confidence (0.30): PhD Studentship in AI-Enabled Mapping Between Surrogate Fuel"
+  "low confidence (0.50): Fully funded PhD position in Artificial Intelligence and Mac",
+  "low confidence (0.20): Biomechanics PhD | Spinal Ligament",
+  "low confidence (0.50): PhD Position Cryo-CMOS Characterization and Modelling",
+  "low confidence (0.40): Coastal Engineering PhD | Digital Twin of Seagrass, Kelp and",
+  "low confidence (0.20): PhD Studentship: From Risk Awareness to Collective Agency: E",
+  "low confidence (0.50): PhD student “Integrated modelling and participatory design f"
  ]
 }
