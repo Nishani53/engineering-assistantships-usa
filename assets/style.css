@@ -485,3 +485,10 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 4.6
 .nl-form button { font: inherit; font-weight: 600; padding: 12px 20px; border: 0; border-radius: 10px; cursor: pointer;
   background: var(--spruce); color: #fff; }
 .nl-form button:hover { filter: brightness(1.1); }
+
+/* small phones: the site name and the Saved link fit on one line */
+@media (max-width: 480px) {
+  .bar .brand { font-size: .98rem; gap: 7px; }
+  .bar .bar-inner, .bar-inner { gap: 6px; }
+  .bar nav a { padding: 8px 6px; }
+}
