@@ -1,17 +1,17 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 296,
- "minutes": 5.4,
+ "listings": 286,
+ "minutes": 5.7,
  "stats": {
-  "opened": 78,
+  "opened": 61,
   "unchanged": 13,
-  "ai_checks": 47,
+  "ai_checks": 35,
   "rule_checks": 0,
-  "published_pages": 7,
-  "rejected_pages": 40,
-  "fetch_errors": 18,
+  "published_pages": 12,
+  "rejected_pages": 23,
+  "fetch_errors": 13,
   "carried_over": 0
  },
  "sources": {
@@ -54,17 +54,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 125,
+   "candidates": 96,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Fully funded PhD position in Artificial Intelligence and Mac",
-  "low confidence (0.20): Biomechanics PhD | Spinal Ligament",
-  "low confidence (0.50): PhD Position Cryo-CMOS Characterization and Modelling",
-  "low confidence (0.40): Coastal Engineering PhD | Digital Twin of Seagrass, Kelp and",
-  "low confidence (0.20): PhD Studentship: From Risk Awareness to Collective Agency: E",
-  "low confidence (0.50): PhD student “Integrated modelling and participatory design f"
+  "low confidence (0.50): Wind Power Electronics PhD | Converter Control and Grid Inte",
+  "low confidence (0.00): Materials Engineering PhD | Thermomechanical Modelling of Fu",
+  "low confidence (0.30): PhD scholarship in Automating Tomographic Volumetric 3D Prin",
+  "low confidence (0.20): Robotic Additive Manufacturing for Remote In-situ Repair of ",
+  "low confidence (0.00): Ph.D. Scholarship in Intelligent Robotic 3D Concrete Printin",
+  "low confidence (0.00): PhD Position Physical Modelling of Backward Erosion Piping"
  ]
 }

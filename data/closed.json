@@ -13170,39 +13170,6 @@
    "category": "main"
   }
  },
- "b580996861d4": {
-  "closed_on": "2026-12-22",
-  "listing": {
-   "id": "b580996861d4",
-   "title": "Graduate Research Assistantships in Stormwater",
-   "university": "Marquette University",
-   "department": "Civil, Construction, and Environmental Engineering",
-   "advisor": "Dr. Walter McDonald",
-   "city": "Milwaukee",
-   "state": "Wisconsin",
-   "country": "United States",
-   "degree": "MS or PhD",
-   "field": "Environmental Engineering",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "Fully-funded graduate research assistantship",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2027-01-04",
-   "deadline_note": "20 days left",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Read the full advert and apply through the official link provided.",
-   "summary": "The Department of Civil, Construction, and Environmental Engineering at Marquette University is seeking graduate students for fully funded research assistantships. The research focuses on stormwater management, including the study of tire-wear-derived chemicals in green stormwater infrastructure.",
-   "url": "https://academicradar.org/opportunity/1521790",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
-   "category": "main"
-  }
- },
  "b5afdc8a6787": {
   "closed_on": "2026-12-22",
   "listing": {
@@ -19433,6 +19400,790 @@
    ],
    "first_seen": "2026-12-19",
    "last_checked": "2026-12-19",
+   "category": "main"
+  }
+ },
+ "03126cfc9d54": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "03126cfc9d54",
+   "title": "PhD in AI for Computational Mechanical Design",
+   "university": "University of British Columbia",
+   "department": "Department of Mechanical Engineering",
+   "advisor": "Kazuhiro Saitou",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Mechanical Engineering",
+   "topics": [
+    "computational design",
+    "artificial intelligence",
+    "topology optimization",
+    "design for manufacturing"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Summer 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Kazuhiro Saitou regarding the upcoming openings at the University of British Columbia.",
+   "summary": "Professor Kazuhiro Saitou is recruiting several PhD students ahead of his move to the Department of Mechanical Engineering in Summer 2027. Research focuses on artificial intelligence for computational mechanical design, topology optimization, and design for manufacturing.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-19",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "05606b44f4dc": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "05606b44f4dc",
+   "title": "Master's and PhD positions in Automotive and Mechatronics Systems",
+   "university": "McMaster University",
+   "department": "McMaster Automotive Resource Centre (MARC)",
+   "advisor": "Ryan Ahmed",
+   "city": "Hamilton",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send application materials to Professor Ryan Ahmed.",
+   "summary": "The McMaster Automotive Resource Centre is recruiting fully funded graduate students starting in Fall 2027. Research areas include artificial intelligence, mechatronics, electrified vehicles, smart mobility, and energy storage systems.",
+   "url": "https://www.applykite.com/search/positions/master/canada/cognitive-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "13a19a64464b": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "13a19a64464b",
+   "title": "Amphibian Ecotoxicology",
+   "university": "Queen's University",
+   "department": "School of Environmental Studies",
+   "advisor": "Diane Orihel",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Environmental Engineering",
+   "topics": [
+    "ecotoxicology",
+    "microplastics",
+    "limnology",
+    "environmental chemistry"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "start_term": "May 2027 or September 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Email a cover letter, CV, transcripts, writing sample, and references to the recruitment email address with the specified subject line.",
+   "summary": "This position investigates whether legacy microplastics remain a risk to the health of American toads through field sampling and in situ experiments in boreal lakes. The student will join an interdisciplinary research team focusing on aquatic ecotoxicology and ecosystem recovery.",
+   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "category": "possible"
+  }
+ },
+ "1a68b185c4a1": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "1a68b185c4a1",
+   "title": "Graduate positions in assistive robotics and AI",
+   "university": "University of Manitoba",
+   "department": "Department of Computer Science",
+   "advisor": "Houda Elmimouni",
+   "city": "Winnipeg",
+   "state": "Manitoba",
+   "country": "Canada",
+   "degree": "Graduate (unspecified)",
+   "field": "Computer Engineering & Robotics",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Professor Houda Elmimouni with application inquiries.",
+   "summary": "This research group studies how people use robots, social media, and artificial intelligence across various cultural settings. The work focuses on privacy, accessibility, and developing social and assistive robots.",
+   "url": "https://www.applykite.com/search/positions/master/canada/cognitive-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "2a294e3ae026": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "2a294e3ae026",
+   "title": "PhD Graduate Research Assistantships in Stormwater",
+   "university": "Marquette University",
+   "department": "Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "Milwaukee",
+   "state": "Wisconsin",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Environmental Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Fully-funded graduate research assistantship positions.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-04",
+   "deadline_note": "4 January 2027",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Read the full official advert to apply through their system.",
+   "summary": "The Department of Civil, Construction, and Environmental Engineering at Marquette University is seeking MS and/or PhD students for fully funded research assistantships. The research focuses on stormwater systems, including tire-wear-derived chemicals in green stormwater infrastructure.",
+   "url": "https://academicradar.org/opportunity/1521790",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "category": "main"
+  }
+ },
+ "30e3a41b2767": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "30e3a41b2767",
+   "title": "USGS Research Fellowship in Environmental DNA",
+   "university": "U.S. Geological Survey",
+   "department": "USGS",
+   "advisor": "Margaret Hunter",
+   "city": "Gainesville",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "Graduate (unspecified)",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the USGS fellowship program portal.",
+   "summary": "The U.S. Geological Survey is offering a full-time research fellowship in Gainesville, Florida, focused on developing and applying environmental DNA methods for invasive and imperiled species conservation. Working with mentor Margaret Hunter, the fellow will gain hands-on experience in wildlife genetics and molecular biology.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "44192afdd8ff": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "44192afdd8ff",
+   "title": "PhD in Critical Infrastructure Systems",
+   "university": "University of Cyprus",
+   "department": "Department of Electrical and Computer Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "critical infrastructure",
+    "control systems",
+    "information and communication technologi",
+    "security"
+   ],
+   "funding_status": "Funded",
+   "funding": "Full-time PhD student scholarships",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Department of Electrical and Computer Engineering or Computer Science at the University of Cyprus.",
+   "summary": "The KIOS Research and Innovation Center of Excellence is offering five full-time PhD scholarships in information and communication technologies. Research focuses on monitoring, control, management, and security of critical infrastructure systems.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "479e02c18141": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "479e02c18141",
+   "title": "Graduate Research Assistant - Medical Engineering",
+   "university": "University of South Florida",
+   "department": "",
+   "advisor": "Dr. Alya Limayem",
+   "city": "Tampa",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Biomedical Engineering",
+   "topics": [
+    "Microbiome Engineering",
+    "Biopolymers",
+    "Antimicrobial Technologies",
+    "Environmental Biotechnology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Open until filled",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit your CV and a brief statement of research interests for an initial interview.",
+   "summary": "The laboratory of Dr. Alya Limayem at the University of South Florida is seeking a PhD student to research medical engineering, microbiome engineering, biopolymers, and environmental biotechnology. The selected candidate will develop innovative technological solutions for challenges in human health and environmental sustainability.",
+   "url": "https://www.pharmadiversityjobboard.com/job/graduate-research-assistant-medical-engineering-15660072",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-15",
+   "last_checked": "2026-12-22",
+   "category": "main"
+  }
+ },
+ "4c1c149a4275": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "4c1c149a4275",
+   "title": "Master’s Research Assistantship in Aquaculture and Aquatic Science",
+   "university": "Kentucky State University",
+   "department": "Aquaculture and Aquatic Science",
+   "advisor": "Patrick Erbland",
+   "city": "",
+   "state": "Kentucky",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Master’s research assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Patrick Erbland directly with application inquiries.",
+   "summary": "This master’s research assistantship is based in Dr. Patrick Erbland’s lab at Kentucky State University. The project investigates fish behaviour using video, audio, and motion sensors, with the goal of developing automated, behaviour-based feeding systems for aquaculture.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "64d7ffaf84d7": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "64d7ffaf84d7",
+   "title": "MSc student in NeuroPoly laboratory",
+   "university": "Polytechnique Montréal",
+   "department": "NeuroPoly laboratory",
+   "advisor": "Eva Alonso Ortiz",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Biomedical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application directly to the NeuroPoly laboratory group.",
+   "summary": "The NeuroPoly laboratory is seeking an MSc student to focus on spinal cord quantitative susceptibility mapping and advanced MRI-based neuroimaging. The project is tailored to students interested in medical imaging physics.",
+   "url": "https://www.applykite.com/search/positions/master/canada/cognitive-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "7f38c8556bc7": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "7f38c8556bc7",
+   "title": "MSc and PhD positions in Human-AI Interaction Lab",
+   "university": "University of Alberta",
+   "department": "Computing Science",
+   "advisor": "Majeed Kazemitabaar",
+   "city": "Edmonton",
+   "state": "Alberta",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the advisor via the lab recruitment instructions.",
+   "summary": "The Human-AI Interaction Lab at the University of Alberta is recruiting graduate students to study human-AI interaction and human-computer interaction. Students will design interactive AI systems and investigate user interaction methods.",
+   "url": "https://www.applykite.com/search/positions/master/canada/cognitive-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "8a669d8a2b2f": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "8a669d8a2b2f",
+   "title": "Fully Funded M.S. positions in Sustainable Vegetable Production",
+   "university": "University of Florida",
+   "department": "Sustainable Vegetable Production Research and Extension Program",
+   "advisor": "",
+   "city": "Homestead",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Fully funded M.S. positions",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the department or apply via the UF/IFAS admissions channel.",
+   "summary": "The University of Florida is offering two fully funded M.S. positions in sustainable vegetable production through the UF/IFAS Tropical Research and Education Center. The research focuses on sustainable vegetable production, alternative crops, organic farming, integrated pest management, and agricultural extension.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "a57163e094c5": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "a57163e094c5",
+   "title": "PhD in Integrative Biomechanics",
+   "university": "University of British Columbia",
+   "department": "School of Kinesiology",
+   "advisor": "Jesse Charlton",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Biomedical Engineering",
+   "topics": [
+    "biomechanics",
+    "wearable sensing",
+    "movement analysis",
+    "joint mechanics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Jesse Charlton at the Applied Musculoskeletal Biomechanics Lab.",
+   "summary": "The Applied Musculoskeletal Biomechanics Lab is seeking a PhD student for research focused on integrative biomechanics for osteoarthritis prevention and treatment. The project connects movement analysis, biomechanical modelling, and wearable sensing.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "af5bc372e9f8": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "af5bc372e9f8",
+   "title": "Funded PhD Position (Soil Nitrogen Cycling, Biological N Fixation, and Soil Water Dynamics)",
+   "university": "University of Tennessee-Knoxville",
+   "department": "",
+   "advisor": "Debasish Saha and Sindhu Jagadamma",
+   "city": "Knoxville",
+   "state": "Tennessee",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Soil Nitrogen",
+    "Biogeochemistry",
+    "Sensor Networks",
+    "Forage Production"
+   ],
+   "funding_status": "Funded",
+   "funding": "Tuition waiver, competitive stipend, and health insurance",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2027-01-05",
+   "deadline_note": "5 January 2027",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Email a single PDF containing a cover letter, CV, unofficial transcripts, and three references to the supervising professor.",
+   "summary": "The student will investigate soil nitrogen cycling, biological nitrogen fixation, and soil water dynamics in forage production systems through field experiments and laboratory analysis. They will also manage soil moisture sensor networks and apply data science approaches to evaluate sustainable agricultural management practices.",
+   "url": "https://agriopportunities.com/fully-funded-phd-scholarship-agriculture-usa",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "category": "main"
+  }
+ },
+ "b34b21159b85": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "b34b21159b85",
+   "title": "Master of Science in Biology",
+   "university": "North Carolina State University",
+   "department": "Biology",
+   "advisor": "",
+   "city": "Raleigh",
+   "state": "North Carolina",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Funded Master of Science position",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the department or visit the university admissions website for application details.",
+   "summary": "North Carolina State University is offering a funded Master of Science position in Biology focused on animal behavior and welfare research at the North Carolina Zoo. The student will complete coursework at NC State in Raleigh while developing a research project in collaboration with zoo animals and staff.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "bdfef7938631": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "bdfef7938631",
+   "title": "Sediment Remediation",
+   "university": "Queen's University",
+   "department": "School of Environmental Studies",
+   "advisor": "Diane Orihel",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Environmental Engineering",
+   "topics": [
+    "sediment remediation",
+    "microplastics",
+    "environmental chemistry",
+    "field experiments"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "start_term": "May 2027 or September 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Email an application package containing a cover letter, CV, transcripts, writing sample, and references to the designated email address.",
+   "summary": "This position examines factors controlling the degradation of microplastics in boreal lake sediments and tests novel remediation techniques via field experiments. The student will collaborate with researchers to understand and improve freshwater ecosystem recovery from plastic pollution.",
+   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "category": "main"
+  }
+ },
+ "c1d587eba87a": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "c1d587eba87a",
+   "title": "M.S. Student in Aquatic Environmental Research",
+   "university": "Florida Atlantic University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Florida",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Environmental Engineering",
+   "topics": [
+    "organic contaminants",
+    "aquatic environments",
+    "environmental chemistry"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Assistant Professor Natalia Malina will recruit one M.S. student through the FAU Chemistry program for Fall 2027 to join the Transform Lab. The student will study the fate and transformation of organic contaminants in aquatic environments.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "d43b6f79a513": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "d43b6f79a513",
+   "title": "Graduate Research Assistantships for PhD and Master's Opportunities",
+   "university": "Clemson University",
+   "department": "Pennell Center for Research in Design + Building",
+   "advisor": "Dr. Meagan McCollum",
+   "city": "Clemson",
+   "state": "South Carolina",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Construction Engineering & Management",
+   "topics": [
+    "housing futures",
+    "shaping growth",
+    "value of place",
+    "built environment"
+   ],
+   "funding_status": "Funded",
+   "funding": "PhD funding includes $25,000 annual stipend, full tuition remission, and health insurance for three years; Master's funding varies.",
+   "stipend": "$25,000 per year",
+   "tuition": "Covered",
+   "deadline": "2027-01-15",
+   "deadline_note": "Graduate school application deadline is 15 January 2027",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Contact Dr. Meagan McCollum by email with an updated CV and a one-page research statement.",
+   "summary": "These graduate research assistantships focus on interdisciplinary research regarding the built environment, housing, economic development, and community growth. Selected PhD candidates can receive a multi-year stipend, tuition remission, and health insurance, while Master's students may receive varying funding benefits.",
+   "url": "https://www.globalsouthopportunities.com/2026/12/19/clemson-2",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "category": "main"
+  }
+ },
+ "d786ba709d1f": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "d786ba709d1f",
+   "title": "M.S. and Ph.D. positions in Plant Virology",
+   "university": "University of Hawaiʻi",
+   "department": "Plant Virology",
+   "advisor": "Jing Zhou",
+   "city": "",
+   "state": "Hawaii",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Jing Zhou to express interest in joining the team.",
+   "summary": "The plant virology program at the University of Hawaiʻi is recruiting graduate students for both M.S. and Ph.D. study. The opportunity is suited to students interested in plant viruses, plant disease research, and related areas of plant biology and pathology.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-20",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "df0d4a54b4ae": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "df0d4a54b4ae",
+   "title": "Graduate Research Assistant - Renewable and Sustainable Energy",
+   "university": "University of Waterloo",
+   "department": "School of Environment",
+   "advisor": "",
+   "city": "Waterloo",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Energy & Nuclear Engineering",
+   "topics": [
+    "Renewable Energy",
+    "Sustainability",
+    "Interdisciplinary Education"
+   ],
+   "funding_status": "Funded",
+   "funding": "$58.46 per hour plus 4% vacation pay",
+   "stipend": "$58.46 per hour",
+   "tuition": "Not stated",
+   "deadline": "2026-12-11",
+   "deadline_note": "",
+   "start_term": "Winter 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a complete application through the university process by the specified deadline.",
+   "summary": "The University of Waterloo is seeking a doctoral graduate research assistant for a part-time position focused on renewable and sustainable energy. The appointment runs for 36 weeks starting in January 2027 and involves interdisciplinary sustainability education and research.",
+   "url": "https://www.jobleads.com/ca/job/graduate-research-assistant-renewable-and-sustainable-energy-winter-2027--waterloo--e7518e9ef8072d2bd4b3cce4daf833b83",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "e298ec5caf17": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "e298ec5caf17",
+   "title": "PhD in Intelligent and Interactive Systems",
+   "university": "University of Toronto",
+   "department": "Civil and Mineral Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Civil & Structural Engineering",
+   "topics": [
+    "artificial intelligence",
+    "building modelling",
+    "smart manufacturing",
+    "causal learning"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Department of Civil and Mineral Engineering at the University of Toronto.",
+   "summary": "The Intelligent and Interactive Systems Lab at the University of Toronto is recruiting fully funded PhD students to apply artificial intelligence to buildings and manufacturing. Projects include causal learning, agentic AI for building modelling, and AI applications in steel manufacturing.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-19",
+   "last_checked": "2026-12-20",
+   "category": "main"
+  }
+ },
+ "f904c6cdabd8": {
+  "closed_on": "2026-12-29",
+  "listing": {
+   "id": "f904c6cdabd8",
+   "title": "Early-Stage Researcher in Energy Communities",
+   "university": "University of Cyprus",
+   "department": "PHAETHON Centre of Excellence",
+   "advisor": "",
+   "city": "",
+   "state": "",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Energy & Nuclear Engineering",
+   "topics": [
+    "energy markets",
+    "peer-to-peer trading",
+    "energy systems",
+    "collective self-consumption"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the PHAETHON Centre of Excellence at the University of Cyprus for application instructions.",
+   "summary": "The PHAETHON Centre of Excellence is offering a fully funded doctoral opportunity focusing on energy communities and local energy markets. The research will investigate peer-to-peer energy trading, collective self-consumption, and market design for local energy systems.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/mechanical-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-19",
+   "last_checked": "2026-12-20",
    "category": "main"
   }
  }
