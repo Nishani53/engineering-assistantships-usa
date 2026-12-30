@@ -14171,40 +14171,6 @@
    "category": "main"
   }
  },
- "e05c297f0ae7": {
-  "closed_on": "2026-12-23",
-  "listing": {
-   "id": "e05c297f0ae7",
-   "title": "MESc and PhD Positions in Experimental Fluid Mechanics",
-   "university": "Western University of Ontario",
-   "department": "Mechanical and Materials Engineering",
-   "advisor": "",
-   "city": "London",
-   "state": "Ontario",
-   "country": "Canada",
-   "degree": "MS or PhD",
-   "field": "Mechanical Engineering",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2027-01-15",
-   "deadline_note": "Closure Date Jan 15 2027",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Please check the university admissions page for application instructions.",
-   "summary": "This position offers graduate studies focusing on experimental fluid mechanics research. Students will engage in laboratory work and fluid dynamics analysis.",
-   "url": "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20145",
-   "sources": [
-    "CFD Online Jobs Database",
-    "CFD Online Jobs Database (fluids, aerospace, energy)"
-   ],
-   "first_seen": "2026-12-16",
-   "last_checked": "2026-12-16",
-   "category": "main"
-  }
- },
  "f15435c7f690": {
   "closed_on": "2026-12-23",
   "listing": {
@@ -20185,6 +20151,217 @@
    "first_seen": "2026-12-19",
    "last_checked": "2026-12-20",
    "category": "main"
+  }
+ },
+ "0e5b2c5a51e3": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "0e5b2c5a51e3",
+   "title": "MESc and PhD Positions in Experimental Fluid Mechanics",
+   "university": "Western University of Ontario",
+   "department": "Mechanical and Materials Engineering",
+   "advisor": "",
+   "city": "London",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "MS or PhD",
+   "field": "Mechanical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Funded positions available.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-15",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the department admissions page for application instructions.",
+   "summary": "Western University of Ontario offers graduate research opportunities for MASc and PhD students in experimental fluid mechanics. Successful candidates will work on projects involving advanced flow diagnostics and experimental setups.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-23",
+   "category": "main"
+  }
+ },
+ "57a0bfc6a7bf": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "57a0bfc6a7bf",
+   "title": "PhD Graduate Assistantship in Edge Intelligence",
+   "university": "Kennesaw State University",
+   "department": "Information Technology",
+   "advisor": "Dr. Liang Zhao",
+   "city": "",
+   "state": "Georgia",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Computer Engineering & Robotics",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Liang Zhao with your CV and research interests.",
+   "summary": "This fully funded PhD opportunity is available at the Edge Intelligence Research Laboratory led by Dr. Liang Zhao. The research focuses on edge computing, AI, IoT, cybersecurity, embedded systems, and brain-inspired neural networks.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-21",
+   "last_checked": "2026-12-21",
+   "category": "main"
+  }
+ },
+ "5ce0d3efa25e": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "5ce0d3efa25e",
+   "title": "PhD Positions in Agroecosystem Modeling Lab",
+   "university": "Virginia Tech",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Virginia",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Two fully funded PhD positions are available in the Agroecosystem Modeling Lab supported by graduate research assistantships. Research areas include agricultural diversification, grazing and pasture management, crop rotation, and soil health.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-21",
+   "last_checked": "2026-12-21",
+   "category": "main"
+  }
+ },
+ "6c1a78cb7ed4": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "6c1a78cb7ed4",
+   "title": "Research and development on the first integrated optical isolators and other hybrid integrated components manufactured by laser",
+   "university": "Université Laval",
+   "department": "Department of Electrical Engineering",
+   "advisor": "",
+   "city": "Quebec City",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Electrical & Electronics Engineering",
+   "topics": [
+    "Integrated photonics",
+    "Optical isolators",
+    "Femtosecond lasers",
+    "Optics and photonics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Financial aid tied to the research project is $32,000 per year for four years.",
+   "stipend": "$32,000 per year",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the university admissions process or contact the department for specific submission instructions.",
+   "summary": "The student will conduct research and development on integrated optical isolators and other hybrid integrated components manufactured by laser using ultrafast femtosecond lasers on photonic materials. The project involves close collaboration with the industry partner Aeponyx at the Centre for Optics, Photonics and Lasers.",
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/c95639dc-7caf-468e-b6ff-7689e2659fd3?service_page=2&category-drop=a66f44ca-35de-435c-b197-cd49545e92e9",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-21",
+   "last_checked": "2026-12-21",
+   "category": "main"
+  }
+ },
+ "a07c22435cf8": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "a07c22435cf8",
+   "title": "PhD Positions in Physiological Fluid Mechanics",
+   "university": "Worcester Polytechnic Institute",
+   "department": "Biomedical Engineering",
+   "advisor": "",
+   "city": "Worcester",
+   "state": "Massachusetts",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Biomedical Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "Full graduate assistantship support provided.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the WPI graduate studies admissions portal.",
+   "summary": "Worcester Polytechnic Institute invites PhD applicants to study physiological fluid mechanics and biomedical flow systems. Researchers will combine experimental and computational approaches to understand cardiovascular and respiratory fluid dynamics.",
+   "url": "https://www.cfd-online.com/Jobs/listjobs.php/showjob.php?record_id=20027",
+   "sources": [
+    "CFD Online Jobs Database",
+    "CFD Online Jobs Database (fluids, aerospace, energy)",
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-23",
+   "category": "main"
+  }
+ },
+ "fdd5360910c6": {
+  "closed_on": "2026-12-30",
+  "listing": {
+   "id": "fdd5360910c6",
+   "title": "Fully Funded PhD in Imaging Africa's Crust and Mantle Using Seismic Models",
+   "university": "University of Rochester",
+   "department": "Earth & Environmental Sciences",
+   "advisor": "Dr Tolulope Olugboji",
+   "city": "Rochester",
+   "state": "New York",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Other engineering field",
+   "topics": [
+    "seismology",
+    "geophysics",
+    "computational Earth science",
+    "seismic models"
+   ],
+   "funding_status": "Funded",
+   "funding": "Typically five years of full tuition scholarship plus a research or teaching assistantship.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2026-12-14",
+   "deadline_note": "Dec 14, 2026",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "First email Dr Tolulope Olugboji your CV and unofficial transcript, then apply to the Earth & Environmental Sciences PhD program.",
+   "summary": "This PhD project focuses on building open seismic models of Africa's crust and mantle using AfricaArray data and computational methods within the Planetary Imaging & Earth Hazards Lab. The student will collaborate with partners at Virginia Tech and Colgate while investigating regional Earth structure and seismic processes.",
+   "url": "https://www.applykite.com/positions/fully-funded-phd-in-imaging-africas-crust-and-mantle-using-seismic-models-7qkyn1ofsr",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-21",
+   "category": "possible"
   }
  }
 }

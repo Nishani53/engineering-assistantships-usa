@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 286,
- "minutes": 5.7,
+ "listings": 288,
+ "minutes": 5.4,
  "stats": {
-  "opened": 61,
-  "unchanged": 13,
-  "ai_checks": 35,
+  "opened": 57,
+  "unchanged": 3,
+  "ai_checks": 40,
   "rule_checks": 0,
-  "published_pages": 12,
-  "rejected_pages": 23,
-  "fetch_errors": 13,
+  "published_pages": 7,
+  "rejected_pages": 33,
+  "fetch_errors": 14,
   "carried_over": 0
  },
  "sources": {
@@ -54,17 +54,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 96,
+   "candidates": 104,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Wind Power Electronics PhD | Converter Control and Grid Inte",
-  "low confidence (0.00): Materials Engineering PhD | Thermomechanical Modelling of Fu",
-  "low confidence (0.30): PhD scholarship in Automating Tomographic Volumetric 3D Prin",
-  "low confidence (0.20): Robotic Additive Manufacturing for Remote In-situ Repair of ",
-  "low confidence (0.00): Ph.D. Scholarship in Intelligent Robotic 3D Concrete Printin",
-  "low confidence (0.00): PhD Position Physical Modelling of Backward Erosion Piping"
+  "low confidence (0.50): PhD in Turbulent Combustion and Fire Modeling Research",
+  "off-topic: Graduate Research Assistant",
+  "deadline long past: Graduate Research Assistant",
+  "low confidence (0.20): Biased Solid-state Devices for Linear and Non-linear Teraher",
+  "off-topic: Graduate Assistantship in Urban Animal Cognition and Behavio",
+  "low confidence (0.30): Chemical Engineering PhD - Unravelling Photothermal Effects "
  ]
 }
