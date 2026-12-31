@@ -519,3 +519,6 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 4.6
 .soplink b { color: var(--spruce-deep); }
 .soplink:hover { color: var(--ink); text-decoration: underline; }
 @media (max-width: 760px) { .mailer-in { grid-template-columns: minmax(0, 1fr); } .mailer-go .btn { flex: 1 1 auto; justify-content: center; } }
+
+/* very small phones: the longer name may use two lines */
+@media (max-width: 360px) { .bar .brand { white-space: normal; line-height: 1.15; font-size: .92rem; } }
