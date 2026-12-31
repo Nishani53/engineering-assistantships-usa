@@ -1,23 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 288,
- "minutes": 5.4,
+ "listings": 299,
+ "minutes": 6.6,
  "stats": {
-  "opened": 57,
-  "unchanged": 3,
-  "ai_checks": 40,
+  "opened": 117,
+  "unchanged": 47,
+  "ai_checks": 58,
   "rule_checks": 0,
-  "published_pages": 7,
-  "rejected_pages": 33,
-  "fetch_errors": 14,
+  "published_pages": 23,
+  "rejected_pages": 35,
+  "fetch_errors": 12,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 5
+   "candidates": 6
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -29,7 +29,7 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 10
+   "candidates": 9
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
@@ -60,11 +60,7 @@
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): PhD in Turbulent Combustion and Fire Modeling Research",
-  "off-topic: Graduate Research Assistant",
-  "deadline long past: Graduate Research Assistant",
-  "low confidence (0.20): Biased Solid-state Devices for Linear and Non-linear Teraher",
-  "off-topic: Graduate Assistantship in Urban Animal Cognition and Behavio",
-  "low confidence (0.30): Chemical Engineering PhD - Unravelling Photothermal Effects "
+  "low confidence (0.10): 2 PhD positions in Operations Management for net-zero freigh",
+  "low confidence (0.50): Tissue Engineering PhD | Perfusion Recellularization of Musc"
  ]
 }
