@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 299,
- "minutes": 6.6,
+ "listings": 321,
+ "minutes": 4.4,
  "stats": {
-  "opened": 117,
-  "unchanged": 47,
-  "ai_checks": 58,
+  "opened": 67,
+  "unchanged": 15,
+  "ai_checks": 39,
   "rule_checks": 0,
-  "published_pages": 23,
-  "rejected_pages": 35,
-  "fetch_errors": 12,
+  "published_pages": 18,
+  "rejected_pages": 21,
+  "fetch_errors": 13,
   "carried_over": 0
  },
  "sources": {
   "iMechanica Jobs (mechanics and materials)": {
    "ok": true,
-   "candidates": 6
+   "candidates": 5
   },
   "CFD Online Jobs Database (fluids, aerospace, energy)": {
    "ok": true,
@@ -29,19 +29,20 @@
   },
   "CSDMS Jobs (water, coastal and earth-surface engineering)": {
    "ok": true,
-   "candidates": 9
+   "candidates": 8
   },
   "CUAHSI Job Board (water resources)": {
    "ok": true,
    "candidates": 3
   },
   "ES_JOBS_NET mailing list": {
-   "ok": true,
-   "candidates": 18
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 404"
   },
   "ES_JOBS_NET mailing list (last month)": {
    "ok": true,
-   "candidates": 25
+   "candidates": 18
   },
   "Clemson Environmental Engineering & Earth Sciences postings": {
    "ok": true,
@@ -54,13 +55,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 104,
+   "candidates": 84,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.10): 2 PhD positions in Operations Management for net-zero freigh",
-  "low confidence (0.50): Tissue Engineering PhD | Perfusion Recellularization of Musc"
+  "low confidence (0.50): Development of Radiation-Resistant Scintillating Polymer Opt",
+  "off-topic: Fully Funded M.S. Economics Research Assistantship in Agricu",
+  "low confidence (0.50): CDT in Machine Learning Systems fully-funded PhD programme",
+  "low confidence (0.20): Doctoral student in control theory for resilient dynamical s"
  ]
 }
